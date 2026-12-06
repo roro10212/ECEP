@@ -109,3 +109,18 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* Fondo oscuro también a los costados en pantallas anchas (evita las franjas blancas) */
+body {
+  background: #0f172a;
+}
+#root {
+  border-inline: none;
+}
+
+/* En celulares/tablets no hay teclado físico: ocultar la ayuda de atajos */
+@media (hover: none) {
+  .kbd-hint {
+    display: none;
+  }
+}
