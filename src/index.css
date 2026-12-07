@@ -116,6 +116,7 @@ body {
 }
 #root {
   border-inline: none;
+  width: 100%;
 }
 
 /* En celulares/tablets no hay teclado físico: ocultar la ayuda de atajos */

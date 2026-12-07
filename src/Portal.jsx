@@ -115,7 +115,7 @@ export default function Portal() {
         </header>
 
         {NIVELES.map((n) => (
-          <section key={n.id} style={{ marginBottom: 24 }}>
+          <section key={n.id} style={{ marginBottom: 24, textAlign: "left" }}>
             <h2 style={{ color: "white", fontSize: 17, fontWeight: 800, margin: "0 0 10px" }}>
               {n.icono} {n.nombre}
             </h2>
