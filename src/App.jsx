@@ -1,3 +1,4 @@
+import TEMARIOS from './data/temarios2026.json';
 import { useState, useEffect, useRef } from "react";
 import { ChevronLeft, ChevronRight, RotateCcw, Home, Shuffle, Flag, Star, Download, RefreshCw } from "lucide-react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
@@ -627,14 +628,11 @@ const NIVELES = {
   2: { nombre: "Analizar", verbos: "determinar, relacionar, analizar" },
   3: { nombre: "Decidir y justificar", verbos: "proponer, fundamentar, justificar, decidir" },
 };
-// Ensayo de 60 preguntas: cuotas estimadas según cantidad de indicadores por eje (6/7/9/13 de 35)
-// y el verbo de cada indicador. Es una estimación propia: el CPEIP no publica la distribución real.
-const ENSAYO_CUOTAS = {
-  "1.1": { 1: 5, 2: 5, 3: 0 },
-  "1.2": { 1: 10, 2: 2, 3: 0 },
-  "2.1": { 1: 4, 2: 10, 3: 2 },
-  "2.2": { 1: 2, 2: 3, 3: 17 },
-};
+// Ensayo de 60 preguntas: cuotas calculadas desde los indicadores del temario CPEIP 2026
+// (src/data/temarios2026.json): peso de cada eje según su cantidad de indicadores y nivel según el verbo.
+// Es una estimación propia: el CPEIP no publica la distribución real de preguntas.
+const ESPECIALIDAD = "DEA";
+const ENSAYO_CUOTAS = TEMARIOS[ESPECIALIDAD].cuotasEnsayo;
 const etiquetaSesion = (y) => (y === "ALL" ? "Todos los años" : y === "TEA" ? "Ley TEA en aula regular" : y === "ENSAYO" ? "Ensayo tipo ECEP" : `Año ${y}`);
 
 const barajar = (arr) => {
@@ -676,7 +674,7 @@ const buildEnsayo = () => {
   return barajar(ensayo);
 };
 
-export default function QuizDEA() {
+export default function QuizDEA({ onSalir }) {
   const [screen, setScreen] = useState("home");
   const [selectedYear, setSelectedYear] = useState(null);
   const [mode, setMode] = useState("practice");
@@ -1076,9 +1074,14 @@ export default function QuizDEA() {
     return (
       <div style={{ minHeight: "100vh", background: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)", padding: "24px 16px", fontFamily: "system-ui, sans-serif" }}>
         <div style={{ maxWidth: 680, margin: "0 auto" }}>
+          {onSalir && (
+            <button onClick={onSalir} style={{ background: "rgba(255,255,255,0.08)", border: "none", color: "#94a3b8", borderRadius: 8, padding: "6px 12px", cursor: "pointer", fontSize: 12, marginBottom: 12 }}>
+              ← Todas las áreas
+            </button>
+          )}
           <div style={{ textAlign: "center", marginBottom: 32 }}>
             <div style={{ fontSize: 48, marginBottom: 8 }}>🧠</div>
-            <h1 style={{ color: "white", fontSize: 26, fontWeight: 800, margin: "0 0 8px" }}>Quiz ECEP — Educación Diferencial</h1>
+            <h1 style={{ color: "white", fontSize: 26, fontWeight: 800, margin: "0 0 8px" }}>Quiz ECEP — Educación Especial DEA</h1>
             <p style={{ color: "#94a3b8", fontSize: 14, margin: 0 }}>Preparación para la Prueba de Conocimientos Específicos y Pedagógicos</p>
             <p style={{ color: "#64748b", fontSize: 12, marginTop: 4 }}>
               {ALL_UNIQUE.length} preguntas distintas • {Object.keys(quizData).length} año(s) cargado(s) en esta demo

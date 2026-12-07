@@ -1,0 +1,2284 @@
+{
+ "DEA": {
+  "nombre": "Dificultades Específicas del Aprendizaje",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos del modelo biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias educativas del modelo biopsicosocial para comprender las dificultades de aprendizaje"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de normativas chilenas e internacionales (Convención ONU 2006, DS 170/09, Ley 20.845, Decreto 83/15)"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Contrastar",
+    "nivel": 2,
+    "texto": "Enfoques históricos de la Educación Especial, del homogeneizador centrado en el déficit a los basados en la diversidad"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias pedagógicas de los hitos históricos para abordar la diversidad y eliminar barreras"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Conceptos centrales: barreras, adecuaciones curriculares, apoyos, multiculturalidad e inclusión"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Ámbitos de acción del equipo de aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del DS 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Información de la evaluación diagnóstica integral e individual (DS 170/09)"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de objetivos de aprendizaje (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Orientaciones para diversificar la enseñanza y entregar apoyos en aula (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.7",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Gestión del currículum para el acceso, permanencia y egreso de la diversidad"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Barreras al aprendizaje y la participación que influyen en una DEA"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias de los factores socioemocionales en una DEA"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Procedimientos de evaluación psicoeducativa según etapas, dimensiones y niveles"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Entrevista, observación de aula y estudio de caso para levantar necesidades de apoyo"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Fundamentar",
+    "nivel": 3,
+    "texto": "Elección y aplicación de baterías psicopedagógicas de lectura, escritura y cálculo"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Áreas o dimensiones de la evaluación diagnóstica integral en DEA"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Requerimientos de apoyo en actividades de cálculo"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Analizar",
+    "nivel": 2,
+    "texto": "Principales barreras en cálculo y numeración"
+   },
+   {
+    "id": "2.1.9",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Requerimientos de apoyo en lectoescritura (fluidez, decodificación, comprensión, fonología)"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias según modelos de lectoescritura (destreza, holístico, integrado, equilibrado)"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Estrategias para los momentos de la lectura (antes, durante, después) en aula común"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Estrategias de enseñanza de la lectura con cada momento lector"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 3,
+    "texto": "Justificación de estrategias o técnicas de apoyo a la lectoescritura"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para nociones prelógicas: clasificación, seriación e inclusión"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para el cálculo: composición, descomposición, conteo y valor posicional"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias con material didáctico (multibase, tablero posicional, ábaco) y Sumo Primero"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 3,
+    "texto": "Justificación de estrategias para el aprendizaje de la matemática"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Apoyos para habilidades sociales, rutinas, administración del tiempo y autonomía"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas en Lenguaje, Matemática, Ciencias e Historia"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Fundamentación de estrategias diversificadas o adecuaciones por asignatura"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Inclusión de estudiantes y familias en convivencia y formación ciudadana"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Acciones de sensibilización y cultura inclusiva en la comunidad educativa"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 5,
+    "2": 5,
+    "3": 0
+   },
+   "1.2": {
+    "1": 10,
+    "2": 2,
+    "3": 0
+   },
+   "2.1": {
+    "1": 3,
+    "2": 11,
+    "3": 2
+   },
+   "2.2": {
+    "1": 2,
+    "2": 3,
+    "3": 17
+   }
+  }
+ },
+ "TEL": {
+  "nombre": "Trastorno Específico del Lenguaje",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos del modelo biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias educativas de las NEE desde el modelo biopsicosocial"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de normativas nacionales e internacionales a la Educación Especial"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Enfoques históricos, del déficit a los modelos de diversidad e inclusión"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Hitos de la evolución de la educación especial para abordar la diversidad"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Conceptos centrales: barreras, adecuaciones, necesidades de apoyo e inclusión"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Ámbitos de acción de los actores del aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del DS 170/09 para ingreso, apoyos y egreso"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios de adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios de adecuaciones curriculares de objetivos de aprendizaje (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Información de la evaluación diagnóstica individual"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Gestión del currículum para el acceso, permanencia y egreso"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Barreras de acceso al aprendizaje que podrían influir en un TEL"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Inferir",
+    "nivel": 2,
+    "texto": "Ámbitos (cognitivo, social, emocional, familiar, salud) que podrían requerir apoyo"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Habilidades psicolingüísticas de comprensión, producción, memoria y atención"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Comparar",
+    "nivel": 2,
+    "texto": "Funciones del lenguaje de Halliday y de Jakobson"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Desarrollo de los componentes del lenguaje (fonológico, semántico, pragmático, morfosintáctico)"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Procedimientos e instrumentos para la evaluación psicoeducativa integral"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Procedimientos que levantan necesidades de apoyo derivadas de un TEL"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Criterios diagnósticos DSM-IV y DSM-5 con rasgos de un TEL"
+   },
+   {
+    "id": "2.1.9",
+    "eje": "2.1",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Tests fonoaudiológicos: áreas que evalúan y resultados útiles para el aprendizaje"
+   },
+   {
+    "id": "2.1.10",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Normas de ingreso y egreso con TEL en escuelas de lenguaje y PIE"
+   },
+   {
+    "id": "2.1.11",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Rol y función de la atención pedagógica del profesor especialista"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Requerimientos de apoyo junto al equipo multidisciplinario, con fuentes diversas"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Sugerir",
+    "nivel": 3,
+    "texto": "Actividades fundamentadas para el componente fonológico"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Sugerir",
+    "nivel": 3,
+    "texto": "Actividades fundamentadas para el componente morfosintáctico"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Sugerir",
+    "nivel": 3,
+    "texto": "Actividades fundamentadas para el componente pragmático"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 3,
+    "texto": "Fundamentación de actividades para los componentes del lenguaje"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Sugerir",
+    "nivel": 3,
+    "texto": "Actividades fundamentadas para el componente semántico"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Actividades para desarrollar la metacognición"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Evaluar",
+    "nivel": 3,
+    "texto": "Fundamentos y estructura del referente curricular vigente para decidir"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Apoyos para habilidades sociales, rutinas, tiempo y autonomía"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Evaluar",
+    "nivel": 3,
+    "texto": "Necesidad de adecuaciones curriculares por asignatura"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para la participación informada de la familia en el plan de apoyo"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Inclusión de estudiantes y familias en convivencia y formación ciudadana"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 7,
+    "2": 3,
+    "3": 0
+   },
+   "1.2": {
+    "1": 8,
+    "2": 2,
+    "3": 0
+   },
+   "2.1": {
+    "1": 7,
+    "2": 12,
+    "3": 0
+   },
+   "2.2": {
+    "1": 0,
+    "2": 3,
+    "3": 18
+   }
+  }
+ },
+ "DI": {
+  "nombre": "Discapacidad Intelectual",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos del enfoque biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias de Erikson, Piaget, Vygotsky, Skinner y Bandura para el aprendizaje"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias educativas del modelo biopsicosocial y enfoque ecológico funcional"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la Convención ONU (2006) y la Ley 20.370 a la Educación Especial"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Enfoques históricos, del homogeneizador centrado en el déficit a la inclusión"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias de los hitos históricos para abordar la diversidad"
+   },
+   {
+    "id": "1.1.7",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Conceptos: barreras, estrategias diversificadas, adecuaciones, apoyos e inclusión"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Ámbitos de acción del equipo de aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del DS 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de objetivos (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Información de la evaluación diagnóstica integral e individual (DS 170/09)"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Gestión del currículum para el acceso, permanencia y egreso"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Clasificar",
+    "nivel": 2,
+    "texto": "Dimensiones del enfoque multidimensional y su implicancia en la planificación"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Definición actual de discapacidad intelectual, criterios y sistemas de apoyo"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Transición a la Vida Activa con el programa anual de curso y el PAI"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 3,
+    "texto": "Justificación de las dimensiones en que se requiere apoyo"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Procedimientos de evaluación psicoeducativa por dimensión del desarrollo"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Contrastar",
+    "nivel": 2,
+    "texto": "Enfoque ecológico para evaluar según edad y etapa de desarrollo"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Procedimientos de evaluación según contexto y necesidades de apoyo"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Conocer",
+    "nivel": 1,
+    "texto": "Instrumentos de evaluación psicológica que orientan decisiones educativas"
+   },
+   {
+    "id": "2.1.9",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Criterios presentes en la evaluación diagnóstica integral"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para funciones ejecutivas en la planificación de clase"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para habilidades de pensamiento de forma transversal"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para el procesamiento de la información (entrada, procesamiento, salida)"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para habilidades intelectuales según necesidades"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para habilidades sociales"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Comunicación con Sistemas Alternativos y Aumentativos (SAAC)"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para la comprensión de la comunicación verbal"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para la autonomía y la autodeterminación"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para habilidades prácticas de la vida diaria"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para la lectura y escritura, como el método global"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para la matemática funcional"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en Lenguaje, Matemática, Ciencias y Sociales"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Evaluar",
+    "nivel": 3,
+    "texto": "Fundamentación de estrategias diversificadas o adecuaciones"
+   },
+   {
+    "id": "2.2.14",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Elementos del Plan de Apoyo Individual, incluido el proyecto de vida"
+   },
+   {
+    "id": "2.2.15",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Tiempo libre, recreación, vida comunitaria y uso de servicios"
+   },
+   {
+    "id": "2.2.16",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Participación de la familia y la comunidad en el aprendizaje"
+   },
+   {
+    "id": "2.2.17",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Formación sociolaboral de jóvenes con discapacidad intelectual"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 6,
+    "2": 5,
+    "3": 0
+   },
+   "1.2": {
+    "1": 8,
+    "2": 1,
+    "3": 0
+   },
+   "2.1": {
+    "1": 5,
+    "2": 6,
+    "3": 3
+   },
+   "2.2": {
+    "1": 0,
+    "2": 11,
+    "3": 15
+   }
+  }
+ },
+ "DA": {
+  "nombre": "Discapacidad Auditiva",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos del modelo biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias educativas del modelo biopsicosocial"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Enfoques que sustentan la evolución de la Educación Especial"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Principios del enfoque de derechos en la educación inclusiva"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos de una educación inclusiva"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la neurociencia a los procesos de aprendizaje"
+   },
+   {
+    "id": "1.1.7",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la normativa chilena y de la Convención ONU"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Inferir",
+    "nivel": 2,
+    "texto": "Ámbitos de acción de los actores del aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del DS 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Orientaciones técnico-pedagógicas de la Evaluación Diagnóstica Integral"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Sistemas de monitoreo y seguimiento del progreso (DS 170/09)"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Fundamentos y estructura del currículum para responder a la diversidad"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Accesibilidad y diseño universal con enseñanza y evaluación"
+   },
+   {
+    "id": "1.2.7",
+    "eje": "1.2",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Principios para definir adecuaciones curriculares (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.8",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.9",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de objetivos (Decreto 83/15)"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Señales de hipoacusia o pérdida auditiva en el ámbito educativo"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Ámbitos en que el estudiante sordo podría requerir apoyo (PACI)"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Aspectos audiológicos (grado, etiología, momento) y su influencia en el aprendizaje"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Perspectiva socioantropológica: identidad visual, comunidad y lengua propia"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Barreras para el acceso a la información y la comunicación"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias de la estimulación temprana para el desarrollo del lenguaje"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Conocer",
+    "nivel": 1,
+    "texto": "Enfoques educativos: oralista, auditivo verbal, comunicación total, bimodal y bilingüe"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Instrumentos y procedimientos para levantar necesidades de apoyo"
+   },
+   {
+    "id": "2.1.9",
+    "eje": "2.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Sistemas de amplificación (audífonos, FM, implantes) y su aporte al aprendizaje"
+   },
+   {
+    "id": "2.1.10",
+    "eje": "2.1",
+    "verbo": "Conocer",
+    "nivel": 1,
+    "texto": "Medios y recursos visuales que favorecen el aprendizaje"
+   },
+   {
+    "id": "2.1.11",
+    "eje": "2.1",
+    "verbo": "Conocer",
+    "nivel": 1,
+    "texto": "Organizaciones de y para personas sordas y centros de apoyo"
+   },
+   {
+    "id": "2.1.12",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "TIC pertinentes para estudiantes sordos"
+   },
+   {
+    "id": "2.1.13",
+    "eje": "2.1",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Características fonológicas, semánticas, morfosintácticas y pragmáticas de la LSCh"
+   },
+   {
+    "id": "2.1.14",
+    "eje": "2.1",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Lengua de señas como lengua natural de la Comunidad Sorda"
+   },
+   {
+    "id": "2.1.15",
+    "eje": "2.1",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Aportes y conflictos de la comunidad sorda en una sociedad oyente"
+   },
+   {
+    "id": "2.1.16",
+    "eje": "2.1",
+    "verbo": "Inferir",
+    "nivel": 2,
+    "texto": "Rol del Coeducador Sordo en el proceso educativo"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para habilidades psicolingüísticas (comprensión, producción, memoria)"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para las funciones del lenguaje de Halliday y Jakobson"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias para los componentes del lenguaje oral, escrito y señado"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Estrategias para el lenguaje visoespacial con foco en la lengua"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Justificación de estrategias para el lenguaje visoespacial"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Enseñanza de la lengua escrita como segunda lengua"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Métodos de lectoescritura que no parten de la decodificación fonológica"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas para Ciencias Naturales"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas para Ciencias Sociales"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 3,
+    "texto": "Justificación de estrategias para la lengua escrita como segunda lengua"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias que incorporen el canal visual en las asignaturas"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas para Matemática"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Juzgar",
+    "nivel": 3,
+    "texto": "Justificación de estrategias diversificadas en casos concretos"
+   },
+   {
+    "id": "2.2.14",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Trabajo colaborativo con Coeducador Sordo, fonoaudiólogo e intérprete de LSCh"
+   },
+   {
+    "id": "2.2.15",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Justificación de estrategias para la participación de familia y comunidad"
+   },
+   {
+    "id": "2.2.16",
+    "eje": "2.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Participación activa e informada de la familia en el PAI"
+   },
+   {
+    "id": "2.2.17",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Inclusión de estudiantes sordos y familias en convivencia y formación ciudadana"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 7,
+    "2": 1,
+    "3": 0
+   },
+   "1.2": {
+    "1": 6,
+    "2": 5,
+    "3": 0
+   },
+   "2.1": {
+    "1": 6,
+    "2": 14,
+    "3": 0
+   },
+   "2.2": {
+    "1": 1,
+    "2": 6,
+    "3": 14
+   }
+  }
+ },
+ "DV": {
+  "nombre": "Discapacidad Visual",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Fundamentos del modelo biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Implicancias educativas del modelo biopsicosocial y enfoque ecológico funcional"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Fundamentos de la educación inclusiva: derechos, igualdad de oportunidades y calidad"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Aportes de la Convención ONU 2006 y de leyes y decretos chilenos"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Aportes de la neurociencia a los procesos de aprendizaje"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Interpretar",
+    "nivel": 2,
+    "texto": "Ámbitos de acción de los actores del aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del Decreto 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Orientaciones técnico-pedagógicas con la Evaluación Diagnóstica Integral"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Monitoreo y seguimiento de estudiantes con NEE transitorias y permanentes"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Señalar",
+    "nivel": 1,
+    "texto": "Fundamentos y estructura del currículum vigente para la diversidad"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Juzgar",
+    "nivel": 3,
+    "texto": "Aplicación de la accesibilidad y el diseño universal en enseñanza y evaluación"
+   },
+   {
+    "id": "1.2.7",
+    "eje": "1.2",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Principios de las adecuaciones curriculares (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.8",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.9",
+    "eje": "1.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Criterios para adecuaciones curriculares de objetivos (Decreto 83/15)"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Pautas de funcionamiento visual según tareas visuales y grupo etario"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Categorizar",
+    "nivel": 2,
+    "texto": "Grados de pérdida visual, campo visual y grupos de funcionamiento en baja visión"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Ámbitos (cognitivo, social, emocional, familiar, salud) que requieren apoyo"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Sugerir",
+    "nivel": 3,
+    "texto": "Estrategias según antecedentes y diagnósticos de profesionales"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Factores del clima de aula y la cultura escolar que favorecen el aprendizaje"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Procedimientos para evaluar logros según contexto y necesidades de apoyo"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Dimensiones de la evaluación integral: visión, orientación y movilidad, AVD"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Instrumentos para levantar necesidades de apoyo por discapacidad visual"
+   },
+   {
+    "id": "2.1.9",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Educación parvularia como promotora del desarrollo (enfoque ecológico funcional)"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias para las Habilidades de la Vida Diaria"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Orientación y movilidad para un desplazamiento autónomo y seguro"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Inferir",
+    "nivel": 2,
+    "texto": "Recursos y tecnologías de apoyo al acceso a la información en casos concretos"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Definir",
+    "nivel": 1,
+    "texto": "Medidas de accesibilidad: papel, iluminación, ubicación en la sala"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Tiflotecnologías para la participación y el aprendizaje"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Sistemas de lectura y escritura: Braille, macrotipo, sistemas audibles"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Inferir",
+    "nivel": 2,
+    "texto": "Experiencias que eliminan barreras para estudiantes ciegos o con baja visión"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Didáctica específica de la matemática con discapacidad visual"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Señalar",
+    "nivel": 1,
+    "texto": "Materiales lógico-matemáticos: ábaco y materiales en relieve"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas o adecuaciones en Lenguaje y Comunicación"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas o adecuaciones en Matemática"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas o adecuaciones en Ciencias Naturales"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas o adecuaciones en Historia, Geografía y Cs. Sociales"
+   },
+   {
+    "id": "2.2.14",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en otras asignaturas"
+   },
+   {
+    "id": "2.2.15",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Participación informada de la familia en el Plan de Apoyo Individual"
+   },
+   {
+    "id": "2.2.16",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Inclusión de estudiantes y familias en convivencia y formación ciudadana"
+   },
+   {
+    "id": "2.2.17",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Participación de la familia y la comunidad en el aprendizaje"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 3,
+    "2": 3,
+    "3": 2
+   },
+   "1.2": {
+    "1": 6,
+    "2": 5,
+    "3": 3
+   },
+   "2.1": {
+    "1": 4,
+    "2": 6,
+    "3": 3
+   },
+   "2.2": {
+    "1": 5,
+    "2": 13,
+    "3": 7
+   }
+  }
+ },
+ "TEA": {
+  "nombre": "Trastorno del Espectro Autista – Disfasia Severa",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Modelos biopsicosocial, de neurodiversidad y social del autismo"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "El autismo como discapacidad dinámica desde una perspectiva ecológica"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la normativa chilena (leyes, decretos, política de convivencia)"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Enfoques históricos de la Educación Especial"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Principios del enfoque de derechos en la educación inclusiva"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos de la educación inclusiva: derechos, equidad y neurodiversidad"
+   },
+   {
+    "id": "1.1.7",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la neurociencia a los procesos de aprendizaje"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Ámbitos de acción del equipo de aula y del equipo interdisciplinario"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Requisitos y procedimientos del Decreto 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Orientaciones técnico-pedagógicas de la Evaluación Diagnóstica Integral"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Monitoreo y seguimiento de estudiantes con NEE transitorias y permanentes"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Contrastar",
+    "nivel": 2,
+    "texto": "Fundamentos y estructura del currículum vigente para la diversidad"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Accesibilidad y diseño universal en la enseñanza y la evaluación"
+   },
+   {
+    "id": "1.2.7",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Principios de las adecuaciones curriculares (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.8",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.9",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Criterios para adecuaciones curriculares de objetivos (Decreto 83/15)"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Definiciones del TEA según distintos autores"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Áreas de desarrollo que pueden requerir apoyo (intelectual, adaptativa, salud, participación)"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Definición de TEA en CIE-11, DSM-5 y la normativa nacional"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Elementos del contexto escolar al organizar la enseñanza"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Metodologías SAAC, TEACCH y PECS"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Procedimientos de evaluación psicoeducativa por dimensión del desarrollo"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Enfoque ecológico para evaluar estudiantes con TEA-disfasia severa"
+   },
+   {
+    "id": "2.1.8",
+    "eje": "2.1",
+    "verbo": "Contrastar",
+    "nivel": 2,
+    "texto": "Instrumentos y procesos de evaluación del TEA (cualitativa y cuantitativa)"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Herramientas tecnológicas de apoyo a la comunicación (hardware y software)"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Elección de una herramienta tecnológica de comunicación según el caso"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias con SAAC en contextos educativos"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias ligadas a la clase y al PAI para los elementos del lenguaje"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Fundamentación de estrategias de comunicación a partir de casos"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Decisiones pedagógicas para un ambiente organizado y estructurado"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Organización temporal transversal en la planificación"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estrategias para potenciar habilidades sociales"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Elementos del Plan de Apoyo Individual, incluido el proyecto de vida"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Tiempo libre, vida comunitaria y redes"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Fundamentación de estrategias para habilidades adaptativas y sociales en casos"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Funciones ejecutivas de forma transversal en la planificación"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Justificación de estrategias de aprendizaje según necesidades en casos"
+   },
+   {
+    "id": "2.2.14",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Criterios de adecuaciones a los objetivos de aprendizaje en casos concretos"
+   },
+   {
+    "id": "2.2.15",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Didáctica específica de la lectura y la escritura"
+   },
+   {
+    "id": "2.2.16",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Didáctica específica de habilidades lógico-matemáticas"
+   },
+   {
+    "id": "2.2.17",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en Lenguaje y Comunicación"
+   },
+   {
+    "id": "2.2.18",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en Matemática"
+   },
+   {
+    "id": "2.2.19",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en Ciencias Naturales"
+   },
+   {
+    "id": "2.2.20",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Estrategias diversificadas o adecuaciones en Historia, Geografía y Cs. Sociales"
+   },
+   {
+    "id": "2.2.21",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas en Artes, Ed. Física, Tecnología u otras"
+   },
+   {
+    "id": "2.2.22",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Inclusión de estudiantes y familias en convivencia y formación ciudadana"
+   },
+   {
+    "id": "2.2.23",
+    "eje": "2.2",
+    "verbo": "Valorar",
+    "nivel": 3,
+    "texto": "Participación activa de la familia y la comunidad"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 9,
+    "2": 0,
+    "3": 0
+   },
+   "1.2": {
+    "1": 9,
+    "2": 3,
+    "3": 0
+   },
+   "2.1": {
+    "1": 8,
+    "2": 2,
+    "3": 0
+   },
+   "2.2": {
+    "1": 0,
+    "2": 21,
+    "3": 8
+   }
+  }
+ },
+ "DM": {
+  "nombre": "Discapacidad Múltiple",
+  "indicadores": [
+   {
+    "id": "1.1.1",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos del modelo biopsicosocial (AAIDD y CIF de la OMS)"
+   },
+   {
+    "id": "1.1.2",
+    "eje": "1.1",
+    "verbo": "Aplicar",
+    "nivel": 2,
+    "texto": "Fundamentos biopsicosociales para definir apoyos en discapacidad múltiple"
+   },
+   {
+    "id": "1.1.3",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Implicancias educativas de la discapacidad múltiple (enfoque ecológico funcional)"
+   },
+   {
+    "id": "1.1.4",
+    "eje": "1.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Avances y barreras hacia la inclusión según normativas vigentes"
+   },
+   {
+    "id": "1.1.5",
+    "eje": "1.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Enfoques históricos y evolución hacia la diversidad e inclusión"
+   },
+   {
+    "id": "1.1.6",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Fundamentos de la educación inclusiva: derechos e igualdad de oportunidades"
+   },
+   {
+    "id": "1.1.7",
+    "eje": "1.1",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la neurociencia a los procesos de aprendizaje"
+   },
+   {
+    "id": "1.1.8",
+    "eje": "1.1",
+    "verbo": "Analizar",
+    "nivel": 2,
+    "texto": "Decisiones sobre diseño e implementación de apoyos especializados"
+   },
+   {
+    "id": "1.2.1",
+    "eje": "1.2",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Trabajo colaborativo, incluida la familia, para estudiantes con NEEM"
+   },
+   {
+    "id": "1.2.2",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Requisitos y procedimientos del Decreto 170/09 para ingreso y apoyos"
+   },
+   {
+    "id": "1.2.3",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Evaluación diagnóstica integral e interdisciplinaria según orientaciones ministeriales"
+   },
+   {
+    "id": "1.2.4",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Monitoreo y seguimiento del progreso (Decreto 170/09)"
+   },
+   {
+    "id": "1.2.5",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Evaluación integral con información cualitativa (cognitiva, sensorial y otras)"
+   },
+   {
+    "id": "1.2.6",
+    "eje": "1.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Aportes de la accesibilidad universal para estudiantes con NEEM"
+   },
+   {
+    "id": "1.2.7",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Propuestas pedagógicas con accesibilidad universal"
+   },
+   {
+    "id": "1.2.8",
+    "eje": "1.2",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Principios de las adecuaciones curriculares (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.9",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Criterios para adecuaciones curriculares de acceso (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.10",
+    "eje": "1.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Criterios para adecuaciones curriculares de objetivos (Decreto 83/15)"
+   },
+   {
+    "id": "1.2.11",
+    "eje": "1.2",
+    "verbo": "Examinar",
+    "nivel": 2,
+    "texto": "Características de la discapacidad múltiple y su impacto en el aprendizaje"
+   },
+   {
+    "id": "2.1.1",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Plasticidad cerebral para promover el desarrollo y aprendizaje"
+   },
+   {
+    "id": "2.1.2",
+    "eje": "2.1",
+    "verbo": "Distinguir",
+    "nivel": 1,
+    "texto": "Dimensiones del enfoque multidimensional que requieren apoyo"
+   },
+   {
+    "id": "2.1.3",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Aspectos personales y contextuales para determinar necesidades de apoyo"
+   },
+   {
+    "id": "2.1.4",
+    "eje": "2.1",
+    "verbo": "Comprender",
+    "nivel": 1,
+    "texto": "Evaluación psicopedagógica multidimensional e interdisciplinaria con la familia"
+   },
+   {
+    "id": "2.1.5",
+    "eje": "2.1",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Evaluación ecológica con instrumentos especializados"
+   },
+   {
+    "id": "2.1.6",
+    "eje": "2.1",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Estimulación temprana desde el enfoque ecológico funcional"
+   },
+   {
+    "id": "2.1.7",
+    "eje": "2.1",
+    "verbo": "Reconocer",
+    "nivel": 1,
+    "texto": "Enfoque ecológico para evaluar a estudiantes con discapacidad múltiple"
+   },
+   {
+    "id": "2.2.1",
+    "eje": "2.2",
+    "verbo": "Seleccionar",
+    "nivel": 2,
+    "texto": "Recursos tecnológicos, ayudas técnicas y materiales adaptados"
+   },
+   {
+    "id": "2.2.2",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Adecuaciones en Historia, Geografía y Cs. Sociales desde la evaluación integral"
+   },
+   {
+    "id": "2.2.3",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Funciones ejecutivas de forma transversal en el currículum"
+   },
+   {
+    "id": "2.2.4",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Experiencias que potencien la percepción visual, auditiva y táctil"
+   },
+   {
+    "id": "2.2.5",
+    "eje": "2.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Recursos para el planeamiento motor y la ejecución de actividades"
+   },
+   {
+    "id": "2.2.6",
+    "eje": "2.2",
+    "verbo": "Juzgar",
+    "nivel": 3,
+    "texto": "Experiencias que favorezcan el planeamiento motor"
+   },
+   {
+    "id": "2.2.7",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Organización espacial de forma transversal en las asignaturas"
+   },
+   {
+    "id": "2.2.8",
+    "eje": "2.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Sistemas de Comunicación Aumentativa y Alternativa pertinentes"
+   },
+   {
+    "id": "2.2.9",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Sistema de comunicación aumentativa según el nivel comunicativo"
+   },
+   {
+    "id": "2.2.10",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Experiencias para la comunicación en contextos educativos, familiares y comunitarios"
+   },
+   {
+    "id": "2.2.11",
+    "eje": "2.2",
+    "verbo": "Identificar",
+    "nivel": 1,
+    "texto": "Software y hardware (switches, comunicadores) para la participación"
+   },
+   {
+    "id": "2.2.12",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Organización del ambiente del aula para la comunicación"
+   },
+   {
+    "id": "2.2.13",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Transición a la vida activa desde el ciclo parvulario"
+   },
+   {
+    "id": "2.2.14",
+    "eje": "2.2",
+    "verbo": "Incorporar",
+    "nivel": 3,
+    "texto": "Habilidades de la vida diaria (alimentación, vestimenta, autocuidado) en planes individuales"
+   },
+   {
+    "id": "2.2.15",
+    "eje": "2.2",
+    "verbo": "Incorporar",
+    "nivel": 3,
+    "texto": "Participación comunitaria y uso de redes y servicios en planes individuales"
+   },
+   {
+    "id": "2.2.16",
+    "eje": "2.2",
+    "verbo": "Incorporar",
+    "nivel": 3,
+    "texto": "Socialización y participación social en planes individuales"
+   },
+   {
+    "id": "2.2.17",
+    "eje": "2.2",
+    "verbo": "Incorporar",
+    "nivel": 3,
+    "texto": "Deporte adaptado y actividades musicales en el PAI"
+   },
+   {
+    "id": "2.2.18",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas en Lenguaje y Comunicación"
+   },
+   {
+    "id": "2.2.19",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Adecuaciones de acceso u objetivos en Lenguaje y Comunicación"
+   },
+   {
+    "id": "2.2.20",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas en Matemática"
+   },
+   {
+    "id": "2.2.21",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Adecuaciones de acceso o curriculares en Matemática"
+   },
+   {
+    "id": "2.2.22",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Adecuaciones de acceso o curriculares en Ciencias Naturales"
+   },
+   {
+    "id": "2.2.23",
+    "eje": "2.2",
+    "verbo": "Relacionar",
+    "nivel": 2,
+    "texto": "Normativas de educación general y especial con decisiones inclusivas"
+   },
+   {
+    "id": "2.2.24",
+    "eje": "2.2",
+    "verbo": "Decidir",
+    "nivel": 3,
+    "texto": "Estrategias diversificadas en Historia, Geografía y Cs. Sociales"
+   },
+   {
+    "id": "2.2.25",
+    "eje": "2.2",
+    "verbo": "Juzgar",
+    "nivel": 3,
+    "texto": "Fundamentación de estrategias diversificadas o adecuaciones"
+   },
+   {
+    "id": "2.2.26",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Participación informada de la familia en evaluación y planificación de apoyos"
+   },
+   {
+    "id": "2.2.27",
+    "eje": "2.2",
+    "verbo": "Proponer",
+    "nivel": 3,
+    "texto": "Inclusión de estudiantes y familias desde el contexto educativo"
+   },
+   {
+    "id": "2.2.28",
+    "eje": "2.2",
+    "verbo": "Determinar",
+    "nivel": 2,
+    "texto": "Facilitadores y barreras para construir comunidades inclusivas"
+   }
+  ],
+  "cuotasEnsayo": {
+   "1.1": {
+    "1": 5,
+    "2": 4,
+    "3": 0
+   },
+   "1.2": {
+    "1": 3,
+    "2": 9,
+    "3": 0
+   },
+   "2.1": {
+    "1": 6,
+    "2": 1,
+    "3": 1
+   },
+   "2.2": {
+    "1": 3,
+    "2": 8,
+    "3": 20
+   }
+  }
+ }
+}
