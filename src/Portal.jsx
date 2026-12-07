@@ -11,7 +11,7 @@ const NIVELES = [
     nombre: "Educación Especial",
     icono: "🧩",
     areas: [
-      { id: "dea", nombre: "Dificultades Específicas del Aprendizaje (DEA)", detalle: "322 preguntas · 2017–2024 · ensayo tipo ECEP", tipo: "dea" },
+      { id: "dea", nombre: "Dificultades Específicas del Aprendizaje (DEA)", detalle: "350 preguntas · 2017–2024 · ensayo tipo ECEP", tipo: "dea" },
       { id: "di", nombre: "Discapacidad Intelectual" },
       { id: "tel", nombre: "Trastorno Específico del Lenguaje" },
       { id: "tea", nombre: "Trastorno del Espectro Autista" },
