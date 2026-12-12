@@ -4,16 +4,16 @@
 **Fecha**: 8-12 Sep 2025
 
 ### PLAN
-- Agregar cronómetro de 2 horas con pausa/reinicio
+- Agregar cronómetro 2 horas
 
 ### DO
-- [x] Crear Timer.jsx
-- [x] Integrar en App.jsx
+- [x] Timer.jsx creado
+- [x] Integrado en App.jsx
 - [x] Deploy en Netlify
 
 ### CHECK
-- Funciona en desktop ✅
-- Funciona en móvil ✅
+- Desktop: ✅
+- Móvil: ___
 - Feedback: ___
 
 ### ACT
