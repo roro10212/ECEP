@@ -3,8 +3,13 @@ import { useState, useEffect, lazy, Suspense } from "react";
 const QuizDEA = lazy(() => import("./App.jsx"));
 const QuizBanco = lazy(() => import("./QuizBanco.jsx"));
 
-// Catálogo de áreas. Para sumar una nueva: agregar su banco en src/data/bancos/<id>.json
-// y una entrada aquí con `cargar`. Las que no tienen `cargar` se muestran como "Próximamente".
+// Bancos generados por herramientas/construir_banco.py. Cada uno se descarga solo al abrirlo.
+import indiceBancos from "./data/bancos/indice.json";
+const archivosBanco = import.meta.glob(["./data/bancos/*.json", "!./data/bancos/indice.json"]);
+
+// Áreas por nivel. Las que ya tienen banco en indice.json aparecen como tarjeta
+// automáticamente; el resto se muestra como "Próximamente". Un área nueva que no
+// esté en esta lista igual aparece, al final de su nivel.
 const NIVELES = [
   {
     id: "especial",
@@ -25,7 +30,7 @@ const NIVELES = [
     nombre: "Educación Básica",
     icono: "📘",
     areas: [
-      { id: "basica-matematica", nombre: "Matemática", detalle: "151 preguntas · 2017–2024", cargar: () => import("./data/bancos/basica-matematica.json") },
+      { id: "basica-matematica", nombre: "Matemática" },
       { id: "basica-lenguaje", nombre: "Lenguaje y Comunicación" },
       { id: "basica-generalista", nombre: "Generalista" },
       { id: "basica-historia", nombre: "Historia, Geografía y Cs. Sociales" },
@@ -50,6 +55,22 @@ const NIVELES = [
     areas: [{ id: "parvularia", nombre: "Educación Parvularia" }],
   },
 ];
+
+// Une el catálogo con los bancos disponibles en indice.json.
+for (const b of indiceBancos) {
+  let nivel = NIVELES.find((n) => n.nombre === b.nivel);
+  if (!nivel) {
+    nivel = { id: b.nivel, nombre: b.nivel, icono: "📙", areas: [] };
+    NIVELES.push(nivel);
+  }
+  let a = nivel.areas.find((x) => x.id === b.id);
+  if (!a) nivel.areas.push((a = { id: b.id, nombre: b.nombre }));
+  const archivo = archivosBanco[`./data/bancos/${b.id}.json`];
+  if (archivo) {
+    a.cargar = archivo;
+    a.detalle = `${b.preguntas} preguntas · ${b.años}`;
+  }
+}
 
 const todasLasAreas = NIVELES.flatMap((n) => n.areas.map((a) => ({ ...a, nivel: n.nombre })));
 const disponible = (a) => a.tipo === "dea" || !!a.cargar;

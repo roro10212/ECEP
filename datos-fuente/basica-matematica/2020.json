@@ -1,0 +1,629 @@
+{
+ "año": 2020,
+ "cuadernillo": "CPEIP – Instrumento ECEP 66.SC-M(20), con claves oficiales",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 D 2 D 3 C 4 A 5 B 6 D 7 A 8 C 9 A 10 D 11 C 12 D 13 A 14 D 15 A 16 B 17 C 18 D 19 D 20 C 21 C 22 B 23 B 24 B 25 C 26 B 27 C 28 C 29 D 30 D 31 A 32 A 33 B 34 B 35 C 36 B 37 C 38 B 39 C 40 C 41 C 42 A 43 D 44 D 45 A 46 B 47 D 48 B 49 B 50 B 51 A 52 D 53 B 54 A 55 A 56 C 57 C 58 C 59 D 60 A",
+ "pendientes": [
+  3,
+  9,
+  10,
+  18,
+  20,
+  21,
+  22,
+  25,
+  26,
+  29,
+  31,
+  55
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Datos y probabilidades",
+   "q": "¿En cuál de las siguientes opciones el conjunto M es una muestra de la población que define el conjunto P?",
+   "opts": [
+    "P: Gatos callejeros de una ciudad – M: Gatos vacunados de la ciudad.",
+    "P: Libros editados en Chile – M: Libros en el catálogo de la Biblioteca Nacional.",
+    "P: 1500 familias de una región del país – M: Familias con tres o más hijos del país.",
+    "P: Los estudiantes hombres de un colegio – M: Estudiantes hombres daltónicos del colegio."
+   ],
+   "answer": "D",
+   "exp": "Solo en D todos los elementos de M pertenecen a P: los estudiantes hombres daltónicos son parte de los estudiantes hombres del colegio."
+  },
+  {
+   "n": 2,
+   "area": "Datos y probabilidades",
+   "q": "Si se lanzan dos dados convencionales y se desea observar la suma de los puntos, ¿cuál es el espacio muestral asociado a este evento?",
+   "opts": [
+    "{Par, impar}.",
+    "{3, 5, 7, 9, 11}.",
+    "{1, 2, 3, 4, 5, 6}.",
+    "{2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}."
+   ],
+   "answer": "D",
+   "exp": "La suma mínima es 1 + 1 = 2 y la máxima es 6 + 6 = 12."
+  },
+  {
+   "n": 4,
+   "area": "Datos y probabilidades",
+   "q": "¿Cuál es la probabilidad de que un matrimonio con cuatro hijos tenga exactamente dos niños? Suponga que es igualmente probable dar a luz un niño que una niña y que el género de cualquier hijo no influye en el género del otro.",
+   "opts": [
+    "3/8",
+    "3/4",
+    "1/2",
+    "1/4"
+   ],
+   "answer": "A",
+   "exp": "Hay 2⁴ = 16 combinaciones y 6 de ellas tienen exactamente dos niños: 6/16 = 3/8."
+  },
+  {
+   "n": 5,
+   "area": "Datos y probabilidades",
+   "q": "¿Cuál de las siguientes opciones representa una situación problemática que implica determinar probabilidades mediante experimentos con eventos equiprobables?",
+   "opts": [
+    "¿Cuál es la probabilidad de que un automóvil sea impactado por un meteorito este mes?",
+    "¿Cuál es la probabilidad de ganar en una rifa de 100 números, si se compra el número 5?",
+    "¿Cuál es la probabilidad de que al elegir una lata de conserva de jurel en un supermercado, esta tenga una abolladura?",
+    "¿Cuál es la probabilidad de que un adulto que se seleccionó para un puesto de trabajo aleatoriamente, tenga exactamente 4 hijos varones?"
+   ],
+   "answer": "B",
+   "exp": "En una rifa cada número tiene la misma probabilidad de salir: 1/100."
+  },
+  {
+   "n": 6,
+   "area": "Datos y probabilidades",
+   "q": "¿Cuál de los siguientes sucesos no es aleatorio?",
+   "opts": [
+    "Obtener una cara y un sello al lanzar dos monedas.",
+    "Obtener una suma mayor que cinco al lanzar dos dados convencionales.",
+    "Obtener una cara al lanzar una moneda.",
+    "Obtener un número natural al lanzar un dado convencional."
+   ],
+   "answer": "D",
+   "exp": "Todo resultado de un dado convencional es un número natural: es un suceso seguro, no aleatorio."
+  },
+  {
+   "n": 7,
+   "area": "Datos y probabilidades",
+   "q": "La nota promedio de un examen de Álgebra en la universidad fue 4,9. Si el 10 % del total de alumnos que rindió el examen obtuvo nota 4,0, ¿cuál es el promedio de las notas de los alumnos restantes?",
+   "opts": [
+    "5,0",
+    "5,1",
+    "5,3",
+    "5,8"
+   ],
+   "answer": "A",
+   "exp": "4,9 = 0,1 · 4,0 + 0,9 · x, entonces 0,9x = 4,5 y x = 5,0."
+  },
+  {
+   "n": 8,
+   "area": "Datos y probabilidades",
+   "q": "Si la media de una distribución de tres valores es menor que la moda, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
+   "opts": [
+    "La mediana es menor que la moda.",
+    "La media se encuentra entre la moda y la mediana.",
+    "La mediana es igual que la moda.",
+    "La mediana es menor que el mayor de los valores de la muestra."
+   ],
+   "answer": "C",
+   "exp": "Con tres valores, si hay moda es porque dos valores son iguales; ordenados, uno de ellos queda al centro, así que la mediana coincide con la moda."
+  },
+  {
+   "n": 11,
+   "area": "Números",
+   "q": "Don Enrique tiene 5 hijos: Andrés, Matías, Fernanda, Constanza y Nicolás. Andrés es el mayor de todos. Matías no es el menor, pero es menor que Fernanda. Constanza es mayor que Nicolás. ¿Cuál de las siguientes opciones contiene la información necesaria para ordenar por edades a los hijos de don Enrique?",
+   "opts": [
+    "Nicolás es menor que Fernanda.",
+    "Fernanda es mayor que Constanza.",
+    "Constanza es menor que Matías.",
+    "No hace falta información adicional."
+   ],
+   "answer": "C",
+   "exp": "Con C queda Andrés > Fernanda > Matías > Constanza > Nicolás."
+  },
+  {
+   "n": 12,
+   "area": "Números",
+   "q": "Sean p y q dos números enteros distintos de cero. ¿Cuál de las siguientes afirmaciones es siempre verdadera?",
+   "opts": [
+    "El opuesto aditivo de p es negativo.",
+    "La suma (p + q) es mayor que p y es mayor que q.",
+    "La diferencia (p − q) es menor que p y es menor que q.",
+    "El valor de p se encuentra entre (p + q) y (p − q)."
+   ],
+   "answer": "D",
+   "exp": "p + q y p − q están a la misma distancia |q| de p, uno a cada lado."
+  },
+  {
+   "n": 13,
+   "area": "Números",
+   "q": "La distancia entre los planetas del sistema solar y el Sol (en km) es: Mercurio 57 910 000; Venus 108 200 000; Tierra 146 600 000; Marte 227 940 000; Júpiter 778 330 000; Saturno 1 429 400 000; Urano 2 870 990 000; Neptuno 4 504 300 000. ¿Cuál de las siguientes opciones, expresadas en notación científica, representa aproximadamente cuántos kilómetros más hay de distancia entre Urano y el Sol con respecto a Venus y el Sol?",
+   "opts": [
+    "2,76 · 10⁹",
+    "2,97 · 10⁹",
+    "2,76 · 10¹⁰",
+    "1,79 · 10⁹"
+   ],
+   "answer": "A",
+   "exp": "2 870 990 000 − 108 200 000 = 2 762 790 000 ≈ 2,76 · 10⁹."
+  },
+  {
+   "n": 14,
+   "area": "Números",
+   "q": "Mónica juega con su saltarina. Se da una sola vez impulso de altura h y luego rebota hasta parar. Cada rebote alcanza dos tercios de la altura del rebote anterior. Si h = 1 metro, ¿qué expresión permite determinar la altura, en metros, que alcanza Mónica en el rebote enésimo?",
+   "opts": [
+    "n/3",
+    "2n/3",
+    "(1/3)ⁿ",
+    "(2/3)ⁿ"
+   ],
+   "answer": "D",
+   "exp": "Cada rebote multiplica la altura por 2/3: después de n rebotes, 1 · (2/3)ⁿ."
+  },
+  {
+   "n": 15,
+   "area": "Números",
+   "q": "¿Cuál es el doble de 2^(2x+3)?",
+   "opts": [
+    "2^(2x+4)",
+    "2^(4x+6)",
+    "4^(2x+3)",
+    "4^(4x+6)"
+   ],
+   "answer": "A",
+   "exp": "2 · 2^(2x+3) = 2^(2x+3+1) = 2^(2x+4)."
+  },
+  {
+   "n": 16,
+   "area": "Números",
+   "q": "En tres cines A, B y C de un multicine se exhibe una película durante una semana, con una asistencia de público en la razón 3 : 4 : 6, respectivamente. Si en la sala A hubo 2 100 espectadores, ¿cuántas personas asistieron, en total, a los cines B y C?",
+   "opts": [
+    "4 200",
+    "7 000",
+    "7 200",
+    "9 100"
+   ],
+   "answer": "B",
+   "exp": "Cada parte vale 2 100 : 3 = 700. B + C = (4 + 6) · 700 = 7 000."
+  },
+  {
+   "n": 17,
+   "area": "Números",
+   "q": "Si el 30 % de A equivale al 20 % de B, ¿en qué razón están A y B?",
+   "opts": [
+    "2/5",
+    "1/2",
+    "2/3",
+    "3/2"
+   ],
+   "answer": "C",
+   "exp": "0,3A = 0,2B, entonces A/B = 0,2/0,3 = 2/3."
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "¿Cuál de las siguientes tablas muestra una relación directamente proporcional entre las variables x e y?",
+   "opts": [
+    "x: 1, 2, 3, 4 → y: 1, 4, 9, 16",
+    "x: 1, 2, 3, 4 → y: −1, 0, 1, 2",
+    "x: 1, 2, 3, 4 → y: 3, 5, 7, 9",
+    "x: 1, 2, 3, 4 → y: 8, 16, 24, 32"
+   ],
+   "answer": "D",
+   "exp": "Solo en D el cociente y/x es constante (8)."
+  },
+  {
+   "n": 23,
+   "area": "Geometría",
+   "q": "¿Cuál de las siguientes opciones podría corresponder a la razón en que se encuentran los ángulos interiores de un triángulo rectángulo?",
+   "opts": [
+    "3:4:5",
+    "3:4:7",
+    "1:2:4",
+    "2:4:5"
+   ],
+   "answer": "B",
+   "exp": "En un triángulo rectángulo el ángulo recto es la suma de los otros dos: 7 = 3 + 4 (ángulos de 38,6°, 51,4° y 90°)."
+  },
+  {
+   "n": 24,
+   "area": "Geometría",
+   "q": "Se tiene una caja con forma de prisma rectangular, con 12 lápices de colores ubicados uno al lado del otro. Los lápices son cilíndricos y miden 20 centímetros de largo y 6 milímetros de radio basal. ¿Cuál de las siguientes operaciones corresponde al volumen de esta caja?",
+   "opts": [
+    "0,6 · 12 · 20 cm³",
+    "1,2 · 12 · 1,2 · 20 cm³",
+    "3,14 · (0,6)² · 12 · 20 cm³",
+    "3,14 · (1,2)² · 12 · 20 cm³"
+   ],
+   "answer": "B",
+   "exp": "Cada lápiz ocupa 1,2 cm de diámetro: la caja mide 1,2 · 12 de ancho, 1,2 de alto y 20 de largo."
+  },
+  {
+   "n": 27,
+   "area": "Geometría",
+   "q": "La fórmula del área lateral de un cilindro de radio r y altura h es A = 2πrh. Si en un cilindro de área lateral C tanto el radio como su altura se triplican, ¿cuál será el área lateral del nuevo cilindro?",
+   "opts": [
+    "3C",
+    "6C",
+    "9C",
+    "27C"
+   ],
+   "answer": "C",
+   "exp": "2π(3r)(3h) = 9 · 2πrh = 9C."
+  },
+  {
+   "n": 28,
+   "area": "Geometría",
+   "q": "Si cada lado de un cuadrado se disminuye en 3 cm, su área es 81 cm². ¿Cuánto mide el perímetro del cuadrado original?",
+   "opts": [
+    "24 cm",
+    "36 cm",
+    "48 cm",
+    "144 cm"
+   ],
+   "answer": "C",
+   "exp": "El lado reducido mide 9 cm, así que el original mide 12 cm y su perímetro 48 cm."
+  },
+  {
+   "n": 30,
+   "area": "Geometría",
+   "q": "Se desea construir una teselación semirregular ocupando dos figuras geométricas, una de las cuales es un hexágono regular. ¿Cuál de las siguientes figuras se puede utilizar?",
+   "opts": [
+    "Un cuadrado.",
+    "Un pentágono regular.",
+    "Un triángulo rectángulo isósceles.",
+    "Un triángulo equilátero."
+   ],
+   "answer": "D",
+   "exp": "En cada vértice: 2 hexágonos (240°) + 2 triángulos equiláteros (120°) = 360°."
+  },
+  {
+   "n": 32,
+   "area": "Álgebra",
+   "q": "Los gastos G de una casa se pueden expresar como G = 3p + x, donde p es una constante y x varía entre (2/3)p y (5/2)p. ¿Entre qué valores varía el gasto G de la casa?",
+   "opts": [
+    "(11/3)p y (11/2)p",
+    "(2/3)p y (5/2)p",
+    "(5/3)p y (8/2)p",
+    "2p y (5/2)p"
+   ],
+   "answer": "A",
+   "exp": "3p + (2/3)p = (11/3)p y 3p + (5/2)p = (11/2)p."
+  },
+  {
+   "n": 33,
+   "area": "Álgebra",
+   "q": "En una competencia, un alumno recoge un banderín en la partida, corre 1 metro y lo pone en el suelo. Luego vuelve a la partida, recoge otro banderín, corre 2 metros y lo pone en el suelo, y así sucesivamente (cada banderín se ubica 1 metro más lejos que el anterior). ¿Cuántos metros ha corrido en total cuando está en la partida recogiendo el banderín (n + 1)?",
+   "opts": [
+    "2n + 2",
+    "n² + n",
+    "2n",
+    "n² + 3n + 3"
+   ],
+   "answer": "B",
+   "exp": "Por el banderín k corre k metros de ida y k de vuelta. Tras n banderines: 2(1 + 2 + … + n) = n(n + 1) = n² + n."
+  },
+  {
+   "n": 34,
+   "area": "Álgebra",
+   "q": "El perímetro de un rectángulo es P = (2a + 8b + 2c) cm y uno de sus lados mide (b + 3c) cm. ¿Cuánto mide el otro lado?",
+   "opts": [
+    "(a + 3b + 4c) cm",
+    "(a + 3b − 2c) cm",
+    "(2a + 6b + 8c) cm",
+    "(2a + 6b − 4c) cm"
+   ],
+   "answer": "B",
+   "exp": "El semiperímetro es a + 4b + c. Le restamos (b + 3c): a + 3b − 2c."
+  },
+  {
+   "n": 35,
+   "area": "Álgebra",
+   "q": "¿Cuál de las siguientes preguntas es posible responder al resolver la ecuación 3x + (2x − 5) = 25?",
+   "opts": [
+    "Si al triple de un número se le suma la diferencia entre 5 y el doble del número, se obtiene 25. ¿Cuál es el número?",
+    "En un canasto hay 25 paltas, algunas de cáscara verde y otras de cáscara negra. ¿Cuántas paltas de cáscara verde hay, si al sacar 5 de ellas, las paltas quedan a una razón de 3 : 2?",
+    "En un entrenamiento de fútbol, Pedro convirtió el doble de goles que Martín, y Vicente convirtió 5 goles menos que Pedro. Si entre los tres hicieron 25 goles, ¿cuántos goles realizó Martín?",
+    "Si el quíntuple de un número es 20, ¿cuál es el número?"
+   ],
+   "answer": "C",
+   "exp": "Martín x, Pedro 2x, Vicente 2x − 5: x + 2x + (2x − 5) = 3x + (2x − 5) = 25."
+  },
+  {
+   "n": 36,
+   "area": "Álgebra",
+   "q": "Una imagen muestra las edades de los integrantes de una familia: los padres tienen 50 y 48 años, y los hijos 12 y 5 años. ¿En cuál de las siguientes ecuaciones la incógnita x representa la diferencia entre la suma de las edades de los padres y la suma de las edades de los hijos?",
+   "opts": [
+    "(50 − 48) + (12 − 5) = x",
+    "50 + 48 = 12 + 5 + x",
+    "(50 − 48) − (12 − 5) = x",
+    "50 + 48 = x + 12 − 5"
+   ],
+   "answer": "B",
+   "exp": "Si x = (50 + 48) − (12 + 5), entonces 50 + 48 = 12 + 5 + x."
+  },
+  {
+   "n": 37,
+   "area": "Álgebra",
+   "q": "La variable p puede tomar cualquier valor entre 4 y 50, mientras que la variable q varía entre 5 y 20. Si ninguna de ellas toma los valores extremos, ¿cuántos valores enteros puede tomar la expresión p/q?",
+   "opts": [
+    "2",
+    "4",
+    "9",
+    "10"
+   ],
+   "answer": "C",
+   "exp": "p/q varía entre 4/20 = 0,2 y 50/5 = 10, sin alcanzarlos: los enteros posibles son 1 a 9."
+  },
+  {
+   "n": 38,
+   "area": "Álgebra",
+   "q": "Un profesor calcula la calificación según el puntaje x: entre 0 y 18 puntos, f(x) = x/6 + 1; entre 18 y 30 puntos, g(x) = x/4 − 1/2. Si un estudiante obtiene 9 puntos y otro 27, ¿cuántos puntos de calificación tienen de diferencia?",
+   "opts": [
+    "3,00",
+    "3,75",
+    "4,00",
+    "4,50"
+   ],
+   "answer": "B",
+   "exp": "f(9) = 1,5 + 1 = 2,5 y g(27) = 6,75 − 0,5 = 6,25. Diferencia: 3,75."
+  },
+  {
+   "n": 39,
+   "area": "Álgebra",
+   "q": "Sean P y Q dos conjuntos definidos por P = {1, 2, 3} y Q = {1, 2, 3, 4}. ¿Qué opción muestra una función definida de P en Q?",
+   "opts": [
+    "(1, 2), (2, 3)",
+    "(1, 1), (1, 2), (1, 3)",
+    "(1, 2), (2, 2), (3, 2)",
+    "(1, 2), (2, 3), (3, 4), (1, 4)"
+   ],
+   "answer": "C",
+   "exp": "Cada elemento de P tiene exactamente una imagen en Q."
+  },
+  {
+   "n": 40,
+   "area": "Álgebra",
+   "q": "Una empresa telefónica establece sus cobros de acuerdo al tiempo de duración de las llamadas y a la distancia a la que se encuentran las dos personas que se comunican. ¿Qué opción es correcta en relación con la variable dependiente y la independiente?",
+   "opts": [
+    "El cobro es variable independiente y la duración es variable dependiente.",
+    "El cobro es variable independiente y la distancia es variable dependiente.",
+    "La duración es variable independiente y el cobro es variable dependiente.",
+    "La duración es variable independiente y la distancia es variable dependiente."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 41,
+   "area": "Didáctica",
+   "q": "Un profesor de 8° Básico trabaja la multiplicación y división de números racionales. Una estudiante señala: “Cuando multiplico dos enteros positivos, siempre obtengo un resultado mayor a esos números. ¿Pasa lo mismo cuando multiplico dos racionales positivos?”. ¿Cuál de las siguientes explicaciones responde de manera precisa y facilita la comprensión del contenido?",
+   "opts": [
+    "El conjunto de los números racionales es una extensión del conjunto de los naturales; por lo tanto, el producto entre racionales positivos mantiene sus propiedades. Desarrollemos como ejemplo 7/3 · 5/2.",
+    "Por definición, el resultado de multiplicar números positivos siempre es positivo; por lo tanto, el producto entre racionales positivos también cumple con esta propiedad. Desarrollemos como ejemplo 7/2 · 5/3.",
+    "El producto entre racionales positivos es mayor a sus factores solo si ambos son mayores a 1; por lo tanto, basta con que un factor sea menor a 1 para que esto ya no se cumpla. Desarrollemos como ejemplo 3/4 · 5/2.",
+    "La representación pictórica del producto de dos racionales positivos corresponde a la intersección gráfica de cada uno de los factores; por lo tanto, el resultado debiese ser menor a estos. Desarrollemos como ejemplo 3/4 · 2/5."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 42,
+   "area": "Didáctica",
+   "q": "Una profesora de 7° Básico trabaja el valor absoluto. Un estudiante pregunta: “¿Por qué cuando hay un signo negativo delante del valor absoluto, el resultado es negativo? Usted dijo que el valor absoluto de cualquier número siempre es positivo”. ¿Cuál de las siguientes explicaciones responde de manera precisa, con un lenguaje comprensible para 7° Básico?",
+   "opts": [
+    "El signo negativo antes de una expresión significa “el opuesto aditivo de”. Como el valor absoluto siempre es mayor o igual a cero, su opuesto aditivo siempre será menor o igual a cero.",
+    "El signo negativo antes de una expresión significa también “cambio de signo”. Como el valor absoluto siempre es mayor o igual a cero, al cambiar el signo, el resultado obtenido siempre será menor o igual a cero.",
+    "El signo negativo antes de una expresión es equivalente a utilizar la regla de los signos en el producto de números enteros. Como el valor absoluto siempre es mayor o igual a cero, dado que “más por menos es menos”, el resultado siempre será menor o igual a cero.",
+    "El signo negativo antes de una expresión es equivalente a que hubiera un número negativo antes de un paréntesis. Como el valor absoluto siempre es mayor o igual a cero y el signo negativo cambia de signo dentro del paréntesis, su valor siempre será menor o igual a cero."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 43,
+   "area": "Didáctica",
+   "q": "Un docente de 5° Básico trabaja el objetivo “Reconocer fracciones equivalentes”. Una estudiante le comenta que aún no comprende por qué dos fracciones que se ven distintas pueden ser equivalentes, y muestra como ejemplo 2/4 y 1/2. Considerando los conocimientos previos esperables en 5° Básico, ¿de qué manera podría responder el docente para facilitar la comprensión?",
+   "opts": [
+    "Para verificar si dos fracciones son equivalentes, multiplica cruzado los números y obtendrás el mismo resultado: 1/2 = 2/4 ↔ 4 · 1 = 2 · 2.",
+    "Para verificar si dos fracciones son equivalentes, debes compararlas expresadas en su forma irreductible: 2/4 = (2 : 2)/(4 : 2) = 1/2.",
+    "Dos fracciones son equivalentes si ocupan la misma ubicación en la recta numérica (mostrando 1/2 y 2/4 en dos rectas de 0 a 1).",
+    "Dos fracciones son equivalentes si representan las mismas partes de un entero (mostrando regletas divididas en medios y en cuartos)."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 44,
+   "area": "Didáctica",
+   "q": "Un docente de 7° Básico trabaja la media aritmética y desarrolla el ejemplo: la media de 2, 2, 3 y 5 es (2 + 2 + 3 + 5)/4 = 12/4 = 3. Algunos estudiantes no comprenden el desarrollo. ¿Cuál de las siguientes maneras de abordar el ejercicio facilita la comprensión del procedimiento?",
+   "opts": [
+    "Entregando la fórmula x̄ = (x₁ + x₂ + … + xₙ)/n y definiendo xᵢ como cada dato y n como la cantidad de datos.",
+    "Desarrollando la operación como una adición de fracciones de igual denominador: 2/4 + 2/4 + 3/4 + 5/4.",
+    "Utilizando calculadora para determinar promedios, con el fin de evitar que errores de cálculo obstaculicen la aplicación de esta medida de tendencia central.",
+    "Representando el promedio como una repartición equitativa: “Se tienen cuatro bolsas con 2, 2, 3 y 5 fichas. ¿Cuántas fichas habría en cada bolsa si se repartieran para que todas tengan igual cantidad?”."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 45,
+   "area": "Didáctica",
+   "q": "Una docente trabaja la adición de números enteros y busca estrategias que permitan a sus estudiantes aumentar la comprensión de esta operación. ¿Cuál de las siguientes estrategias favorece la comprensión de la adición de números enteros?",
+   "opts": [
+    "Utilización de metáforas que representen la adición.",
+    "Entrega de ejercicios resueltos de adición de números enteros.",
+    "Demostraciones algebraicas de los algoritmos de la adición de números enteros.",
+    "Deducción de reglas nemotécnicas por parte de los estudiantes para resolver adiciones de números enteros."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 46,
+   "area": "Didáctica",
+   "q": "Un profesor de 8° Básico abordará el objetivo “Comprender el concepto de función relacionando dos variables”. Primero explicará el concepto con metáforas de máquinas y luego mostrará la relación entre las variables mediante una actividad que haga transitar a sus estudiantes de ese registro a otro. ¿Cuál de las siguientes actividades es coherente con el objetivo y facilitaría este cambio de registro?",
+   "opts": [
+    "Graficar una función en el plano cartesiano.",
+    "Representar una función a través de una tabla de valores.",
+    "Identificar pares ordenados que pertenecen a una función.",
+    "Formular algebraicamente la expresión que representa a una función."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 47,
+   "area": "Didáctica",
+   "q": "Una profesora de 8° Básico trabaja el objetivo “Comprender el principio combinatorio multiplicativo” y diseñará una actividad para comenzar su clase. ¿Cuál de las siguientes actividades de inicio permitiría que los estudiantes deduzcan este principio?",
+   "opts": [
+    "Determinar las combinaciones totales en el lanzamiento de dos monedas.",
+    "Determinar la probabilidad de un evento que involucre el lanzamiento de una moneda y un dado.",
+    "Determinar el espacio muestral que se obtiene al lanzar dos monedas, utilizando pares ordenados.",
+    "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
+   ],
+   "answer": "D",
+   "exp": "El diagrama de árbol de moneda y dado muestra 2 ramas con 6 sub-ramas cada una: 2 · 6 = 12."
+  },
+  {
+   "n": 48,
+   "area": "Didáctica",
+   "q": "Un profesor de 5° Básico observa que varios alumnos suman fracciones de distinto denominador así: 2/3 + 1/2 = (2 · 2 + 3 · 1)/(3 + 2) = (4 + 3)/5 = 7/5. ¿Cuál de las siguientes estrategias permitiría que comprendan y apliquen correctamente un método simbólico de suma de fracciones con distinto denominador?",
+   "opts": [
+    "Ubicar ambos números en la recta numérica para determinar su distancia al cero y, a partir de la suma de esas distancias, obtener la ubicación del resultado. Luego, identificar la fracción correspondiente y resolver el ejercicio.",
+    "Relacionar la operación con un ejemplo concreto para evidenciar el error. Luego, trabajar su desarrollo simbólico amplificando cada uno de los sumandos para vincularlo al concepto de fracción equivalente y resolverlo con un denominador común.",
+    "Explicar nuevamente el método de suma de fracciones de distinto denominador, utilizando ejemplos con otros valores, para que comprendan mediante la práctica el procedimiento. Luego, solicitarles que retomen el ejercicio.",
+    "Plantear un problema contextualizado en el que se utilicen los sumandos presentes en el ejercicio, de manera que comprendan la adición desde la composición aditiva en situaciones concretas. Luego, solicitar que expresen el resultado numéricamente."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 49,
+   "area": "Didáctica",
+   "q": "Un estudiante de 8° Básico, al calcular la hipotenusa c de un triángulo rectángulo de catetos 5 y 7, escribe: c = √(5² + 7²); c = 5 + 7; c = 12. ¿Cuál de las siguientes actividades le permite identificar el error cometido y corregirlo?",
+   "opts": [
+    "Construir con regla y compás el triángulo de lados 5, 7 y 12.",
+    "Evaluar la expresión a² + b² para distintos valores de a y b, comparar con (a + b)² y luego aplicar la raíz.",
+    "Identificar claramente catetos e hipotenusa en la relación pitagórica a² + b² = c² a través de varios ejemplos.",
+    "Usando tríos pitagóricos, mostrar el orden correcto de las operaciones y utilizar calculadora para verificar los resultados."
+   ],
+   "answer": "B",
+   "exp": "El error es suponer que √(a² + b²) = a + b; comparar a² + b² con (a + b)² lo deja en evidencia."
+  },
+  {
+   "n": 50,
+   "area": "Didáctica",
+   "q": "Un profesor divide al curso en grupos de tres. Cada grupo construye un cono y un cilindro de igual radio y altura, los llena de arroz y compara las cantidades utilizadas. Finalmente, en un plenario se muestran resultados y se extraen conclusiones. ¿Cuál es el objetivo principal de la actividad?",
+   "opts": [
+    "Construir cuerpos de igual base y altura para comparar y estimar sus volúmenes.",
+    "Identificar la relación entre los volúmenes de conos y cilindros con igual radio y altura.",
+    "Identificar la relación entre las áreas totales de conos y cilindros con igual radio y altura.",
+    "Formular conjeturas a partir de experiencias de aprendizaje desarrolladas con uso de material concreto."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 51,
+   "area": "Didáctica",
+   "q": "Un docente de 7° Básico planifica una clase con el objetivo “Reducir términos semejantes en expresiones algebraicas”. ¿Qué aprendizajes previos deben tener logrados los estudiantes necesariamente?",
+   "opts": [
+    "1) Resolver operaciones con números enteros y con números racionales positivos. 2) Identificar los componentes de un término y de una expresión algebraica.",
+    "1) Resolver operaciones con números enteros y con números racionales positivos. 2) Traducir expresiones del lenguaje natural al lenguaje algebraico, y viceversa.",
+    "1) Identificar los componentes de un término y de una expresión algebraica. 2) Traducir expresiones del lenguaje natural al lenguaje algebraico, y viceversa.",
+    "1) Resolver operaciones con números enteros y con números racionales positivos. 2) Representar expresiones algebraicas sencillas de manera concreta, pictórica y simbólica."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 52,
+   "area": "Didáctica",
+   "q": "Un docente trabajará en 7° Básico la comprensión del círculo como lugar geométrico y el cálculo de su perímetro y área. ¿Cuál de los siguientes conocimientos previos de los ejes de Números y Álgebra puede conectarse con estos conceptos geométricos?",
+   "opts": [
+    "Introducción de números irracionales incluyendo el valor de π.",
+    "Proporcionalidad inversa que relaciona el área y el diámetro de un círculo.",
+    "Operatoria con números decimales para la comprensión de las unidades de medida.",
+    "Proporcionalidad directa que relaciona el perímetro y el diámetro de un círculo."
+   ],
+   "answer": "D",
+   "exp": "El perímetro es proporcional al diámetro, con constante π (P = π · d)."
+  },
+  {
+   "n": 53,
+   "area": "Didáctica",
+   "q": "¿Cuál de los siguientes contenidos es un conocimiento previo para la comprensión de la función lineal?",
+   "opts": [
+    "Función afín.",
+    "Proporcionalidad directa.",
+    "Dominios y recorridos de funciones.",
+    "Definición de funciones mediante tablas de valores."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 54,
+   "area": "Didáctica",
+   "q": "En 8° Básico, un profesor revisa el cuaderno de Juan y observa estas resoluciones: 1) (2x + 3)(3x − 4) = 6x² − 12; 2) (5y + 2)(1 + y) = 5y² + 2; 3) (z + 1)(z − 2) = z² − 2. ¿Cuál de las siguientes opciones presenta una posible causa del error?",
+   "opts": [
+    "Extiende la reducción de términos semejantes a las propiedades de la multiplicación entre expresiones algebraicas.",
+    "Desarrolla la multiplicación entre expresiones algebraicas, operando solo los coeficientes numéricos sin su respectiva parte literal.",
+    "Comprende incorrectamente el uso del producto notable “suma por diferencia” y generaliza su aplicación en todo producto entre binomios.",
+    "Aplica la distributividad evidenciando una comprensión equívoca de la propiedad, extendiendo un desarrollo aritmético incorrecto en el registro algebraico."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 56,
+   "area": "Didáctica",
+   "q": "Un docente de 8° Básico evaluará las funciones lineal y afín con este problema: “En una librería, Marta compró 4 gomas de borrar a $3160, y cada goma tenía el mismo precio”. Si uno de los indicadores aborda la relación entre proporcionalidad directa y función lineal, ¿cuál de las siguientes secuencias de ejercicios permitiría obtener una evidencia más completa del logro de este indicador?",
+   "opts": [
+    "1) Determina la expresión que representa el monto por pagar cuando se compran n gomas. 2) ¿Qué tipo de proporcionalidad relaciona las variables precio y cantidad de gomas?",
+    "1) Elabora una tabla de valores con el monto por pagar al comprar 2, 3, 4, 5 y 6 gomas, siendo estas variables directamente proporcionales. 2) ¿Qué tipo de función, lineal o afín, relaciona las variables de la tabla?",
+    "1) Determina la expresión algebraica que representa la función que relaciona la cantidad de gomas compradas con el monto pagado. 2) ¿Qué elemento de la función algebraica anterior corresponde a la constante de proporcionalidad que relaciona ambas variables?",
+    "1) Representa gráficamente la función que relaciona la cantidad de gomas compradas con el monto pagado. 2) ¿Cuál es la constante de proporcionalidad que relaciona las variables precio y cantidad de gomas?"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 57,
+   "area": "Didáctica",
+   "q": "En una evaluación formativa sobre factorización, un estudiante responde: “Determina el perímetro P y el área A de un cuadrado cuyo lado mide (x + 2) cm. Desarrollo: P = 4 · (x + 2) = 4x + 8; A = (x + 2)² = x² + 4. Respuesta: el área es (x² + 4) cm² y el perímetro es (4x + 8) cm”. ¿Cuál de las siguientes retroalimentaciones entregaría al estudiante información útil para mejorar su desempeño?",
+   "opts": [
+    "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Te sugiero utilizar la fórmula del cuadrado del binomio para corregirlo.",
+    "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área, pues la fórmula del cuadrado del binomio es (a + b)² = a² + 2ab + b².",
+    "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área. Desarrolla (x + 2)² como (x + 2) · (x + 2) para obtener el área nuevamente.",
+    "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Léelo nuevamente y respóndelo, esta vez poniendo más atención en cada uno de los términos algebraicos."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 58,
+   "area": "Didáctica",
+   "q": "Una profesora de 6° Básico aborda el objetivo: Demostrar que comprenden los factores y múltiplos identificando números primos y compuestos. ¿Cuál de las siguientes actividades le permitirá evaluar ese objetivo?",
+   "opts": [
+    "Los estudiantes descomponen un número menor que 20 en sus factores primos.",
+    "Los estudiantes clasifican todos los números menores que 20 en primos y compuestos.",
+    "Los estudiantes dan ejemplos de números primos y números compuestos explicando la diferencia.",
+    "Los estudiantes resuelven problemas en diferentes contextos que involucran la aplicación de números primos."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 59,
+   "area": "Didáctica",
+   "q": "En 7° Básico los estudiantes trabajan la adición de números enteros. De acuerdo con las Bases Curriculares vigentes, ¿cuál es el principal objetivo de tratar este contenido?",
+   "opts": [
+    "La comprensión de la adición de números enteros.",
+    "La significación de los símbolos + y – según el contexto.",
+    "La representación concreta, pictórica y simbólica de la adición de números enteros.",
+    "La resolución de problemas en contextos cotidianos que involucran adición de números enteros."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 60,
+   "area": "Didáctica",
+   "q": "En el marco de resolución de problemas de aplicación con funciones afines, ¿cuál es el preconcepto errado más frecuente que tienen los estudiantes?",
+   "opts": [
+    "Las variables se relacionan de forma directamente proporcional, al igual que en el caso de las funciones lineales.",
+    "La pendiente de todas las funciones afines es positiva porque se grafican en el primer cuadrante del plano cartesiano.",
+    "Las variables se relacionan de forma inversamente proporcional a diferencia de lo que pasa con las funciones lineales.",
+    "El intercepto con el eje y de todas las funciones afines es positivo porque se grafican en el primer cuadrante del plano cartesiano."
+   ],
+   "answer": "A"
+  }
+ ]
+}

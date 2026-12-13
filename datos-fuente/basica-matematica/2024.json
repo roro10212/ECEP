@@ -1,0 +1,558 @@
+{
+ "año": 2024,
+ "cuadernillo": "CPEIP – Instrumento ECEP EB-M(24), con claves oficiales",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 A 2 C 3 D 4 A 5 B 6 A 7 B 8 B 9 D 10 D 11 C 12 C 13 D 14 C 15 C 16 A 17 D 18 A 19 B 20 B 21 D 22 D 23 A 24 A 25 A 26 B 27 B 28 C 29 D 30 D 31 D 32 C 33 B 34 D 35 D 36 B 37 C 38 B 39 B 40 B 41 C 42 B 43 C 44 C 45 A 46 C 47 A 48 B 49 B 50 D 51 A 52 C 53 A 54 B 55 C 56 B 57 A 58 C 59 B 60 B",
+ "pendientes": [
+  13,
+  14,
+  23,
+  24,
+  28,
+  31,
+  34,
+  37,
+  38,
+  43,
+  44,
+  45,
+  49,
+  50,
+  51,
+  52,
+  58,
+  59
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Didáctica",
+   "q": "Un docente plantea a sus estudiantes la siguiente actividad: Tres niños tienen, cada uno, una caja con bolitas de colores: Marta tiene 12 bolitas de las cuales 3 son rojas; José tiene 8 bolitas de las cuales 2 son rojas; Carmen tiene 16 bolitas de las cuales 4 son rojas. Utilizando tres cuadrados de igual tamaño, dividiéndolos verticalmente, representen estas tres situaciones y compárenlas entre sí. Considerando el nivel que cursan las y los estudiantes, ¿qué aprendizaje se promueve, principalmente, con la actividad anterior?",
+   "opts": [
+    "Reconocer fracciones equivalentes.",
+    "Identificar fracciones en situaciones cotidianas.",
+    "Conocer múltiplos comunes entre algunos números.",
+    "Identificar numerador y denominador como componentes de una fracción."
+   ],
+   "answer": "A",
+   "exp": "3/12, 2/8 y 4/16 equivalen a 1/4: representarlas en cuadrados iguales lleva a reconocer fracciones equivalentes."
+  },
+  {
+   "n": 2,
+   "area": "Didáctica",
+   "q": "Una docente está planificando sus clases en las que abordará el Objetivo de Aprendizaje: Resolver inecuaciones lineales con coeficientes racionales en el contexto de la resolución de problemas, por medio de representaciones gráficas, simbólicas, de manera manual y/o con software educativo. ¿Qué actividad es adecuada para abordar este objetivo, si es la primera clase planificada?",
+   "opts": [
+    "Utilizar la metáfora de la balanza para explicar de mejor manera cómo funcionan las inecuaciones con coeficientes racionales.",
+    "Utilizar GeoGebra® para determinar el conjunto solución de las inecuaciones resueltas.",
+    "Utilizar desigualdades para determinar expresiones algebraicas que modelen una situación contextualizada y encontrar el conjunto solución.",
+    "Utilizar la recta numérica para deducir propiedades de las desigualdades para resolver inecuaciones con coeficientes racionales."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 3,
+   "area": "Didáctica",
+   "q": "Un docente plantea la siguiente actividad: se tiene un bidón con 6 litros de aceite que se debe depositar en envases de igual tamaño, determinando la cantidad de envases según su capacidad. Luego pregunta: ¿cómo determinaron la cantidad de envases?, ¿alcanza de forma exacta o sobra algo?, si se tiene un bidón con k litros y se distribuye en envases de 1/n litros, ¿cuántos envases se necesitan?, ¿y en envases de m/n litros? Verifique con el bidón de 6 litros y envases de ¾ litro. ¿Cuál es el principal objetivo de esta actividad?",
+   "opts": [
+    "Representar números racionales de forma simbólica y pictórica.",
+    "Resolver problemas que involucran cálculo de volúmenes de cilindros.",
+    "Representar generalizaciones entre números racionales, utilizando expresiones algebraicas.",
+    "Utilizar la multiplicación y división de números racionales en el contexto de la resolución de problemas."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 4,
+   "area": "Didáctica",
+   "q": "Una docente presenta la siguiente actividad a sus estudiantes: a partir de áreas dadas, determinan si es posible que la figura tenga la forma de un cuadrado con lado de medida un número natural y completan una tabla. ¿Cuál es el principal Objetivo de Aprendizaje de la actividad?",
+   "opts": [
+    "Mostrar que comprenden las raíces cuadradas de números naturales, aplicándolas en situaciones geométricas o en la vida cotidiana.",
+    "Utilizar las operaciones de multiplicación y división con los números racionales en el contexto de la resolución de problemas.",
+    "Explicar la multiplicación de potencias de base natural y exponente natural, de manera concreta, pictórica y simbólica.",
+    "Explicar, de manera concreta, pictórica y simbólica, la validez del teorema de Pitágoras y aplicar a la resolución de problemas geométricos y de la vida cotidiana, de manera manual y/o con software educativo."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 5,
+   "area": "Didáctica",
+   "q": "Un docente de sexto básico desea trabajar el siguiente Objetivo de Aprendizaje: Demostrar que comprenden el concepto de área de una superficie en cubos y paralelepípedos, calculando el área de sus redes (plantillas) asociadas. ¿Cuál de las siguientes secuencias de actividades es coherente con el Objetivo de Aprendizaje?",
+   "opts": [
+    "Calcular el área de figuras planas – construir redes de cubos y paralelepípedos – calcular superficies de cubos y paralelepípedos utilizando redes.",
+    "Construir redes de cubos y paralelepípedos – calcular superficies de cubos y paralelepípedos utilizando redes – resolver problemas vinculados a la cantidad de material que se necesita para envolver cubos y paralelepípedos.",
+    "Construir redes de cubos y paralelepípedos – calcular superficies de cubos y paralelepípedos utilizando redes – deducir la forma en que se pueden calcular las superficies de otros prismas rectos.",
+    "Identificar la cantidad de vértices, caras y aristas de cubos y paralelepípedos – calcular el área de figuras planas – construir redes de cubos y paralelepípedos."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 6,
+   "area": "Didáctica",
+   "q": "Un estudiante le señala a la docente de Matemática que no comprende por qué se realiza el siguiente procedimiento al transformar un número mixto a fracción: A c⁄b = (A · b + c) ⁄ b. ¿Cuál de las siguientes estrategias es adecuada para resolver la duda del estudiante?",
+   "opts": [
+    "Representar la fórmula de manera pictórica, descomponiendo el número mixto y construir figuras que representen los enteros y la fracción.",
+    "Deducir la fórmula, descomponiendo el número mixto en suma de enteros y una fracción.",
+    "Resolver ejercicios sobre la transformación de número mixto a fracción, para que de esa manera el estudiante comprenda la fórmula.",
+    "Explicar la fórmula haciendo uso de material concreto para representar los enteros y la fracción."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 7,
+   "area": "Didáctica",
+   "q": "Una docente está trabajando el objetivo: Aplicar el teorema de Pitágoras en la resolución de problemas geométricos. Al revisar la guía formativa, observa que las y los estudiantes logran aplicar el teorema cuando el problema trae el dibujo, pero tienen dificultades cuando deben representar la situación a partir de la información entregada. ¿Cuál de las siguientes intervenciones puede realizar al inicio de la próxima clase para abordar la dificultad detectada?",
+   "opts": [
+    "Analizar los problemas de la guía de trabajo de la clase anterior, pero esta vez con los dibujos dados en todos los problemas.",
+    "Reforzar los conceptos de cateto e hipotenusa, trabajando el desarrollo de conjeturas respecto a relaciones entre estos.",
+    "Construir las representaciones gráficas descritas en los problemas utilizando regla y compás de manera adecuada.",
+    "Resolver los procedimientos matemáticos y gráficos en hojas cuadriculadas que faciliten el desarrollo de los problemas."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 8,
+   "area": "Didáctica",
+   "q": "¿Cuál de las siguientes actividades favorece el planteamiento de conjeturas por parte de las y los estudiantes?",
+   "opts": [
+    "Resuelve las siguientes ecuaciones y comprueba que las soluciones siempre son números racionales: 1) x + 3 = 7; 2) 2x + 3 = 7; 3) 3x + 3 = 7.",
+    "Calcula las siguientes sumas y analiza los resultados. ¿Qué observas? 1) 1 + 3; 2) 1 + 3 + 5; 3) 1 + 3 + 5 + 7.",
+    "Determina el perímetro de los siguientes rectángulos e indica qué observas: uno de lados 3 cm y 4 cm, uno de 4 cm y 6 cm, uno de 6 cm y 9 cm.",
+    "Identifica la ecuación de la recta y usa esa ecuación para completar la tabla."
+   ],
+   "answer": "B",
+   "exp": "Las sumas de impares consecutivos dan 4, 9, 16: el patrón invita a conjeturar que siempre se obtiene un cuadrado perfecto."
+  },
+  {
+   "n": 9,
+   "area": "Didáctica",
+   "q": "Una docente de sexto básico realiza una actividad grupal: las y los estudiantes construyen un barco de papel, lo desarman, identifican cuántas líneas de dobleces hay de cada tipo, encuentran una expresión algebraica para su longitud total según las dimensiones de la hoja y la calculan. Como cada grupo puede usar una estrategia distinta y no hay respuesta única, luego discuten procedimientos y resultados. Según los énfasis curriculares vigentes, ¿por qué es posible afirmar que esta actividad promueve la habilidad de resolver problemas?",
+   "opts": [
+    "Porque los estudiantes aplican procedimientos matemáticos en situaciones contextualizadas, lo cual representa un desafío mayor al de la resolución de un ejercicio rutinario.",
+    "Porque a partir de la secuencia de tareas que conforman la actividad, los estudiantes transitan progresivamente desde un ámbito más concreto y familiar hacia otro más abstracto.",
+    "Porque en la actividad, los estudiantes construyen una versión simplificada de un sistema más complejo, capturando sus elementos clave para expresarlos a través de lenguaje matemático.",
+    "Porque los estudiantes no reciben indicaciones sobre qué procedimiento deben seguir para realizar la actividad, diseñando y analizando sus propias estrategias, y evaluando su pertinencia."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 10,
+   "area": "Didáctica",
+   "q": "Un docente aborda en sexto básico el OA: “Desarrollar y aplicar la fórmula del área de triángulos, paralelogramos y trapecios”. Observa que sus estudiantes aplican correctamente la fórmula, pero no relacionan el área del triángulo con la de un paralelogramo con la misma base y altura. ¿Qué estrategia puede utilizar para que logren entablar esa relación?",
+   "opts": [
+    "Dibujar cuadriláteros a partir de una serie de triángulos dados.",
+    "Construir en una hoja un paralelogramo y luego descomponerlo en dos triángulos, verificando que una base y su respectiva altura corresponden a la base y altura del paralelogramo.",
+    "Pedir a los estudiantes que expliquen a sus compañeros la regla para calcular el área de paralelogramos.",
+    "Construir en una hoja un paralelogramo para que luego lo descompongan en dos triángulos, verificando que el área del triángulo es la mitad del área del paralelogramo."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 11,
+   "area": "Didáctica",
+   "q": "En el marco de los aprendizajes sobre ecuaciones e inecuaciones lineales de sexto básico, se presentan estos contenidos: 1) Inecuaciones de primer grado. 2) Ecuaciones de primer grado sin soluciones. 3) Ecuaciones de primer grado con soluciones únicas. 4) Resolución de problemas con ecuaciones de primer grado. 5) Resolución de problemas aplicando inecuaciones de primer grado. Si la docente planifica de modo que cada contenido considere los conocimientos previos necesarios para el siguiente, ¿qué opción los ordena según este criterio?",
+   "opts": [
+    "4 – 2 – 3 – 5 – 1",
+    "2 – 3 – 1 – 4 – 5",
+    "3 – 2 – 4 – 1 – 5",
+    "2 – 3 – 4 – 1 – 5"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 12,
+   "area": "Didáctica",
+   "q": "Una docente trabajará el OA: Resolver adiciones y sustracciones de fracciones propias e impropias y números mixtos con numeradores y denominadores de hasta dos dígitos. ¿Qué conocimiento previo se necesita para abordar este objetivo?",
+   "opts": [
+    "Amplificación y simplificación.",
+    "Número mixto.",
+    "Mínimo común múltiplo.",
+    "Máximo común divisor."
+   ],
+   "answer": "C",
+   "exp": "Para sumar o restar fracciones de distinto denominador se busca un denominador común, normalmente el mínimo común múltiplo."
+  },
+  {
+   "n": 15,
+   "area": "Didáctica",
+   "q": "Considere los siguientes indicadores de evaluación: • Descubren el efecto que tienen los factores 10, 100 y 1000 en la multiplicación y la división de números decimales. • Utilizan diferentes metáforas para describir la división entre fracciones. • Resuelven problemas que involucran la división de números decimales o la multiplicación de fracciones, de manera concreta, pictórica y simbólica. ¿Con qué Objetivo de Aprendizaje se relacionan?",
+   "opts": [
+    "Explicar la multiplicación y la división de fracciones positivas en contextos conocidos para las y los estudiantes.",
+    "Utilizar potencias de base 10 con exponente natural para resolver problemas.",
+    "Resolver problemas que involucren la multiplicación y la división de fracciones y decimales positivos.",
+    "Demostrar que comprenden la multiplicación y la división de decimales por números naturales de un dígito, múltiplos de 10 y decimales hasta la milésima."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 16,
+   "area": "Didáctica",
+   "q": "Una docente de sexto básico aborda el objetivo: Relacionar la ubicación de un punto en el plano cartesiano con el par ordenado correspondiente, y realizará una evaluación formativa. ¿Cuál de las siguientes secuencias de actividades le permite verificar de manera completa el nivel de logro del objetivo?",
+   "opts": [
+    "1) Identificar las coordenadas de los vértices de figuras 2D ubicadas en el plano cartesiano. 2) Dibujar figuras 2D en el plano cartesiano, dadas las coordenadas de sus vértices.",
+    "1) Identificar las coordenadas de puntos ubicados en el plano cartesiano. 2) Identificar las coordenadas de los vértices de figuras 2D ubicadas en el plano cartesiano.",
+    "1) Ubicar puntos en el plano cartesiano, dadas sus coordenadas. 2) Identificar las coordenadas de puntos en el plano cartesiano, al trasladarlos según un vector dado.",
+    "1) Dibujar figuras 2D en el plano cartesiano, dadas las coordenadas de sus vértices. 2) Identificar el cuadrante en el que se ubican los vértices de figuras 2D en el plano cartesiano."
+   ],
+   "answer": "A",
+   "exp": "La opción A trabaja la relación en ambos sentidos: de la ubicación al par ordenado y del par ordenado a la ubicación."
+  },
+  {
+   "n": 17,
+   "area": "Didáctica",
+   "q": "¿Cuál de los siguientes indicadores de evaluación sería apropiado incluir en una evaluación formativa sobre la descripción de figuras 2D para estudiantes de segundo básico?",
+   "opts": [
+    "Reconocen figuras 2D en el entorno.",
+    "Representan figuras 2D en cuadrículas.",
+    "Construyen figuras 2D con material concreto.",
+    "Identifican el número de lados de figuras 2D."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 18,
+   "area": "Didáctica",
+   "q": "Un docente de enseñanza básica realizó una prueba de Matemática con estas dos preguntas: 1. Resuelve la expresión 7(x – 1)(x – 3) aplicando propiedades de multiplicación y reducción de términos semejantes. 2. Don Pedro fabrica una cantidad fija de kilos de pan diariamente. Si vende la mitad de lo que fabrica a diario en $14.000 y cada kilo vale $700, ¿cuántos kilos fabrica en una semana? (5 puntos). ¿Qué tipo de instrumento es conveniente utilizar para realizar una revisión objetiva?",
+   "opts": [
+    "Pauta de corrección.",
+    "Lista de comprobación.",
+    "Rúbrica holística.",
+    "Pauta de evaluación."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "Sean a y b números naturales múltiplos de 3, c el cociente de a : b, y d el resto. ¿Cuál de las siguientes expresiones es siempre múltiplo de 3?",
+   "opts": [
+    "a : c",
+    "b · c",
+    "b + c",
+    "c + d"
+   ],
+   "answer": "B",
+   "exp": "b es múltiplo de 3, así que b · c también lo es para cualquier c natural."
+  },
+  {
+   "n": 20,
+   "area": "Números",
+   "q": "En la recta numérica, ¿cuál es la distancia que existe entre el sucesor impar de –11 y el antecesor par de –2?",
+   "opts": [
+    "7",
+    "5",
+    "9",
+    "6"
+   ],
+   "answer": "B",
+   "exp": "El sucesor impar de –11 es –9 y el antecesor par de –2 es –4. La distancia es |–4 – (–9)| = 5."
+  },
+  {
+   "n": 21,
+   "area": "Números",
+   "q": "Para hacer un postre para 4 personas se requiere 1 kilogramo y medio de manzanas, medio kilogramo de naranjas y ¾ kilogramo de plátanos. Si se quiere el mismo postre para 10 personas, ¿cuántos kilogramos de fruta se requieren, en total?",
+   "opts": [
+    "2 ¾",
+    "4 ⅜",
+    "5 ½",
+    "6 ⅞"
+   ],
+   "answer": "D",
+   "exp": "Para 4 personas: 1,5 + 0,5 + 0,75 = 2,75 kg. Para 10 personas: 2,75 · 10/4 = 6,875 kg = 6 ⅞ kg."
+  },
+  {
+   "n": 22,
+   "area": "Números",
+   "q": "¿En cuál de las siguientes situaciones las variables involucradas son inversamente proporcionales?",
+   "opts": [
+    "La cantidad de kilogramos de pan y el valor que se debe cancelar al realizar la compra en la panadería.",
+    "La tabla de crecimiento de un infante con relación a estatura y peso de acuerdo con la edad del menor.",
+    "La remuneración mensual que recibe un trabajador en función a la cantidad de días trabajados.",
+    "La cantidad de máquinas iguales de una fábrica y el tiempo que demoran en elaborar la producción."
+   ],
+   "answer": "D",
+   "exp": "Al doble de máquinas iguales, la mitad del tiempo: el producto se mantiene constante."
+  },
+  {
+   "n": 25,
+   "area": "Números",
+   "q": "La matrícula de un establecimiento municipal mixto es de 1.200 estudiantes. Si la matrícula de los hombres es de 540, ¿cuál es la diferencia porcentual entre la matrícula de los hombres y de las mujeres?",
+   "opts": [
+    "10 %",
+    "45 %",
+    "55 %",
+    "100 %"
+   ],
+   "answer": "A",
+   "exp": "Mujeres: 1.200 – 540 = 660. Diferencia: 120, que es el 10 % de 1.200 (55 % – 45 %)."
+  },
+  {
+   "n": 26,
+   "area": "Números",
+   "q": "¿Cómo sería el número si el exponente de la notación científica 5,68 · 10⁸ fuese negativo?",
+   "opts": [
+    "Decimal entre 0 y –1.",
+    "Decimal entre 0 y 1.",
+    "Decimal mayor que 1.",
+    "Decimal menor que –1."
+   ],
+   "answer": "B",
+   "exp": "5,68 · 10⁻⁸ = 0,0000000568: positivo y menor que 1."
+  },
+  {
+   "n": 27,
+   "area": "Números",
+   "q": "¿A qué tipo de número corresponde el valor de la potencia –3²?",
+   "opts": [
+    "Natural.",
+    "Entero negativo.",
+    "Decimal positivo.",
+    "Fraccionario negativo."
+   ],
+   "answer": "B",
+   "exp": "–3² = –(3 · 3) = –9, un entero negativo."
+  },
+  {
+   "n": 29,
+   "area": "Álgebra",
+   "q": "En la secuencia numérica 4, 11, 18, 25, 32, ¿cuál es el patrón de formación que permite encontrar el enésimo término?",
+   "opts": [
+    "n + 7",
+    "5n – 7",
+    "7n + 4",
+    "7n – 3"
+   ],
+   "answer": "D",
+   "exp": "Aumenta de 7 en 7 y para n = 1 vale 4: 7 · 1 – 3 = 4."
+  },
+  {
+   "n": 30,
+   "area": "Álgebra",
+   "q": "¿Cuál es la ecuación que representa la afirmación: un número aumentado en su 30 % da como resultado 169?",
+   "opts": [
+    "x – 0,3x = 169",
+    "x + 0,3 = 169",
+    "x · 0,3 = 169",
+    "x + 0,3x = 169"
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 32,
+   "area": "Álgebra",
+   "q": "En una granja, la cantidad de animales entre patos (p) y cerdos (c) es menor a 56. Se sabe que hay 30 cerdos menos que patos. ¿Cuál de las siguientes inecuaciones permite encontrar el número máximo de cerdos posible en la granja?",
+   "opts": [
+    "c – 30 + c < 56",
+    "c + c + 30 > 56",
+    "c + c + 30 < 56",
+    "c – 30 + c ≥ 56"
+   ],
+   "answer": "C",
+   "exp": "Si hay 30 cerdos menos que patos, p = c + 30. Total: c + (c + 30) < 56."
+  },
+  {
+   "n": 33,
+   "area": "Álgebra",
+   "q": "La suma de tres números pares consecutivos es mayor que 492 y menor o igual que 534. Si c es el mayor de estos tres números, ¿cuál de las siguientes desigualdades muestra la relación descrita?",
+   "opts": [
+    "490 < c ≤ 532",
+    "166 < c ≤ 180",
+    "81 < c ≤ 88",
+    "162 < c ≤ 178"
+   ],
+   "answer": "B",
+   "exp": "Los números son c – 4, c – 2 y c; su suma es 3c – 6. De 492 < 3c – 6 ≤ 534 se obtiene 166 < c ≤ 180."
+  },
+  {
+   "n": 35,
+   "area": "Álgebra",
+   "q": "El valor de las entradas generales al cine en la sala 2D es de $5.800 y la capacidad máxima de la sala es para 200 personas. ¿Cuál es el dominio y cuál el recorrido de la función que modela la venta de entradas y la recaudación de dinero para la sala 2D?",
+   "opts": [
+    "El dominio corresponde al número de entradas disponibles para el cine y el recorrido al dinero recaudado por la venta de entradas de la sala 2D.",
+    "El dominio corresponde al número de entradas disponibles para la sala 2D y el recorrido al dinero recaudado por la venta de entradas al cine.",
+    "El dominio corresponde a la cantidad de entradas vendidas para el cine y el recorrido al dinero recaudado por la venta de esas entradas.",
+    "El dominio corresponde a la cantidad de entradas vendidas para la sala 2D y el recorrido al dinero recaudado por la venta de esas entradas."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 36,
+   "area": "Álgebra",
+   "q": "Una electricista cobra un cargo fijo de $16.000 más $2.000 por hora. ¿Cuál de las siguientes afirmaciones es verdadera?",
+   "opts": [
+    "La variable independiente de esta situación es el cargo fijo que cobra la electricista.",
+    "La variable dependiente es el pago total que recibe la electricista.",
+    "La variable independiente es el valor que cobra la electricista por hora.",
+    "La variable dependiente es el número de horas que trabaja la electricista."
+   ],
+   "answer": "B",
+   "exp": "El pago total depende de las horas trabajadas (variable independiente)."
+  },
+  {
+   "n": 39,
+   "area": "Geometría",
+   "q": "¿Con cuál de las siguientes opciones de medidas de segmentos es posible construir un triángulo?",
+   "opts": [
+    "4 cm, 3 cm y 1 cm.",
+    "20 cm, 21 cm y 2 cm.",
+    "5 cm, 5 cm y 12 cm.",
+    "8 cm, 3 cm y 3 cm."
+   ],
+   "answer": "B",
+   "exp": "Desigualdad triangular: cada lado debe ser menor que la suma de los otros dos. Solo se cumple con 20, 21 y 2."
+  },
+  {
+   "n": 40,
+   "area": "Geometría",
+   "q": "En el contexto de las propiedades de los polígonos, ¿cuál de las siguientes afirmaciones es correcta?",
+   "opts": [
+    "Los triángulos isósceles tienen 3 ejes de simetría.",
+    "Los rombos poseen 2 ejes de simetría.",
+    "Los rectángulos tienen 4 ejes de simetría.",
+    "Las circunferencias de radio 3 cm tienen 2 ejes de simetría."
+   ],
+   "answer": "B",
+   "exp": "Los ejes de simetría del rombo son sus dos diagonales."
+  },
+  {
+   "n": 41,
+   "area": "Geometría",
+   "q": "En un paralelogramo cuya área es de 15 cm², la base mide (x + 4) cm y la altura (x – 4) cm. ¿Cuál es la medida de la base?",
+   "opts": [
+    "√31 cm.",
+    "(√31 – 4) cm.",
+    "(√31 + 4) cm.",
+    "2(√31 + 4) cm."
+   ],
+   "answer": "C",
+   "exp": "(x + 4)(x – 4) = x² – 16 = 15, entonces x = √31 y la base mide √31 + 4 cm."
+  },
+  {
+   "n": 42,
+   "area": "Geometría",
+   "q": "Se tiene un pentágono irregular de ángulos α, β, γ, δ y ε. Si m(∢α) = 135°, m(∢β) = 108°, m(∢γ) = 83° y m(∢α) = m(∢δ), ¿cuánto mide el ángulo ε?",
+   "opts": [
+    "34°",
+    "79°",
+    "107°",
+    "259°"
+   ],
+   "answer": "B",
+   "exp": "Los ángulos interiores de un pentágono suman 540°: 540 – (135 + 108 + 83 + 135) = 79°."
+  },
+  {
+   "n": 46,
+   "area": "Geometría",
+   "q": "Un granjero tiene un corral de gallinas de forma rectangular. Si para aumentar su capacidad decide aumentar todas sus medidas en un 10 %, ¿qué sucede con el perímetro y el área delimitados por este corral?",
+   "opts": [
+    "Tanto el perímetro como el área aumentan en un 21 %.",
+    "Tanto el perímetro como el área aumentan en un 40 %.",
+    "El perímetro aumenta en un 10 % y el área en un 21 %.",
+    "El perímetro aumenta en un 10 % y el área en un 40 %."
+   ],
+   "answer": "C",
+   "exp": "El perímetro crece en el mismo factor (1,1); el área en 1,1² = 1,21, es decir, un 21 %."
+  },
+  {
+   "n": 47,
+   "area": "Geometría",
+   "q": "¿Cuál de las siguientes figuras geométricas tiene más de dos ejes de simetría?",
+   "opts": [
+    "Cuadrado.",
+    "Rombo.",
+    "Rectángulo.",
+    "Trapecio."
+   ],
+   "answer": "A",
+   "exp": "El cuadrado tiene 4 ejes de simetría: 2 diagonales y 2 medianas."
+  },
+  {
+   "n": 48,
+   "area": "Geometría",
+   "q": "ABCD es un rectángulo y EFCD un paralelogramo, con E y F pertenecientes a la recta AB; además, los segmentos EA y FB son congruentes. ¿Cuál de las siguientes afirmaciones es verdadera?",
+   "opts": [
+    "Perímetro EFCD = Perímetro ABCD.",
+    "Área EFCD = Área ABCD.",
+    "Área EAD < Área FBC.",
+    "Área AFCD = 4 · Área FBC."
+   ],
+   "answer": "B",
+   "exp": "Ambos comparten la base DC y la misma altura, por lo que tienen igual área."
+  },
+  {
+   "n": 53,
+   "area": "Datos y probabilidades",
+   "q": "En una bodega se guardan 60 cajones con naranjas. 40 de ellos tienen en promedio 19 naranjas cada uno y los 20 restantes tienen 25 naranjas cada uno. ¿Cuántas naranjas tienen en promedio los cajones de la bodega?",
+   "opts": [
+    "21 naranjas.",
+    "22 naranjas.",
+    "25 naranjas.",
+    "No se puede determinar con la información dada."
+   ],
+   "answer": "A",
+   "exp": "(40 · 19 + 20 · 25) / 60 = (760 + 500) / 60 = 21."
+  },
+  {
+   "n": 54,
+   "area": "Datos y probabilidades",
+   "q": "Un recinto de eventos infantiles está planificando rediseñar la oferta de juegos disponibles para sus asistentes. ¿Cuál es el indicador estadístico más adecuado para considerar al momento de realizar el diseño de las remodelaciones y ajustes necesarios?",
+   "opts": [
+    "Promedio de edad.",
+    "Rango de edad.",
+    "Moda de edad.",
+    "Mediana de edad."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 55,
+   "area": "Datos y probabilidades",
+   "q": "En una comuna del sur de Chile se necesita saber el uso de los textos escolares entre las y los estudiantes de Enseñanza Básica de sus establecimientos municipales. Para esto, se encuesta a estudiantes de Enseñanza Básica de 15 establecimientos municipales de la comuna. ¿Cuál de las siguientes opciones describe a la población de este estudio?",
+   "opts": [
+    "Estudiantes de establecimientos presentes en la comuna.",
+    "Estudiantes encuestados de 15 establecimientos municipales de la comuna.",
+    "Estudiantes de Enseñanza Básica de establecimientos municipales de la comuna.",
+    "Estudiantes de Enseñanza Básica que usan textos escolares."
+   ],
+   "answer": "C",
+   "exp": "La población es el conjunto sobre el que se quiere concluir; los encuestados de 15 establecimientos son la muestra."
+  },
+  {
+   "n": 56,
+   "area": "Datos y probabilidades",
+   "q": "¿Cuál de las siguientes afirmaciones es verdadera respecto a una población y una muestra de esta?",
+   "opts": [
+    "La característica medible de la muestra se llama parámetro.",
+    "El conjunto de todos los elementos sobre los cuales se desea inferir corresponde a la población.",
+    "La población se analiza mediante diferentes estadísticos.",
+    "El tamaño de la muestra puede ser mayor al tamaño de la población."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 57,
+   "area": "Datos y probabilidades",
+   "q": "En un experimento se lanzará un dado cargado, de modo que la probabilidad de obtener 5 es el doble de la probabilidad de obtener cualquier otro número. ¿Cuántos casos favorables posee el evento “obtener un número 5 o 3”?",
+   "opts": [
+    "3",
+    "15",
+    "2",
+    "7"
+   ],
+   "answer": "A",
+   "exp": "Se modela con 7 casos equiprobables: el 5 cuenta dos veces. Para “5 o 3” hay 2 + 1 = 3 casos favorables."
+  },
+  {
+   "n": 60,
+   "area": "Datos y probabilidades",
+   "q": "En un vehículo que tiene 4 asientos disponibles viajan 4 personas. Si solo una de ellas sabe manejar, ¿de cuántas formas se pueden ordenar?",
+   "opts": [
+    "24",
+    "6",
+    "4",
+    "120"
+   ],
+   "answer": "B",
+   "exp": "La conductora o el conductor queda fijo; las otras 3 personas se ordenan en 3! = 6 formas."
+  }
+ ]
+}

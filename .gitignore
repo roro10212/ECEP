@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Pruebas descargadas del Drive (no se suben)
+pruebas-fuente/
+__pycache__/

@@ -1,0 +1,502 @@
+{
+ "año": 2018,
+ "cuadernillo": "CPEIP – Instrumento ECEP 66.SC-M(18), con claves oficiales (58 preguntas cerradas; las 2 abiertas no se incluyen)",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 A 2 B 3 D 4 D 5 C 6 B 7 C 8 B 9 C 10 D 11 C 12 A 13 D 14 C 15 B 16 D 17 A 18 B 19 C 20 B 21 B 22 B 23 D 24 D 25 B 26 D 27 C 28 D 29 D 30 B 31 A 32 C 33 A 34 D 35 B 36 A 37 B 38 D 39 B 40 A 41 D 42 D 43 A 44 C 45 C 46 B 47 D 48 B 49 A 50 B 51 B 52 B 53 A 54 B 55 A 56 A 57 C 58 A",
+ "pendientes": [
+  11,
+  12,
+  15,
+  21,
+  22,
+  28,
+  29,
+  31,
+  58
+ ],
+ "compartidas": {
+  "1": "2019-1",
+  "2": "2019-2",
+  "3": "2019-3",
+  "19": "2019-19",
+  "23": "2019-22",
+  "27": "2019-27",
+  "35": "2019-34",
+  "42": "2019-40",
+  "45": "2019-45",
+  "49": "2019-49",
+  "50": "2019-50",
+  "54": "2019-53"
+ },
+ "preguntas": [
+  {
+   "n": 4,
+   "area": "Datos y probabilidades",
+   "q": "En una caja hay 2 bolitas rojas y 3 bolitas negras. ¿Cuál de los siguientes eventos es seguro que ocurra en la primera extracción al azar?",
+   "opts": [
+    "Al sacar 1 bolita, sale negra.",
+    "Al sacar 2 bolitas, al menos una es roja.",
+    "Al sacar 3 bolitas, al menos una es roja.",
+    "Al sacar 4 bolitas, al menos una es roja."
+   ],
+   "answer": "D",
+   "exp": "Solo hay 3 negras: al sacar 4 bolitas, al menos una tiene que ser roja."
+  },
+  {
+   "n": 5,
+   "area": "Datos y probabilidades",
+   "q": "El profesor desea entregar una tarea de refuerzo al 50 % del curso que obtuvo los puntajes más bajos en una prueba. ¿Cuál de los siguientes datos permite seleccionar a estos alumnos?",
+   "opts": [
+    "La moda de los puntajes.",
+    "La media de los puntajes.",
+    "La mediana de los puntajes.",
+    "La frecuencia de los puntajes."
+   ],
+   "answer": "C",
+   "exp": "La mediana deja al 50 % de los datos bajo ella."
+  },
+  {
+   "n": 6,
+   "area": "Datos y probabilidades",
+   "q": "En un curso, 5 niñas no tienen celular y 15 sí lo tienen; 3 niños no tienen celular y 12 sí. Si un día falta a clases uno de los estudiantes, ¿cuál es la probabilidad de que sea una niña que tiene celular?",
+   "opts": [
+    "5/9",
+    "3/7",
+    "3/4",
+    "27/35"
+   ],
+   "answer": "B",
+   "exp": "Hay 35 estudiantes y 15 niñas con celular: 15/35 = 3/7."
+  },
+  {
+   "n": 7,
+   "area": "Datos y probabilidades",
+   "q": "Se tiene una bolsa con 3 pelotitas rojas y 5 pelotitas verdes. Si se extrae al azar una pelotita, ¿cuál es la probabilidad de que sea roja?",
+   "opts": [
+    "1/8",
+    "1/3",
+    "3/8",
+    "3/5"
+   ],
+   "answer": "C",
+   "exp": "3 casos favorables de 8 posibles."
+  },
+  {
+   "n": 8,
+   "area": "Datos y probabilidades",
+   "q": "Una persona confecciona un dado de 6 caras y realiza 200 lanzamientos, con estas frecuencias: 1 → 25; 2 → 44; 3 → 29; 4 → 35; 5 → 35; 6 → 32. Según esta información, ¿cuál es, aproximadamente, la probabilidad de que en el próximo lanzamiento de ese dado salga 2?",
+   "opts": [
+    "0,11",
+    "0,22",
+    "0,35",
+    "0,44"
+   ],
+   "answer": "B",
+   "exp": "Frecuencia relativa: 44/200 = 0,22."
+  },
+  {
+   "n": 9,
+   "area": "Datos y probabilidades",
+   "q": "En una urna hay cinco fichas: dos rojas, numeradas con 1 y 2, y tres azules, numeradas con 3, 4 y 5. El experimento es: “sacar al azar una ficha, anotar su color y número y devolverla a la urna”. ¿Cuál de los siguientes eventos es equiprobable con el evento “sacar una ficha azul”?",
+   "opts": [
+    "Sacar una ficha roja.",
+    "Sacar una ficha con el número 2.",
+    "Sacar una ficha con un número impar.",
+    "Sacar una ficha azul con número impar."
+   ],
+   "answer": "C",
+   "exp": "Azul: 3/5. Impar (1, 3, 5): también 3/5."
+  },
+  {
+   "n": 10,
+   "area": "Datos y probabilidades",
+   "q": "Se lanzan dos dados convencionales, se suman los puntajes y se anota el valor de la suma. Se definen los conjuntos A = {1, 2, …, 12}, B = {2, 3, …, 12}, C = {1, 2, 3, 4, 5, 6} y D = {4, 6, 8}. ¿Qué opción presenta de manera correcta el espacio muestral y un evento de él, respectivamente?",
+   "opts": [
+    "A y B",
+    "A y D",
+    "B y C",
+    "B y D"
+   ],
+   "answer": "D",
+   "exp": "El espacio muestral de la suma es {2, …, 12} = B, y D es un subconjunto de B."
+  },
+  {
+   "n": 13,
+   "area": "Números",
+   "q": "Un cometa se aproxima al Sol cada 25 años y otro lo hace cada 60 años. Si en 1 950 ambos se aproximaron al Sol, ¿cuál es el año más cercano en que esta aproximación se producirá nuevamente?",
+   "opts": [
+    "2 010",
+    "2 035",
+    "2 130",
+    "2 250"
+   ],
+   "answer": "D",
+   "exp": "mcm(25, 60) = 300. 1 950 + 300 = 2 250."
+  },
+  {
+   "n": 14,
+   "area": "Números",
+   "q": "Un recipiente contiene L litros de un líquido que se evapora de tal manera que cada día se reduce a sus 5/6 partes. ¿Qué expresión indica la cantidad de líquido que queda en el recipiente al cabo de 2 días?",
+   "opts": [
+    "(5/6) · (1/2) · L",
+    "(1/6)² · L",
+    "(5/6)² · L",
+    "5/6 + (5/6) · L"
+   ],
+   "answer": "C",
+   "exp": "Cada día se multiplica por 5/6: tras 2 días, (5/6)² · L."
+  },
+  {
+   "n": 16,
+   "area": "Números",
+   "q": "La distancia media desde la Tierra al Sol es de 1,5 · 10⁸ km, mientras que desde la Tierra a Plutón es de aproximadamente 5 750 000 000 km. ¿Cuán mayor es la distancia de la Tierra a Plutón que de la Tierra al Sol?",
+   "opts": [
+    "3,8 · 10⁸ km",
+    "4,25 · 10⁹ km",
+    "5,6 · 10⁸ km",
+    "5,6 · 10⁹ km"
+   ],
+   "answer": "D",
+   "exp": "5,75 · 10⁹ − 0,15 · 10⁹ = 5,6 · 10⁹ km."
+  },
+  {
+   "n": 17,
+   "area": "Números",
+   "q": "¿Qué opción muestra una relación de proporcionalidad directa entre las variables?",
+   "opts": [
+    "Altura del agua en un estanque según el tiempo que se mantiene abierta la llave: altura (cm) 5, 15, 25 – tiempo (s) 3, 9, 15.",
+    "Pago de un estacionamiento según el tiempo: tiempo (min) 20, 30, 60 – dinero a pagar ($) 800, 1200, 2000.",
+    "Peso de bolas de acero según su diámetro: peso (g) 20, 40, 50 – diámetro (mm) 8, 16, 25.",
+    "Altura que llega el agua en un vaso cónico según el volumen: altura (cm) 5, 8, 11 – volumen (cm³) 8, 32, 83."
+   ],
+   "answer": "A",
+   "exp": "Solo en A el cociente es constante: 5/3 = 15/9 = 25/15."
+  },
+  {
+   "n": 18,
+   "area": "Números",
+   "q": "Cuando una persona entrega una boleta de honorarios, el empleador retiene el 10 % como estimación de impuestos. Si al profesional se le pagó $387 000, ¿a cuánto ascendieron los honorarios antes del descuento?",
+   "opts": [
+    "$425 700",
+    "$430 000",
+    "$464 400",
+    "$473 000"
+   ],
+   "answer": "B",
+   "exp": "Lo pagado es el 90 %: 387 000 / 0,9 = 430 000."
+  },
+  {
+   "n": 20,
+   "area": "Números",
+   "q": "Una vendedora recibe dos ofertas. En la primera, $10 000 por cada plan de celular vendido, más un sueldo base mensual de $350 000. En la segunda, 25 % menos por cada plan vendido y un sueldo base 25 % mayor. Si cree que venderá en promedio 100 planes al mes, ¿cuánto más ganará en la empresa que le ha hecho la mejor oferta?",
+   "opts": [
+    "$87 000",
+    "$162 500",
+    "$250 000",
+    "$662 500"
+   ],
+   "answer": "B",
+   "exp": "Oferta 1: 350 000 + 100 · 10 000 = 1 350 000. Oferta 2: 437 500 + 100 · 7 500 = 1 187 500. Diferencia: 162 500."
+  },
+  {
+   "n": 24,
+   "area": "Geometría",
+   "q": "Se tiene una circunferencia cuyo radio mide r y cuyo diámetro mide d. Dada una cuerda arbitraria de longitud c, ¿cuál de las siguientes relaciones es siempre verdadera?",
+   "opts": [
+    "d = 2c",
+    "r = 2d",
+    "c < r",
+    "c ≤ d"
+   ],
+   "answer": "D",
+   "exp": "El diámetro es la cuerda de mayor longitud."
+  },
+  {
+   "n": 25,
+   "area": "Geometría",
+   "q": "Se tiene una circunferencia de radio r cuya área es A y cuyo perímetro es P. ¿Cuál de las siguientes opciones muestra la relación existente entre A y P?",
+   "opts": [
+    "P · r = A",
+    "P · r = 2A",
+    "A + P = 3 · π · r³",
+    "A + P² = 5 · π · r²"
+   ],
+   "answer": "B",
+   "exp": "P · r = 2πr · r = 2πr² = 2A."
+  },
+  {
+   "n": 26,
+   "area": "Geometría",
+   "q": "¿Cuál de los siguientes triángulos no tiene un área de 48 cm²?",
+   "opts": [
+    "Triángulo isósceles de base 16 cm y lados iguales a 10 cm.",
+    "Triángulo rectángulo de catetos 8√2 cm y 6√2 cm.",
+    "Triángulo rectángulo de catetos 8√6 cm y 2√6 cm.",
+    "Triángulo rectángulo de catetos 8√3 cm y 2√3 cm."
+   ],
+   "answer": "D",
+   "exp": "D: (8√3 · 2√3)/2 = 48/2 = 24 cm². Los demás dan 48 cm²."
+  },
+  {
+   "n": 30,
+   "area": "Geometría",
+   "q": "Al rectángulo A se le aplica una transformación isométrica y se obtiene el rectángulo B. ¿Cuál de las siguientes afirmaciones es la más completa, respecto de las características comunes de ambos rectángulos?",
+   "opts": [
+    "Ambos rectángulos son semejantes.",
+    "Ambos rectángulos son congruentes.",
+    "Ambos rectángulos tienen igual área.",
+    "Las diagonales de ambos rectángulos tienen igual medida."
+   ],
+   "answer": "B",
+   "exp": "Una isometría conserva forma y tamaño: las figuras son congruentes, lo que incluye a las demás opciones."
+  },
+  {
+   "n": 32,
+   "area": "Álgebra",
+   "q": "Dada la expresión 2ˣ + 2ˣ⁺¹ + 2ˣ⁺², ¿cuál es su valor si x = 100?",
+   "opts": [
+    "3 · 2¹⁰⁰ + 5",
+    "6 · 2¹⁰⁰",
+    "7 · 2¹⁰⁰",
+    "2³⁰³"
+   ],
+   "answer": "C",
+   "exp": "2ˣ(1 + 2 + 4) = 7 · 2ˣ."
+  },
+  {
+   "n": 33,
+   "area": "Álgebra",
+   "q": "Si el cubo de la diferencia entre el doble de n y m es igual a 4, ¿cuál de las siguientes opciones corresponde a la representación algebraica de dicha afirmación?",
+   "opts": [
+    "(2n − m)³ = 4",
+    "2(n − m)³ = 4",
+    "(2n)³ − m³ = 4",
+    "(2(n − m))³ = 4"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 34,
+   "area": "Álgebra",
+   "q": "Si el área de un cuadrado es m, ¿cuál es su perímetro?",
+   "opts": [
+    "2m",
+    "4m",
+    "√(4m)",
+    "4√m"
+   ],
+   "answer": "D",
+   "exp": "El lado mide √m; el perímetro, 4√m."
+  },
+  {
+   "n": 36,
+   "area": "Álgebra",
+   "q": "Si m máquinas iguales imprimen un libro en n minutos, ¿cuál de las siguientes opciones corresponde al número de máquinas que se necesita para imprimir el libro en p minutos menos?",
+   "opts": [
+    "m · n / (n − p)",
+    "m · n / p",
+    "m · (n − p) / p",
+    "m · p / n"
+   ],
+   "answer": "A",
+   "exp": "Proporcionalidad inversa: máquinas · tiempo = m · n, entonces máquinas = m · n / (n − p)."
+  },
+  {
+   "n": 37,
+   "area": "Álgebra",
+   "q": "Camila y Ricardo tienen $33 000 entre ambos, pero Ricardo tiene el triple de dinero que Camila. Si x representa el dinero que tiene Ricardo, ¿cuál de las siguientes ecuaciones permite determinar cuánto dinero tiene él?",
+   "opts": [
+    "4x = 33 000",
+    "4x = 99 000",
+    "x + 3 = 33 000",
+    "x + 11 000 = 33 000"
+   ],
+   "answer": "B",
+   "exp": "Camila tiene x/3: x + x/3 = 33 000, es decir, 4x = 99 000."
+  },
+  {
+   "n": 38,
+   "area": "Álgebra",
+   "q": "¿Cuál es el valor de x en la ecuación x/2 − (x + 7)/3 = 2?",
+   "opts": [
+    "−12",
+    "−2",
+    "16",
+    "26"
+   ],
+   "answer": "D",
+   "exp": "Multiplicando por 6: 3x − 2x − 14 = 12, entonces x = 26."
+  },
+  {
+   "n": 39,
+   "area": "Álgebra",
+   "q": "¿Cuál de las siguientes ecuaciones permite resolver este problema? Encontrar un número natural x tal que su cuadrado excede en 22 al doble de su sucesor.",
+   "opts": [
+    "x² + 22 = 2(x + 1)",
+    "x² − 22 = 2(x + 1)",
+    "x² − 22 = 2x + 1",
+    "x² + 2(x + 1) = 22"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 40,
+   "area": "Álgebra",
+   "q": "¿Cuál es el intervalo solución de la inecuación 3x − 5 < 5x − 11?",
+   "opts": [
+    "]3, ∞[",
+    "]8, ∞[",
+    "]−∞, 3[",
+    "]−∞, −3["
+   ],
+   "answer": "A",
+   "exp": "6 < 2x, entonces x > 3."
+  },
+  {
+   "n": 41,
+   "area": "Álgebra",
+   "q": "Al despejar x en la expresión y = 4x − 3, ¿qué resultado se obtiene?",
+   "opts": [
+    "(y − 3)/(−4)",
+    "(y − 3)/4",
+    "(y − 4)/3",
+    "(y + 3)/4"
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 43,
+   "area": "Didáctica",
+   "q": "Un estudiante le cuenta a su profesora que no comprende las operaciones de adición y sustracción con enteros, que se confunde con los signos. ¿Cuál de las siguientes actividades ayudará de mejor forma al estudiante a superar su dificultad?",
+   "opts": [
+    "Resolver las operaciones y representarlas en la recta numérica: 2 + 9; 2 − 9; −2 + 9; −2 − 9.",
+    "Resolver las ecuaciones y verificar los resultados: 2 + x = 9; 2 − x = −9; x − 6 = 9; 9x − 9 = 0.",
+    "Resolver el problema: Claudia vive en el piso 8, sube a la terraza (piso 22), baja al piso 8, luego al subterráneo (piso −2), sale en auto, vuelve al −2 y sube al piso 8. ¿Cuántos pisos recorrió ese día?",
+    "Completar una tabla con columnas A, B, A + B y A − B para los pares (7, 4), (−6, 5), (8, −5) y (−4, −7)."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 44,
+   "area": "Didáctica",
+   "q": "Una profesora de 8° Básico presenta la operación 2¾ : ½ y pide a sus estudiantes que escriban un problema que pueda resolverse con ella. ¿Cuál de los siguientes problemas puede ser resuelto con esa operación?",
+   "opts": [
+    "¿Qué número multiplicado por 2 da como resultado 2¾?",
+    "¿Qué número multiplicado por 2¾ da como resultado ½?",
+    "Una parcela tiene un perímetro de 2¾ km y se requiere poner postes cada ½ km. ¿Cuántos postes se necesitarán?",
+    "Una receta indica ocupar 2¾ tazas de harina para una docena de galletas. ¿Cuánta harina se necesita para media docena?"
+   ],
+   "answer": "C",
+   "exp": "Dividir 2¾ en tramos de ½ corresponde a la división 2¾ : ½ (cuántas veces cabe ½ en 2¾)."
+  },
+  {
+   "n": 46,
+   "area": "Didáctica",
+   "q": "En la unidad de Geometría de 7° Básico, la profesora quiere que sus estudiantes descubran relaciones que involucran ángulos exteriores o interiores de polígonos con distinta cantidad de lados. ¿Con cuál de los siguientes contenidos puede vincular estos conceptos para favorecer que establezcan y comprendan la relación?",
+   "opts": [
+    "Números enteros.",
+    "Ecuaciones lineales.",
+    "Proporciones y porcentajes.",
+    "Lenguaje algebraico."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 47,
+   "area": "Didáctica",
+   "q": "Una profesora ya trabajó las fracciones con 6° Básico. Ahora quiere que comprendan la relación entre fracciones y números mixtos. ¿Cuál de las siguientes actividades contribuye al logro de ese objetivo?",
+   "opts": [
+    "Los estudiantes clasifican fracciones en propias e impropias justificando las diferencias.",
+    "Los estudiantes representan fracciones propias e impropias en la recta numérica y explican la estrategia utilizada.",
+    "Los estudiantes resuelven problemas que involucran fracciones y números mixtos utilizando representaciones pictóricas y justifican los procedimientos.",
+    "Los estudiantes determinan equivalencias entre fracciones impropias y números mixtos utilizando material concreto y representaciones en la recta numérica."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 48,
+   "area": "Didáctica",
+   "q": "Al resolver la ecuación 2x + 5 = −11, muchos estudiantes cometen este error: 2x + 5 = −11 / + (−5) → 2x = −11 + (−5) → 2x = −6 / : 2 → x = −3. ¿Cuál de las siguientes actividades debe realizar el profesor para abordar el error y mejorar los aprendizajes?",
+   "opts": [
+    "Enfatizar la metáfora de una ecuación como una balanza.",
+    "Reforzar el cálculo de adiciones y sustracciones de números enteros.",
+    "Revisar las propiedades de la igualdad aplicadas a la solución de ecuaciones lineales.",
+    "Continuar con la resolución de ecuaciones de primer grado poniendo énfasis en la operatoria con números enteros."
+   ],
+   "answer": "B",
+   "exp": "El procedimiento es correcto; el error está en calcular −11 + (−5) = −6 en lugar de −16."
+  },
+  {
+   "n": 51,
+   "area": "Didáctica",
+   "q": "En 7° Básico, la profesora presenta la propiedad “la suma de los ángulos interiores de un triángulo es 180°”. Un estudiante pregunta: “¿Y esto siempre se cumple?”. La profesora pide recortar triángulos de distintos tamaños, medir sus ángulos con transportador y sumarlos. Considerando lo trabajado hasta ese momento, ¿cuál es el principal objetivo de esta actividad?",
+   "opts": [
+    "Aplicar la propiedad presentada.",
+    "Verificar la propiedad presentada.",
+    "Demostrar la propiedad presentada.",
+    "Verificar conjeturas respecto de la propiedad presentada."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 52,
+   "area": "Didáctica",
+   "q": "En un 7° Básico se comenzará a trabajar la unidad de porcentajes. ¿Cuál de los siguientes contenidos se considera un aprendizaje previo?",
+   "opts": [
+    "Simplificación de fracciones.",
+    "Multiplicación de decimales.",
+    "Adición y sustracción de fracciones.",
+    "Adición y sustracción de números enteros."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 53,
+   "area": "Didáctica",
+   "q": "Una profesora que trabaja la adición y sustracción de enteros presenta una recta numérica donde a y b son dos números enteros negativos (ubicados a la izquierda del 0, con a a la izquierda de b), y pide ubicar el resultado de sumar a y b. ¿Cuál de las siguientes ideas previas erróneas es más factible detectar a través de esta actividad?",
+   "opts": [
+    "La suma de dos enteros es mayor que cada uno de ellos.",
+    "Para representar la suma de enteros en la recta se debe retroceder hacia la izquierda.",
+    "Para sumar números enteros se deben considerar solo los valores absolutos de los números.",
+    "El signo del resultado de la suma de enteros depende del signo del número de mayor módulo."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 55,
+   "area": "Didáctica",
+   "q": "En una evaluación de 7° Básico se presenta la actividad: “Una botella de bebida contiene 2½ L. ¿De qué medida podrían ser los vasos para servir toda la bebida? Justifica tu respuesta”. ¿Cuál de los siguientes objetivos de evaluación se está midiendo?",
+   "opts": [
+    "Explicar la estrategia de resolución de un problema.",
+    "Multiplicar o dividir fracciones de manera adecuada.",
+    "Identificar la operación necesaria para resolver el problema.",
+    "Utilizar representaciones para justificar la resolución de un problema."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 56,
+   "area": "Didáctica",
+   "q": "En la unidad de Probabilidad y Estadística de 8° Básico, un profesor trabajó el objetivo: evaluar la forma en que los datos están presentados, justificando la elección del gráfico para una determinada situación. ¿Cuál de las siguientes actividades le permitirá evaluar ese objetivo?",
+   "opts": [
+    "Los estudiantes seleccionan un gráfico a partir de los datos y explican sus ventajas.",
+    "Los estudiantes construyen distintos tipos de gráficos analizando ventajas y desventajas de cada uno.",
+    "Los estudiantes explican a sus compañeros cómo se construyen los distintos tipos de gráficos y para qué se utilizan.",
+    "Los estudiantes disertan al profesor sobre cómo se interpreta la información presentada en distintos tipos de gráficos."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 57,
+   "area": "Didáctica",
+   "q": "Considere el OA de 7° Básico: Representar datos obtenidos en una muestra mediante tablas de frecuencias absolutas y relativas, utilizando gráficos apropiados, de manera manual y/o con software educativo. ¿Cuál de los siguientes indicadores permite constatar la comprensión de todos los contenidos involucrados?",
+   "opts": [
+    "Representan información utilizando tablas de frecuencia.",
+    "Interpretan y comunican información presentada en gráficos.",
+    "Elaboran el gráfico más conveniente para representar datos dados.",
+    "Registran en tablas la información dada, diferenciando entre frecuencia absoluta y relativa."
+   ],
+   "answer": "C"
+  }
+ ]
+}

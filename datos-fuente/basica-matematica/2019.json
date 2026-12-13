@@ -1,0 +1,211 @@
+{
+ "año": 2019,
+ "cuadernillo": "CPEIP – Instrumento ECEP 66.SC-M(19), con claves oficiales (58 preguntas cerradas; las 2 abiertas no se incluyen)",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 A 2 B 3 D 4 A 5 B 6 D 7 A 8 C 9 A 10 C 11 C 12 D 13 A 14 D 15 B 16 B 17 C 18 D 19 C 20 C 21 C 22 D 23 B 24 B 25 C 26 B 27 C 28 D 29 D 30 D 31 A 32 A 33 B 34 B 35 C 36 B 37 D 38 B 39 C 40 D 41 C 42 A 43 D 44 D 45 C 46 B 47 D 48 B 49 A 50 B 51 A 52 D 53 B 54 A 55 A 56 C 57 C 58 A",
+ "pendientes": [
+  9,
+  10,
+  15,
+  18,
+  20,
+  21,
+  25,
+  26,
+  28,
+  29,
+  31,
+  37,
+  55,
+  58
+ ],
+ "compartidas": {
+  "4": "2020-4",
+  "5": "2020-5",
+  "6": "2020-6",
+  "7": "2020-7",
+  "8": "2020-8",
+  "11": "2020-11",
+  "12": "2020-12",
+  "13": "2020-13",
+  "14": "2020-14",
+  "16": "2020-16",
+  "17": "2020-17",
+  "23": "2020-23",
+  "24": "2020-24",
+  "30": "2020-30",
+  "32": "2020-32",
+  "33": "2020-33",
+  "35": "2020-35",
+  "36": "2020-36",
+  "38": "2020-38",
+  "39": "2020-39",
+  "41": "2020-41",
+  "42": "2020-42",
+  "43": "2020-43",
+  "44": "2020-44",
+  "46": "2020-46",
+  "47": "2020-47",
+  "48": "2020-48",
+  "51": "2020-51",
+  "52": "2020-52",
+  "54": "2020-54",
+  "56": "2020-56",
+  "57": "2020-57"
+ },
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Datos y probabilidades",
+   "q": "El Consejo Nacional de Televisión quiere observar la influencia de los contenidos televisivos en niños chilenos. Para ello, diseña un estudio para medir si contenidos ecológicos en la televisión generan conductas de cuidado del medio ambiente. Seleccionan, en un colegio de una comuna, a 100 niños de seis años de características semejantes, y los asignan aleatoriamente a dos grupos: uno verá caricaturas con contenido ecológico y el otro, caricaturas sin ese contenido. Después serán observados en el recreo. ¿Cuál de las siguientes opciones describe de mejor manera la muestra del estudio?",
+   "opts": [
+    "Es sesgada.",
+    "Es aleatoria.",
+    "Es muy pequeña.",
+    "Es representativa."
+   ],
+   "answer": "A",
+   "exp": "Todos los niños provienen de un solo colegio de una comuna: la muestra no representa a los niños chilenos, está sesgada. Lo aleatorio es la asignación a los grupos, no la selección."
+  },
+  {
+   "n": 2,
+   "area": "Datos y probabilidades",
+   "q": "En cierta comuna deciden hacer un estudio aplicando 200 encuestas. A un colegio llega la encuesta correspondiente, la que debe ser contestada solo por 15 apoderados de cada 5° Básico, elegidos aleatoriamente. ¿Cuál podría ser la población a la que va dirigida este estudio?",
+   "opts": [
+    "Los apoderados de este colegio.",
+    "Los apoderados de 5° Básico de la comuna.",
+    "Los hijos de los apoderados de este colegio.",
+    "Los hijos de los apoderados que contestaron la encuesta en este colegio."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 3,
+   "area": "Datos y probabilidades",
+   "q": "Una tómbola contiene 5 bolitas azules y 15 bolitas rojas, todas de igual peso y tamaño. ¿Cuál de los siguientes conjuntos de bolitas azules (A) y rojas (R) debe agregarse a la tómbola para que la probabilidad de extraer al azar una bolita azul sea 2/3?",
+   "opts": [
+    "5A",
+    "15A y 5R",
+    "15A y 15R",
+    "35A y 5R"
+   ],
+   "answer": "D",
+   "exp": "Con 35A y 5R quedan 40 azules de 60 bolitas: 40/60 = 2/3."
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "¿Cuál de los siguientes pares de variables se relacionan de forma inversamente proporcional?",
+   "opts": [
+    "El perímetro de un círculo y su área.",
+    "El perímetro de un cuadrado y su área.",
+    "La base y la altura de un triángulo, si el área es constante.",
+    "El largo y el ancho de un rectángulo, si el perímetro es constante."
+   ],
+   "answer": "C",
+   "exp": "Si el área es constante, base · altura = 2 · área es constante."
+  },
+  {
+   "n": 22,
+   "area": "Geometría",
+   "q": "ABC es un triángulo escaleno, donde DE : AB = 1 : 2 y DE es paralelo a AB (D y E sobre los lados del triángulo, con E en el lado BC). ¿A qué elemento del triángulo corresponde el segmento AE?",
+   "opts": [
+    "Altura.",
+    "Bisectriz.",
+    "Simetral.",
+    "Transversal de gravedad."
+   ],
+   "answer": "D",
+   "exp": "Si DE es paralelo a AB y mide la mitad, D y E son puntos medios; AE une un vértice con el punto medio del lado opuesto."
+  },
+  {
+   "n": 27,
+   "area": "Geometría",
+   "q": "Si el ancho de un rectángulo disminuye en el 10 % y el largo aumenta en el 10 %, ¿qué sucede con el área de la nueva figura respecto de la original?",
+   "opts": [
+    "Se mantiene.",
+    "Aumenta en el 1 %.",
+    "Disminuye en el 1 %.",
+    "Disminuye en el 10 %."
+   ],
+   "answer": "C",
+   "exp": "0,9 · 1,1 = 0,99: el área queda en el 99 % de la original."
+  },
+  {
+   "n": 34,
+   "area": "Álgebra",
+   "q": "Sean m y n dos números enteros negativos tales que m es mayor que n. ¿Cuál de los siguientes números es mayor que 1?",
+   "opts": [
+    "m/n",
+    "n/m",
+    "−n/m",
+    "−m/n"
+   ],
+   "answer": "B",
+   "exp": "Ejemplo: m = −2, n = −4. n/m = 2 > 1; en general |n| > |m| y el cociente de dos negativos es positivo."
+  },
+  {
+   "n": 40,
+   "area": "Álgebra",
+   "q": "Se define la función afín f(x) = px + q, con p y q números reales distintos de cero. En relación con las intersecciones del gráfico de f con los ejes coordenados, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
+   "opts": [
+    "(p, 0) es el punto de intersección entre el gráfico de f y el eje x.",
+    "(q, 0) es el punto de intersección entre el gráfico de f y el eje x.",
+    "(0, p) es el punto de intersección entre el gráfico de f y el eje y.",
+    "(0, q) es el punto de intersección entre el gráfico de f y el eje y."
+   ],
+   "answer": "D",
+   "exp": "f(0) = q, así que el gráfico corta al eje y en (0, q)."
+  },
+  {
+   "n": 45,
+   "area": "Didáctica",
+   "q": "Modelar es una de las habilidades del pensamiento matemático que se espera desarrollar en Educación Básica. Un profesor plantea a 5° Básico: Pablo compra una torta por $15 990 y paga en efectivo con tres billetes de $5 000 y un billete de $2 000. ¿Cuál de las siguientes actividades favorece el desarrollo de la habilidad de modelar en el eje de Números y Operaciones?",
+   "opts": [
+    "Formular preguntas relacionadas con la situación descrita.",
+    "Dibujar un conjunto de billetes y monedas que podría usar Pablo para pagar de forma exacta su torta.",
+    "Identificar la operación que permite calcular el dinero que recibió de vuelto Pablo al realizar esta compra.",
+    "Explicar el procedimiento que usaría para calcular la cantidad de dinero total con la que Pablo pagó su compra."
+   ],
+   "answer": "C",
+   "exp": "Modelar implica traducir la situación a una expresión u operación matemática."
+  },
+  {
+   "n": 49,
+   "area": "Didáctica",
+   "q": "En una evaluación sobre el teorema de Pitágoras, muchos estudiantes resolvieron así: “Uno de los catetos mide 5 cm y la hipotenusa 12 cm. Si x es el otro cateto: 5² + x² = 12²; x² = 12² − 5²; x² = (12 − 5)²; x = 7. Respuesta: el cateto mide 7 cm”. ¿Cuál es el origen del error y qué estrategia puede aplicar el profesor?",
+   "opts": [
+    "El problema radica en la operatoria con potencias y raíces. Es necesario reforzar esos contenidos.",
+    "El problema radica en confundir catetos e hipotenusa en un triángulo rectángulo. Es necesario reforzar la identificación de los elementos del triángulo.",
+    "El problema radica en aplicar el teorema cuando no están dadas las hipótesis para hacerlo. Es necesario explicar y ejemplificar la distinción entre hipótesis y tesis.",
+    "El problema radica en el planteamiento de ecuaciones a partir de una incorrecta lectura de los datos del problema. Es necesario profundizar en la identificación de la información relevante de un enunciado."
+   ],
+   "answer": "A",
+   "exp": "El error está en suponer que 12² − 5² = (12 − 5)²: es un problema de operatoria con potencias."
+  },
+  {
+   "n": 50,
+   "area": "Didáctica",
+   "q": "¿Con cuál de los siguientes contenidos se relaciona más directamente el concepto de porcentaje?",
+   "opts": [
+    "Múltiplos y factores.",
+    "Razones y proporciones.",
+    "Relaciones entre fracciones y decimales.",
+    "Representaciones gráficas de números decimales."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 53,
+   "area": "Didáctica",
+   "q": "¿Cuál de los siguientes contenidos no es relevante como conocimiento previo para el objetivo de aprendizaje de 8° Básico: “Resolver problemas que involucran variaciones porcentuales en contextos diversos”?",
+   "opts": [
+    "Fracciones equivalentes.",
+    "Proporcionalidad inversa.",
+    "Resolución de ecuaciones.",
+    "Multiplicación de decimales."
+   ],
+   "answer": "B"
+  }
+ ]
+}

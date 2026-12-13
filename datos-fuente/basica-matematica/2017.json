@@ -1,0 +1,211 @@
+{
+ "año": 2017,
+ "cuadernillo": "CPEIP – Prueba ECEP SC-M(17), con planilla de corrección oficial (58 preguntas cerradas; las 2 abiertas no se incluyen)",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 A 2 D 3 D 4 B 5 C 6 C 7 A 8 B 9 A 10 D 11 A 12 D 13 C 14 D 15 A 16 B 17 D 18 C 19 D 20 C 21 C 22 B 23 C 24 B 25 D 26 D 27 D 28 D 29 C 30 C 31 C 32 C 33 C 34 C 35 B 36 D 37 C 38 B 39 C 40 C 41 B 42 D 43 A 44 C 45 B 46 B 47 B 48 C 49 A 50 B 51 D 52 A 53 B 54 B 55 B 56 A 57 C 58 C",
+ "pendientes": [
+  6,
+  7,
+  11,
+  13,
+  18,
+  22,
+  23,
+  24,
+  27,
+  29,
+  33,
+  38,
+  39,
+  48,
+  56,
+  58
+ ],
+ "compartidas": {
+  "1": "2019-1",
+  "2": "2020-1",
+  "3": "2019-3",
+  "5": "2018-5",
+  "8": "2018-8",
+  "14": "2018-13",
+  "15": "2020-15",
+  "17": "2018-16",
+  "20": "2019-19",
+  "25": "2019-22",
+  "26": "2018-24",
+  "30": "2019-27",
+  "31": "2020-28",
+  "32": "2020-27",
+  "34": "2018-32",
+  "35": "2020-34",
+  "36": "2018-34",
+  "37": "2020-37",
+  "40": "2020-40",
+  "42": "2019-40",
+  "43": "2020-45",
+  "45": "2020-50",
+  "47": "2024-8",
+  "49": "2019-49",
+  "50": "2020-49",
+  "51": "2020-59",
+  "52": "2020-60",
+  "53": "2020-53",
+  "54": "2019-53",
+  "57": "2020-58"
+ },
+ "preguntas": [
+  {
+   "n": 4,
+   "area": "Datos y probabilidades",
+   "q": "Un pintor tiene siete tarros de pintura correspondientes a los siete colores del arco iris. Si hace mezclas con dos tarros a la vez, ¿cuántos colores distintos a los iniciales se pueden formar?",
+   "opts": [
+    "14",
+    "21",
+    "42",
+    "49"
+   ],
+   "answer": "B",
+   "exp": "Se eligen 2 de 7 sin importar el orden: 7 · 6 / 2 = 21."
+  },
+  {
+   "n": 9,
+   "area": "Datos y probabilidades",
+   "q": "¿Qué opción muestra una característica de los experimentos aleatorios?",
+   "opts": [
+    "El resultado del experimento es siempre impredecible.",
+    "Todos los posibles resultados del experimento son conocidos.",
+    "Al repetir el experimento una gran cantidad de veces se puede predecir el resultado.",
+    "Al efectuar el experimento bajo distintas condiciones se obtienen los mismos resultados."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 10,
+   "area": "Números",
+   "q": "Se sabe que p y q son dígitos distintos de cero y que el número formado por los dígitos 13q13p, en ese orden, es divisible por 6 y por 9. ¿Cuál de las siguientes afirmaciones es verdadera?",
+   "opts": [
+    "p + q = 9",
+    "p es par y q es impar",
+    "p es par y (p + q) = 1",
+    "p es par y (p + q) = 10"
+   ],
+   "answer": "D",
+   "exp": "Por 9: 1 + 3 + q + 1 + 3 + p = 8 + p + q debe ser múltiplo de 9, así que p + q = 10. Por 2 (para ser múltiplo de 6): p es par."
+  },
+  {
+   "n": 12,
+   "area": "Números",
+   "q": "¿Cuál de los siguientes números es divisible por 3, por 4 y por 11, a la vez?",
+   "opts": [
+    "110110110",
+    "100101100",
+    "100100100",
+    "111101100"
+   ],
+   "answer": "D",
+   "exp": "111101100: sus dígitos suman 6 (divisible por 3), termina en 00 (por 4) y la suma alternada de sus dígitos da 0 (por 11)."
+  },
+  {
+   "n": 16,
+   "area": "Números",
+   "q": "Si p = 2³ · 3² y t = 2⁴ · 3³ · 5, ¿cuál de las siguientes afirmaciones es verdadera respecto de los números p y t?",
+   "opts": [
+    "El máximo común divisor entre ellos es 5.",
+    "El mínimo común múltiplo entre ellos es t.",
+    "El máximo común divisor entre ellos es (t : p).",
+    "El mínimo común múltiplo entre ellos es (p · t)."
+   ],
+   "answer": "B",
+   "exp": "p divide a t (cada exponente de p es menor o igual al de t), por lo que mcm(p, t) = t y mcd(p, t) = p."
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "¿Cuál de las siguientes tablas muestra una relación directamente proporcional entre las variables x e y?",
+   "opts": [
+    "x: 1, 2, 3, 4 → y: 1, 4, 9, 16",
+    "x: 1, 2, 3, 4 → y: −1, 0, 1, 2",
+    "x: 1, 2, 3, 4 → y: 12, 6, 4, 3",
+    "x: 1, 2, 3, 4 → y: 8, 16, 24, 32"
+   ],
+   "answer": "D",
+   "exp": "En D el cociente y/x es constante (8). En C el producto es constante: es proporcionalidad inversa."
+  },
+  {
+   "n": 21,
+   "area": "Números",
+   "q": "En una caja de dulces, el 40 % son calugas y el 20 % del resto son 24 dulces de menta. ¿Cuántos dulces contiene la caja?",
+   "opts": [
+    "80",
+    "120",
+    "200",
+    "240"
+   ],
+   "answer": "C",
+   "exp": "El resto es el 60 %; su 20 % es el 12 % del total. 24 / 0,12 = 200."
+  },
+  {
+   "n": 28,
+   "area": "Geometría",
+   "q": "Si el volumen de un cubo de arista 4 cm es igual al volumen de un prisma recto de base cuadrada cuya arista basal mide 1 cm, ¿cuánto mide la altura del prisma?",
+   "opts": [
+    "4 cm",
+    "8 cm",
+    "16 cm",
+    "64 cm"
+   ],
+   "answer": "D",
+   "exp": "Volumen del cubo: 4³ = 64 cm³. Prisma: 1 · 1 · h = 64, entonces h = 64 cm."
+  },
+  {
+   "n": 41,
+   "area": "Álgebra",
+   "q": "En una zona de avistamiento de ballenas, durante cinco años se registra la cantidad de avistamientos diarios, las temperaturas mínimas y máximas, las condiciones atmosféricas, la temperatura promedio del mar y cualquier otro fenómeno que pueda afectar a los animales. En este registro, ¿cuál de las siguientes cantidades podría corresponder a una variable dependiente?",
+   "opts": [
+    "La temperatura máxima diaria en la zona.",
+    "El número de ballenas vistas diariamente en la zona.",
+    "La temperatura promedio del mar durante el tiempo del estudio.",
+    "La cantidad de días tormentosos en la zona durante el tiempo del estudio."
+   ],
+   "answer": "B",
+   "exp": "El estudio busca qué condiciones favorecen la aparición de ballenas: los avistamientos dependen de las demás variables."
+  },
+  {
+   "n": 44,
+   "area": "Didáctica",
+   "q": "En 8° Básico, el docente presenta el objetivo: Componer rotaciones, traslaciones y reflexiones en el plano cartesiano. En la sala de computación, los grupos componen con un procesador geométrico pares de transformaciones del mismo tipo (dos rotaciones con el mismo centro, dos reflexiones respecto de los ejes o dos traslaciones). ¿Con cuál de las siguientes preguntas el docente puede orientar el trabajo para lograr el objetivo?",
+   "opts": [
+    "¿Qué sucede cuando se realiza una composición de transformaciones?",
+    "¿Qué dificultad encontraron al realizar las composiciones de transformaciones?",
+    "¿Cómo se puede describir cada composición utilizando una sola transformación?",
+    "¿Cuáles son los elementos involucrados en cada composición de transformaciones?"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 46,
+   "area": "Didáctica",
+   "q": "Una profesora de 6° Básico pide construir cuatro triángulos con lados: 1) 12, 5 y 11 cm; 2) 12, 5 y 9 cm; 3) 12, 5 y 7 cm; 4) 12, 5 y 5 cm. Luego, los estudiantes observan sus construcciones y las comparan con las de sus compañeros. ¿Cuál es el principal objetivo de aprendizaje de la actividad?",
+   "opts": [
+    "Comparar triángulos de acuerdo a la medida de sus lados y de sus ángulos.",
+    "Establecer conjeturas sobre condiciones necesarias para la construcción de triángulos.",
+    "Obtener conclusiones respecto de la relación entre los lados y los ángulos de un triángulo.",
+    "Clasificar triángulos de acuerdo a la medida de sus lados explicando criterios de clasificación."
+   ],
+   "answer": "B",
+   "exp": "Con 12, 5 y 7 y con 12, 5 y 5 no se puede construir el triángulo: la actividad lleva a conjeturar la desigualdad triangular."
+  },
+  {
+   "n": 55,
+   "area": "Didáctica",
+   "q": "Un profesor de 8° Básico ya enseñó la proporcionalidad directa y debe iniciar la proporcionalidad inversa. Considerando la etapa del proceso de aprendizaje en que están los estudiantes, ¿cuál de los siguientes errores frecuentes debe considerar para anticiparse y abordarlo adecuadamente?",
+   "opts": [
+    "Errores en la multiplicación de fracciones y decimales.",
+    "Confusión en el análisis del comportamiento de las variables en juego.",
+    "Confusión en la discriminación de información relevante e irrelevante de un problema relacionado con proporciones directas e inversas.",
+    "Errores al establecer la relación entre la proporcionalidad directa e inversa y sus distintas representaciones (gráfica, simbólica, tabla de valores)."
+   ],
+   "answer": "B"
+  }
+ ]
+}
