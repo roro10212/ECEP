@@ -1,0 +1,640 @@
+{
+ "año": 2017,
+ "cuadernillo": "63 INSTRUMENTO SC-L(17).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 B 2 D 3 C 4 A 5 A 6 C 7 C 8 C 9 A 10 D 11 C 12 B 13 A 14 B 15 A 16 D 17 A 18 C 19 C 20 C 21 B 22 B 23 D 24 B 25 C 26 A 27 A 28 B 29 D 30 A 31 A 32 D 33 A 34 D 35 A 36 A 37 D 38 A 39 A 40 B 41 D 42 C 43 C 44 D 45 B 46 A 47 A 48 A 49 B 50 B 51 B 52 A 53 B 54 C 55 C 56 C 57 C 58 C",
+ "pendientes": [
+  7,
+  54,
+  55,
+  56,
+  57,
+  58
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Texto: A lo largo de los siglos, filósofos y artistas han ido proporcionando definiciones de lo bello, y gracias a sus testimonios se ha podido reconstruir una historia de las ideas estéticas a través de los tiempos. No ha ocurrido lo mismo con lo feo, que casi siempre se ha definido por oposición a lo bello y a lo que casi nunca se han dedicado estudios extensos, sino más bien alusiones parentéticas y marginales. Por consiguiente, si la historia de la belleza puede valerse de una extensa serie de testimonios teóricos (de los que puede deducirse el gusto de una época determinada), la historia de la fealdad por lo general deberá ir a buscar los documentos en las representaciones visuales o verbales de cosas o personas consideradas en cierto modo «feas». No obstante, la historia de la fealdad tiene algunos rasgos en común con la historia de la belleza. Ante todo, tan solo podemos suponer que los gustos de las personas corrientes se correspondieran de algún modo con los gustos de los artistas de su época.\nHistoria de la fealdad, Umberto Eco\n\n¿Cuál es el propósito del texto anterior?",
+   "opts": [
+    "Cuestionar los cánones de la belleza y fealdad.",
+    "Dar cuenta de las dificultades que presenta el estudio de la fealdad.",
+    "Relatar la historia de la fealdad a través del tiempo.",
+    "Comentar distintas perspectivas sobre el concepto de belleza."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 2,
+   "q": "Texto: A lo largo de los siglos, filósofos y artistas han ido proporcionando definiciones de lo bello, y gracias a sus testimonios se ha podido reconstruir una historia de las ideas estéticas a través de los tiempos. No ha ocurrido lo mismo con lo feo, que casi siempre se ha definido por oposición a lo bello y a lo que casi nunca se han dedicado estudios extensos, sino más bien alusiones parentéticas y marginales. Por consiguiente, si la historia de la belleza puede valerse de una extensa serie de testimonios teóricos (de los que puede deducirse el gusto de una época determinada), la historia de la fealdad por lo general deberá ir a buscar los documentos en las representaciones visuales o verbales de cosas o personas consideradas en cierto modo «feas». No obstante, la historia de la fealdad tiene algunos rasgos en común con la historia de la belleza. Ante todo, tan solo podemos suponer que los gustos de las personas corrientes se correspondieran de algún modo con los gustos de los artistas de su época.\nHistoria de la fealdad, Umberto Eco\n\n¿Qué tipo de relación establece el conector «Por consiguiente» subrayado en el fragmento anterior?",
+   "opts": [
+    "Adición.",
+    "Contraste.",
+    "Finalidad.",
+    "Consecuencia."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 3,
+   "q": "Un profesor busca que los estudiantes conozcan las características del texto expositivo. Para ello, en una de sus actividades, les da a leer el siguiente texto:\n\nTexto: Todo lo que comemos influye en nuestra salud, nuestra forma, peso y funcionamiento de nuestro cerebro. Hay muchos alimentos buenos, pero existen algunos que son especialmente beneficiosos. Se llaman los superalimentos. Son principalmente alimentos de origen vegetal, pero también pescados y productos lácteos. Están llenos de cantidades superiores a la media de vitaminas, nutrientes, antioxidantes, proteínas, enzimas o grasas saludables, necesarios para mantener la salud.\n\nEl profesor pregunta a los estudiantes por qué el texto anterior es expositivo. Varios de ellos sostienen que es expositivo porque busca convencer al lector de consumir superalimentos y no informar.\n\n¿Qué rasgo del texto dificulta a los estudiantes reconocer su propósito?",
+   "opts": [
+    "La enumeración de características de cierto grupo de alimentos.",
+    "La descripción de los efectos del consumo de cierto grupo de alimentos.",
+    "La presencia de juicios valorativos junto con la exposición de información.",
+    "La analogía entre los alimentos beneficiosos para la salud y los que comemos a diario."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 4,
+   "q": "Texto: [...] Cortázar en sus últimos años hizo de la defensa de América Latina el sentido de su vida. De hecho, cuando la revista Life lo entrevista y le pregunta sobre el futuro de la novela, él responde que le importa “tres pitos, lo único importante es el futuro del hombre”. La paradoja resulta del hecho de que Cortázar asuma su condición de latinoamericano una vez instalado en París. Él se defiende diciendo que la distancia le permite otra mirada, no provinciana. José María Arguedas recoge el guante y lo corrige con ironía, explicándole que todos somos provincianos. Cortázar responde con dureza: “Existe una diferencia entre ser un provinciano como Lezama Lima, que precisamente sabe más de Ulises que la misma Penélope, y los provincianos de obediencia folklórica, para quienes la música de este mundo empieza y termina en las cinco notas de una quena”.\nDiario La Tercera, Marcelo Simonetti\n\n¿Qué forma básica de enunciación predomina en el texto anterior?",
+   "opts": [
+    "Narración.",
+    "Caracterización.",
+    "Descripción.",
+    "Comentario."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 5,
+   "q": "Texto: El primer Teatro Municipal (se quemó en diciembre de 1870 y hubo que reconstruirlo) se inauguró el 17 de septiembre de 1857. Se trataba de un edificio de ladrillo, sin estuco exterior, de hermosas proporciones arquitectónicas [...] La importancia de este primer Teatro Municipal fue decidora, porque a partir de su inauguración no solo se estrenaron óperas completas, sino que actuaban los mejores solistas del continente y se realizaban recitales líricos y poéticos, veladas bufas, bailes de beneficencia, presentaciones de zarzuelas y de obras teatrales. Trágico y conmovedor debió haber sido entonces el incendio que lo destruyó el 8 de diciembre de 1870 [...] Este tipo de accidentes –que fue registrado a los pocos días en algunos diarios europeos, porque el Municipal de Santiago había alcanzado cierto renombre– era común en las salas de la época en todo el mundo occidental, ya que el uso del gas entrañaba riesgos: durante el siglo XIX, y hasta la utilización de la electricidad, se incendiaron más de cuatrocientos teatros en Europa y América.\nFundación del Teatro Municipal de Santiago, Juan Andrés Piña\n\n¿Qué recurso emplea el emisor para expresar su punto de vista en el texto anterior?",
+   "opts": [
+    "Calificaciones valorativas.",
+    "Empleo de generalizaciones.",
+    "Presentación de datos fidedignos.",
+    "Incorporación de incisos aclaratorios."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 6,
+   "q": "Una profesora de 6º Básico evaluará el siguiente objetivo de aprendizaje: “Escribir textos breves de diversos géneros para persuadir al receptor”. Para esto, presenta al curso una infografía titulada: “Efectos del reciclaje y su impacto en el calentamiento global”. Luego entrega la siguiente instrucción: Lean la infografía y escriban una carta dirigida al director del colegio. Utilicen sus conocimientos y la información leída.\n\n¿Qué otra instrucción debe agregar la profesora para asegurarse de que el objetivo será evaluado?",
+   "opts": [
+    "Respeta la estructura de la carta.",
+    "Investiga sobre el tema del reciclaje.",
+    "El propósito de la carta es solicitar contenedores en el colegio para reciclar.",
+    "Una vez escrita la carta, léela y verifica que se comprenda lo que escribiste."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 8,
+   "q": "Un profesor está trabajando el siguiente objetivo: “Reconocer el punto de vista del emisor de un texto”. Para ello propone la realización de un diálogo entre pares para examinar el papel de ciertas expresiones o marcas textuales asociadas a la perspectiva de quien escribe.\n\n¿Por qué esta actividad permite a los estudiantes abordar el objetivo propuesto por el profesor?",
+   "opts": [
+    "Porque distinguen la presencia de estereotipos y prejuicios en el texto.",
+    "Porque diferencian las ideas principales de las secundarias en los textos.",
+    "Porque identifican fórmulas verbales para introducir opiniones en el texto.",
+    "Porque describen los mecanismos de persuasión presentes en los textos."
+   ],
+   "answer": "C",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 9,
+   "q": "Texto: La inclusión laboral de las personas con capacidades diferentes es una de las propuestas que desde hace algún tiempo se han tratado de implementar. Lamentablemente, su cumplimiento es, hasta ahora, una utopía. [...] No olvidemos que en algunos casos las enfermedades o accidentes son las causas para que quienes ahora sufren limitaciones estén en esas condiciones, lo que nos podría pasar a todos.\nDiario La Hora\n\n¿Qué tipo de argumento se emplea en el texto anterior?",
+   "opts": [
+    "Afectivo.",
+    "Analogía.",
+    "Generalización.",
+    "Basado en hechos."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 10,
+   "q": "Texto: Si algo es seguro hoy es que en México contamos los muertos; los contamos diariamente y luego los agrupamos por semana, mes, año, sexenio. Comparamos las estadísticas de nuestros muertos con las de otros países y otros tiempos. Hacemos planos que indican dónde aparecieron los muertos y a veces dónde desaparecieron cuando estaban vivos. Planos que indican dónde hacen negocios los responsables de tanta matanza, planos de sus disputas, planos de las regiones donde siembran o por dónde transportan lo que cultivan. Y de algún modo todo esto es casi satisfactorio, porque advertimos lo que sucede: casi podemos convencernos de que las estadísticas y los mapas nos permiten entender lo que está pasando y hacia dónde nos dirigimos. Aunque la inmensa mayoría de los asesinatos en México queden impunes (98 por ciento, según el activista Javier Sicilia; entre 80 y 90 por ciento, según otros estudios), su existencia queda registrada. ¿Qué hacer con ese dato? ¿Qué se puede concluir de la afirmación implícita “no resolvemos casi ningún crimen, pero sabemos que el crimen sucede”? Evidentemente que la impunidad no es un accidente, sino un fenómeno administrado con diligencia.\nCátedra Bolaño, Yuri Herrera\n\n¿Cuál es el propósito del texto anterior?",
+   "opts": [
+    "Persuadir.",
+    "Describir.",
+    "Informar.",
+    "Argumentar."
+   ],
+   "answer": "D",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 11,
+   "q": "Texto: Todos ustedes deben haber visto alguna vez de esos libros llamados “Cómo aprender un idioma en diez días” o algo por el estilo que contribuyen a insuflarnos un optimismo que harta falta suele hacer en nuestra vida cotidiana [...] Partiendo de este postulado, creo que en Chile podríamos batir perfectamente un récord, publicitando un libro que se llamaría “Cómo aprender chileno en tres días”, y que luego de adquirirlo, un extranjero estaría en condiciones de darse a entender entre nosotros, acudiendo a unos cincuenta vocablos, una docena de frases hechas y otros garabatos.[...] El lugar común suele reemplazar al pensamiento [...]. Y el empobrecimiento del idioma trae el empobrecimiento de la acción, a la larga. Pero ya lo sabemos, toda moneda tiene su reverso. Hablaba de estos problemas con un escritor amigo y me decía que nuestra falta de vocabulario no es pobreza ni defecto, sino una virtud, un reflejo de una manera de ser sobria e introvertida al revés del común de los amigos latinoamericanos que dicen en largas y elocuentes frases lo que se podría resumir en dos palabras. Sin embargo, este mismo escritor me contaba que sus alumnos universitarios le habían pedido que suprimiera las interrogaciones orales, debido a que les costaba mucho menos expresarse por escrito.\nEl chileno básico, Jorge Teillier\n\n¿Cuál de las siguientes opciones representa de mejor manera la postura del emisor del texto anterior?",
+   "opts": [
+    "La expresividad del chileno se advierte mejor por escrito que oralmente.",
+    "La economía del lenguaje de los chilenos refleja su carácter introvertido.",
+    "La manera de hablar de los chilenos refleja un empobrecimiento de su lengua.",
+    "La escasez de vocabulario del chileno permite que el extranjero se comunique con facilidad."
+   ],
+   "answer": "C",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 12,
+   "q": "Un profesor de un 6º Básico solicita a los estudiantes que escriban un relato, respetando la puntuación. Uno de los estudiantes presenta el siguiente texto:\n“Cuenta la leyenda que en la antigua China vivía un anciano mágico no se sabe bien su nombre ni su origen que podía transformar los sueños, en realidad hubo una vez una niña rubia de siete años que logró llegar sola hasta el lugar donde habitaba el viejo. Para pedirle que por favor trajera de vuelta a su mamá de sus sueños ella había muerto al nacer la pequeña”.\n\nSegún las Bases Curriculares vigentes, ¿cuál de las siguientes recomendaciones es la más adecuada para que el estudiante se dé cuenta del problema de su texto?",
+   "opts": [
+    "Edite su texto aplicando correctamente la puntuación.",
+    "Pida a un compañero que lea el texto en voz alta ciñéndose a lo escrito.",
+    "Repase y aplique nuevamente las reglas de puntuación que no respetó en su texto.",
+    "Vuelva a leer el texto en silencio y reescriba lo que suene extraño o sea de difícil comprensión."
+   ],
+   "answer": "B",
+   "area": "Escritura"
+  },
+  {
+   "n": 13,
+   "q": "Texto: El sueño imposible de acceder al espacio plástico, en tanto lugar inmóvil donde el tiempo se detiene y cada cosa posee un lugar y un orden, determina que el arte, como la poesía, se convierta en ruinas de un templo azotado por el tiempo, en un himno harapiento que no puede llenar el agujero de la ausencia y dar forma a lo que no es más que no-ser y negación. El espacio plástico se demuestra tan inaccesible como el poético: es la infancia con la que el sujeto poético no se puede volver a fundir; el jardín del gozo que no se puede habitar; el jardín inocente que no se puede evocar.\nEl espacio de la pintura en Alejandra Pizarnik, Marianne Leigthon\n\n¿Qué modelo de organización textual presenta el texto anterior?",
+   "opts": [
+    "Analogía.",
+    "Secuencia temporal.",
+    "Causa-consecuencia.",
+    "Enumeración descriptiva."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 14,
+   "q": "Texto: El halcón maltés, novela de Dashiell Hammett, tiene como protagonista al detective privado Sam Spade, quien cuenta que lo contrataron para encontrar a un hombre que había desaparecido de pronto, abandonando su empleo y su familia. Spade no puede rastrearlo, pero al cabo de unos años lo encuentra accidentalmente en un bar de otra ciudad. Bajo un nombre supuesto, el hombre está llevando una vida notablemente análoga a aquella de la que había huido, con un empleo regular aburrido y una nueva esposa e hijos. Sin embargo, ese hombre está convencido de que el nuevo comienzo no fue en vano, y de que, a pesar de los problemas, valió la pena cortar sus vínculos e iniciar una nueva vida... Tal vez lo mismo haya ocurrido con el pasaje al capitalismo real en los países de la Europa oriental que salieron del comunismo: a pesar de las expectaciones entusiastas traicionadas, algo ocurrió realmente en el medio, en el pasaje en sí, y es en ese acontecimiento intermedio, en ese mediador evanescente, en ese momento de entusiasmo democrático, donde debemos situar la dimensión crucial ocultada por la renormalización ulterior.\nEl espinoso sujeto, Slavoj Zizek\n\n¿Qué modelo organiza las ideas en el texto anterior?",
+   "opts": [
+    "Causa-consecuencia.",
+    "Comparación.",
+    "Descripción.",
+    "Secuencia temporal."
+   ],
+   "answer": "B",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 15,
+   "q": "Varios estudiantes de 6º Básico, durante una actividad, redactan un relato que incluye descripciones de las acciones de los personajes. Durante la revisión de los borradores, uno de ellos se acerca a la profesora y le pide que lea su borrador. El siguiente fragmento es un extracto del texto leído:\n\n“[...] mirando la pelota, el niño corrió asta la mitad de la cancha y una vez parado hay, decidió patear directo al arco, atravesando el arco rival. Es probable que ese gol halla sido el mejor de su vida”.\n\n¿Qué dificultad en el aprendizaje, respecto de su escritura, presenta el estudiante?",
+   "opts": [
+    "Diferenciar palabras homófonas.",
+    "Comprender el uso de la sinonimia.",
+    "Reconocer las reglas de uso de la h.",
+    "Reconocer las reglas de uso de la ll."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 16,
+   "q": "Texto: Lo único cierto es que llegué a México en 1965 y me planté en casa de León Felipe y en casa de Pedro Garfias y les dije aquí estoy para lo que gusten mandar. Y les debí de caer simpática, porque antipática no soy, aunque a veces soy pesada, pero antipática nunca. Y lo primero que hice fue coger una escoba y ponerme a barrer el suelo de sus casas y luego a limpiar las ventanas y cada vez que podía les pedía dinero y les hacía la compra.\nAmuleto, Roberto Bolaño\n\n¿Cuál de los siguientes mecanismos de correferencia se utiliza en los términos subrayados del fragmento anterior?",
+   "opts": [
+    "Elipsis.",
+    "Sinonimia.",
+    "Hiperonimia.",
+    "Pronominalización."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 17,
+   "q": "Texto: Así, a mí parecer, las utopías literarias revelan aspectos y dimensiones de lo humano que habiendo sido fundamento de su modo básico de vivir cotidiano, han quedado sumidas, o escondidas bajo otras, en la transformación cultural de la humanidad, pero que no han desaparecido porque son fundamentalmente una constitución. El poeta las hace visibles con su mirada poética al abstraerlas del espacio cultural arcaico aún presente en su propia historia de un ser que las vivió en la confianza, respeto y aceptación total en el encuentro cotidiano, lúdico e inocente con su madre, y en los cuentos y mitos que escuchó antes de vivir la continua mentira del mundo adulto de las apariencias. Pero lo que el poeta de las utopías hace no consiste sólo en mostrar un pasado infantil, muestra también un pasado cultural y biológico, del que la biología y la arqueología dan prueba: lo humano no surge desde la lucha, la competencia, el abuso, o la agresión, sino que desde la convivencia en el respeto, la cooperación, el compartir y la sensualidad, bajo la emoción fundamental del amor.\nEl sentido de lo humano, Humberto Maturana\n\n¿Qué mecanismo de correferencia se utiliza en la oración subrayada del fragmento anterior?",
+   "opts": [
+    "Elipsis.",
+    "Sinonimia.",
+    "Hiperonimia.",
+    "Sustitución."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 18,
+   "q": "Texto: Antes de realizar una lectura en voz alta, prepare el ambiente para la historia. Por ejemplo, si va a leer en voz alta en el aula o en la biblioteca, modifique estos espacios con el objetivo de generar un clima diferente al usual: corra las sillas y mesas para que los oyentes se sienten en el suelo, cierre las cortinas y apague las luces para lograr una atmósfera de misterio, etcétera.\n\n¿Cuál es el mecanismo de correferencia que se emplea en la palabra subrayada?",
+   "opts": [
+    "Catáfora.",
+    "Paralelismo.",
+    "Hiperonimia.",
+    "Pronominalización."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 19,
+   "q": "Texto: Cuando uno usa la palabra “élite”, rara vez se pregunta si el resto entiende con ella lo mismo que uno. La “élite” pertenece al tipo de conceptos que se dan por sentados sin la menor objeción, como quien dice “los futbolistas”, “los prestidigitadores”, “los pasapelotas”: su sola mención basta para imaginar un conjunto de sujetos más o menos reconocibles. Y, sin embargo, los supuestos atributos de ese conjunto humano son muy difíciles de condensar en un par de líneas claras. Si la élite es lo mejor de lo mejor, la excelencia encarnada, ¿cómo se entiende que siempre se hable de ella como de un monstruo lleno de defectos? La endogamia de la élite, el egoísmo de la élite, la ceguera de la élite: la lista de sus rasgos al parecer no incluye virtudes. ¿Y eso es lo que antes era la flor y nata? ¿Lo más granado es el camello con más jorobas?\nEl camello con más jorobas, Leonardo Sanhueza\n\n¿A qué tipo de oración corresponde el enunciado subrayado en el texto anterior?",
+   "opts": [
+    "Disyuntiva.",
+    "Adversativa.",
+    "Condicional.",
+    "Consecutiva."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 20,
+   "q": "Texto: Beulah: En el horno hay un pollo.\nMamá: ¿Cuánto hace que lo pusiste?\nEl viaje feliz, T. Wilder\n\n¿Qué función del lenguaje cumple la expresión subrayada?",
+   "opts": [
+    "Conectiva.",
+    "Sustantiva.",
+    "Adverbial.",
+    "Adjetiva."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 21,
+   "q": "Texto: Que un hombre del suburbio de Buenos Aires, que un triste compadrito sin más virtud que la infatuación del coraje, se interne en los desiertos ecuestres de la frontera del Brasil y llegue a capitán de contrabandistas, parece de antemano imposible. A quienes lo entienden así, quiero contarles el destino de Benjamín Otálora, de quien acaso no perdura un recuerdo en el barrio de Balvanera y que murió en su ley, de un balazo, en los confines de Rio Grande do Sul. Ignoro los detalles de su aventura; cuando me sean revelados, he de rectificar y ampliar estas páginas. Por ahora, este resumen puede ser útil.\nEl muerto, Jorge Luis Borges\n\n¿Qué indican los modos verbales empleados en el segmento subrayado en el texto anterior?",
+   "opts": [
+    "Certidumbre.",
+    "Posibilidad.",
+    "Duda.",
+    "Condición."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 22,
+   "q": "Texto: El tiempo del Quijote\nHace cuatrocientos años aparecía la primera parte de Don Quijote de la Mancha, obra que marcó el nacimiento de la novela moderna y en la que se ha visto un fresco de la sociedad española de su época... Cervantes era ya viejo. Vivía en los umbrales de la pobreza, con la salud quebrada, la familia descompuesta, las ilusiones marchitas... El éxito llegó a destiempo, con El Quijote.\nPedro García Martín\n\n¿Qué función cumple la coordinación subrayada en el fragmento anterior?",
+   "opts": [
+    "Causal.",
+    "Copulativa.",
+    "Disyuntiva.",
+    "Consecutiva."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 23,
+   "q": "Texto: No fue un avance grandioso, pero Wall Street pudo cerrar hoy una sesión positiva, la cuarta consecutiva, y con los indicadores cada vez más cerca de los récords vigentes.\nwww.elmostrador.cl\n\n¿Qué clase de coordinación se emplea al inicio del fragmento anterior?",
+   "opts": [
+    "Disyuntiva.",
+    "Concesiva.",
+    "Distributiva.",
+    "Adversativa."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 24,
+   "q": "Texto: Muchos escritores olvidan que la principal ocupación del narrador es narrar. A todos nos gusta que nos cuenten cuentos y, desde luego, a todos los que leen obras de ficción. Ahora hay muchas novelas desprovistas de ficción y de trama; se las llama novelas, pero adentro hay ensayos y pedantería.\nA la hora de escribir, Adolfo Bioy Casares\n\n¿Qué función gramatical cumple la oración subrayada en el texto anterior?",
+   "opts": [
+    "Complemento agente.",
+    "Complemento directo.",
+    "Complemento del nombre.",
+    "Complemento circunstancial."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 25,
+   "q": "Texto: (Música romántica de fondo). (Voz femenina): Intuition for men [Intuición para hombres] de Esteé Lauder. Nueva fragancia sensual... intrigante y exótica. Creada para capturar y expresar la calidez y fortaleza de la intuición masculina. Intuition for men, de Esteé Lauder. www.estudiooriente.cl\n\n¿Qué modo de enunciación se emplea en el mensaje radial anterior?",
+   "opts": [
+    "Invitación.",
+    "Promesa.",
+    "Aseveración.",
+    "Deseo."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 26,
+   "q": "Texto: Muchos de mis colegas se equivocan al intentar justificar la filosofía en términos de utilidad. La filosofía, como el arte, no se puede medir en esos términos. De otro modo, caemos en la trampa del sistema. Como dice Heidegger, la filosofía no es una bicicleta. La filosofía es el lugar donde se aprende a pensar y desde donde surgen las grandes preguntas del ser humano. ¿Acaso no es legítimo preguntarse por el sentido o el sinsentido? ¿O por el ser y la nada?\nwww.lasegunda.com\n\n¿Qué función cumplen los modos de enunciación subrayados en el texto anterior?",
+   "opts": [
+    "Reafirmar la postura expuesta anteriormente.",
+    "Apelar al compromiso de los receptores del texto.",
+    "Expresar un deseo acerca del futuro de la filosofía.",
+    "Plantear una duda acerca de la utilidad de la filosofía."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 27,
+   "q": "Texto: -¿Me puedo ir a jugar, tía?\n-¡Qué! ¿Tan pronto? ¿Cuánto has enjalbegado?\n-Ya está todo, tía.\n-Tom, no me mientas. No lo puedo sufrir.\n-No miento, tía; ya está todo hecho.\nLa tía Polly confiaba poco en tal testimonio. Salió a ver por sí misma, y se hubiera dado por satisfecha con haber encontrado un veinticinco por ciento de verdad en lo afirmado por Tom. Cuando vio toda la cerca encalada, y no sólo encalada sino primorosamente reposada con varias manos de lechada, y hasta con una franja de añadidura en el suelo, su asombro no podía expresarse en palabras.\n-¡Alabado sea Dios! -dijo-. ¡Nunca lo creyera! No se puede negar: sabes trabajar cuando te da por ahí. Y después añadió, aguando el elogio-: Pero te da por ahí rara vez, la verdad sea dicha. Bueno, anda a jugar; pero acuérdate y no tardes una semana en volver, porque te voy a dar una zurra.\nLas aventuras de Tom Sawyer, Mark Twain\n\n¿Cuál de los siguientes enunciados de los personajes corresponde a una aseveración?",
+   "opts": [
+    "Ya está todo, tía.",
+    "¡Alabado sea Dios!",
+    "Tom, no me mientas.",
+    "No lo puedo sufrir."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 28,
+   "q": "Texto: La renuncia de Rodrigo Sandoval a la dirección del Departamento de Extranjería y Migración da cuenta de las serias dificultades que han existido en este y otros gobiernos para sacar adelante una nueva ley migratoria. La actual legislación está vigente desde hace cuarenta y dos años, y, si la consideramos desde el retorno a la democracia, hemos esperado veintisiete años para contar con una ley que responda a los requerimientos y estándares internacionales en esta materia. Frente a esto, ¿dónde radica la dificultad, si todos estamos consensuando que la legislación actual no guarda ninguna relación con la realidad migratoria que vive Chile?\nEl tema migratorio se ha instalado en las agendas políticas de prácticamente todos los países y en cada uno de ellos surgen discursos y voces que buscan controlar, reducir, seleccionar o simplemente rechazar a los migrantes. Por otra parte, otros sectores, no siempre mayoritarios, recuerdan la responsabilidad que tiene cada Estado de proteger los derechos de todas las personas que se encuentran viviendo en un territorio determinado. Ahora bien, en períodos de crisis económicas o en contextos de países en vías de desarrollo que reciben a migrantes, se suma el argumento o cuestionamiento del tipo ¿por qué los migrantes tendrían que tener derechos si apenas alcanza para los nacionales?\nPero las resistencias continúan y los discursos xenófobos y racistas comienzan a ganar territorio y espacios, amparados en un descontento social que nada tiene que ver con los migrantes, sino con las condiciones de precariedad que se acrecientan bajo un modelo económico sustentado en un crecimiento desigual.\nCarolina Stefoni\n\n¿A qué parte de la estructura del texto argumentativo corresponde el segmento destacado?",
+   "opts": [
+    "Tesis.",
+    "Respaldo.",
+    "Argumento.",
+    "Garantía."
+   ],
+   "answer": "B",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 29,
+   "q": "Texto: La renuncia de Rodrigo Sandoval a la dirección del Departamento de Extranjería y Migración da cuenta de las serias dificultades que han existido en este y otros gobiernos para sacar adelante una nueva ley migratoria. La actual legislación está vigente desde hace cuarenta y dos años, y, si la consideramos desde el retorno a la democracia, hemos esperado veintisiete años para contar con una ley que responda a los requerimientos y estándares internacionales en esta materia. Frente a esto, ¿dónde radica la dificultad, si todos estamos consensuando que la legislación actual no guarda ninguna relación con la realidad migratoria que vive Chile?\nEl tema migratorio se ha instalado en las agendas políticas de prácticamente todos los países y en cada uno de ellos surgen discursos y voces que buscan controlar, reducir, seleccionar o simplemente rechazar a los migrantes. Por otra parte, otros sectores, no siempre mayoritarios, recuerdan la responsabilidad que tiene cada Estado de proteger los derechos de todas las personas que se encuentran viviendo en un territorio determinado. Ahora bien, en períodos de crisis económicas o en contextos de países en vías de desarrollo que reciben a migrantes, se suma el argumento o cuestionamiento del tipo ¿por qué los migrantes tendrían que tener derechos si apenas alcanza para los nacionales?\nPero las resistencias continúan y los discursos xenófobos y racistas comienzan a ganar territorio y espacios, amparados en un descontento social que nada tiene que ver con los migrantes, sino con las condiciones de precariedad que se acrecientan bajo un modelo económico sustentado en un crecimiento desigual.\nCarolina Stefoni\n\n¿Qué tipo de texto periodístico es el anterior?",
+   "opts": [
+    "Editorial.",
+    "Crónica.",
+    "Reportaje.",
+    "Columna de opinión."
+   ],
+   "answer": "D",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 30,
+   "q": "Texto: Agua\nEn la India colonial, durante el apogeo del movimiento liderado por Gandhi, Chiyia, una niña de ocho años, es casada con un hombre moribundo que fallece ese mismo día. Lamentablemente para ella, las reglas dicen que una viuda tiene tres opciones: casarse con el hermano menor de su marido, arder junto a él o llevar una vida de encierro. Obligada a tomar la última alternativa, deberá vivir en un templo con otras viudas. Con el paso de los años conocerá a un joven idealista que cambiará su forma de ver el mundo. Agua es un drama conmovedor que vale la pena ver.\nCristóbal Marín\n\n¿A qué tipo de texto periodístico corresponde el anterior?",
+   "opts": [
+    "Reseña.",
+    "Columna.",
+    "Crónica.",
+    "Crítica."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 31,
+   "q": "Texto: El día a día en las salas de clases más difíciles de Chile\nAlumnos de segundo medio que deletrean palabras; otros que van al colegio a dormir, porque no tienen dónde hacerlo; profesores que, después de ocho horas de clases, corren a completar su sueldo en un liceo vespertino. Esa es la realidad de un establecimiento vulnerable relatada en primera persona por quien estuvo al frente de una clase. Martes de fines de mayo, sala del segundo medio C. “Un dí-a Di-os est-aba re-par-tiendo, repartiendo, vi-da a los a-ni-ma-les”. Uno de mis alumnos, L., intentaba leer un pequeño cuento acerca de cómo el gato logró tener siete vidas robándoselas a Dios. El ejercicio era medir su velocidad lectora para tener un diagnóstico y luego aplicar estrategias. Tomando en cuenta que en octavo un alumno debiera leer 180 palabras por minuto, establecimos que lo esperable para segundo medio serían 200 palabras. Sin embargo, de 30 alumnos evaluados en cada curso, solo dos o tres llegaban a esa cifra. La mayoría se ubicaba entre 150 y 180 palabras y en todas las salas había, sin excepción, alguien que leía menos de 100. En este caso, L. no llegaba a las 80. Otro dato desalentador: de los más de 150 estudiantes que pasaron por la lectura, solo uno me pidió terminar el cuento para saber su desenlace.\nLa Tercera, domingo 01 de agosto de 2010\n\n¿A qué tipo de texto periodístico corresponde el fragmento anterior?",
+   "opts": [
+    "Crónica.",
+    "Columna.",
+    "Editorial.",
+    "Noticia."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 32,
+   "q": "Texto: A v e\nCanta\nsuave\nque tu canto encanta\nsobre el campo inerte\nsones\nvierte\ny ora-\nciones\nllora.\nDesde\nla cruz santa\nel triunfo del sol canta\ny bajo el palio azul del cielo\ndeshoja tus cantares sobre el suelo.\nLa capilla aldeana (fragmento)\n\n¿Según su forma, cuál es el contexto de producción del poema anterior?",
+   "opts": [
+    "Simbolismo.",
+    "Romanticismo.",
+    "Modernismo.",
+    "Vanguardia."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 33,
+   "q": "Texto: Aquí es oportuno no olvidar mi soledad. La tengo vestida de ruidos distantes y figuras pasajeras. Cuando está desnuda, dormimos los dos. Y es una buena cosa dormir. Soy viejo. Pero escribir así no conduce a nada. He contado que construyo barcos y que una palabra precisa me vino a ver una mañana y no se fue más. Ya es tiempo de decir qué he hecho con esta palabra. Empezaré por confesarlo brevemente: la he convertido en pez.\nHa sido, claro está, un trabajo lento. Tal vez no pueda describirlo con exactitud si no recuerdo cosas más antiguas. Porque la palabra no fue lo primero: antes hubo los barcos y también, como principio, el deseo de construirlos dentro de una botella. Entonces comenzaba a envejecer y pensaba a menudo en la soledad de más tarde. Iba todas las mañanas a mi oficina y encendíamos la luz desde temprano. Mirábamos por la ventana y hacía frío a veces. Escribíamos en los grandes libros de cuentas. De repente alguno dejaba la pluma, restregaba sus manos y decía que no deseaba trabajar, que las mujeres son hermosas, que durante las vacaciones iría a los lagos del Sur.\nRododendro, Hernán del Solar\n\n¿Cuál es la visión de mundo que presenta el fragmento anterior?",
+   "opts": [
+    "El vacío que produce la vejez.",
+    "La monotonía de la vida contemporánea.",
+    "El trabajo como único fin del ser humano.",
+    "La certeza de que todo tiempo pasado fue mejor."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 34,
+   "q": "Texto: Solamente quedaba por saber si como al señor De Chalais, al señor De Thou, y otras gentes mal ajusticiadas, el verdugo no le reservaba más de un golpe, es decir, más de un martirio, al pobre tulipanero. No por ello Van Baerle subió menos resueltamente los escalones del patíbulo. Subió orgullosamente, porque lo estaba, de ser el amigo de aquel ilustre Jean y el ahijado de aquel noble Corneille que los bellacos, reunidos para verle, habían despedazado y quemado tres días antes y colgado en aquel mismo lugar. Se arrodilló, rezó su oración, y observó no sin experimentar una viva alegría que al posar su cabeza sobre el tajo y manteniendo sus ojos abiertos, vería hasta el último momento la ventana enrejada de la Buitenhof. [...] Un destello brilló sobre el piso del patíbulo; el verdugo levantaba su espada.\nEl tulipán negro, Alejandro Dumas\n\n¿En qué contexto de producción se enmarca el fragmento anterior?",
+   "opts": [
+    "Barroco.",
+    "Edad Media.",
+    "Renacimiento.",
+    "Romanticismo."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 35,
+   "q": "Texto: ¿Qué es de ti, todo mi bien?\n¿Qué es de ti, señora mía?\nMi alma te va buscando,\nYo, solo, sin compañía,\nQuedo triste, deseando,\nDos mil muertes cada día.\nTuyo soy, a ti me di;\nPues dime: ¿quién me desvía\nDe ventura tan loada\nComo la que yo tenía\nEn servirte, mi señora?\nRimas antiguas castellanas, ordenadas por Juan Böhl de Faber\n\nSegún el contexto de producción, ¿qué visión del amor se observa principalmente en el poema anterior?",
+   "opts": [
+    "El amor ideal caballeresco.",
+    "El amor como un acto de batalla.",
+    "El amor como experiencia metafísica.",
+    "El amor como deseo de unión carnal."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 36,
+   "q": "Texto: En la playa de Sidón un toro intentaba imitar un gorjeo amoroso. Era Zeus. Se sintió sacudido por un escalofrío, como cuando le picaban los tábanos. Pero esta vez era un escalofrío dulce. Eros le estaba colocando sobre la grupa a la joven Europa. Después la bestia blanca se arrojó al agua y su cuerpo imponente emergía lo suficiente para que la joven no se mojara. Muchos lo vieron. Tritón, con su concha sonora, replicó al mugido nupcial. Europa, temblorosa, se sostenía agarrada de uno de los largos cuernos del toro. Les vio también Bóreas, mientras surcaban las aguas. Malicioso y celoso, silbó a la vista de aquellos tiernos senos que su soplo descubría. Atenea enrojeció al espiar desde lo alto a su padre cabalgado por una mujer. También un marinero aqueo les vio, y palideció. ¿Quizá era Tetis, curiosa de ver el cielo? ¿O solo una Nereida, por una vez vestida? ¿O Poseidón falaz había raptado a otra muchacha?\nEuropa, mientras tanto, no veía el final de aquella loca travesía. Pero imaginaba su suerte, cuando hubieran recuperado la tierra firme. Y lanzó un mensaje a los vientos y a las aguas: “Decid a mi padre que Europa ha abandonado su tierra en la grupa de un toro, mi raptor, mi marinero, mi –supongo– futuro compañero de cama. Entregad, por favor, este collar a mi madre”. Estaba a punto de invocar también a Bóreas para que la alzara con sus alas, como había hecho con su esposa, la ateniense Oritía. Pero se mordió la lengua: ¿por qué pasar de un raptor a otro?\nLas bodas de Cadmo y Harmonía, Roberto Calasso\n\n¿Qué tipo de narrador presenta el fragmento anterior?",
+   "opts": [
+    "Omnisciente.",
+    "De conocimiento relativo.",
+    "Personaje.",
+    "Testigo."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 37,
+   "q": "Texto: En la playa de Sidón un toro intentaba imitar un gorjeo amoroso. Era Zeus. Se sintió sacudido por un escalofrío, como cuando le picaban los tábanos. Pero esta vez era un escalofrío dulce. Eros le estaba colocando sobre la grupa a la joven Europa. Después la bestia blanca se arrojó al agua y su cuerpo imponente emergía lo suficiente para que la joven no se mojara. Muchos lo vieron. Tritón, con su concha sonora, replicó al mugido nupcial. Europa, temblorosa, se sostenía agarrada de uno de los largos cuernos del toro. Les vio también Bóreas, mientras surcaban las aguas. Malicioso y celoso, silbó a la vista de aquellos tiernos senos que su soplo descubría. Atenea enrojeció al espiar desde lo alto a su padre cabalgado por una mujer. También un marinero aqueo les vio, y palideció. ¿Quizá era Tetis, curiosa de ver el cielo? ¿O solo una Nereida, por una vez vestida? ¿O Poseidón falaz había raptado a otra muchacha?\nEuropa, mientras tanto, no veía el final de aquella loca travesía. Pero imaginaba su suerte, cuando hubieran recuperado la tierra firme. Y lanzó un mensaje a los vientos y a las aguas: “Decid a mi padre que Europa ha abandonado su tierra en la grupa de un toro, mi raptor, mi marinero, mi –supongo– futuro compañero de cama. Entregad, por favor, este collar a mi madre”. Estaba a punto de invocar también a Bóreas para que la alzara con sus alas, como había hecho con su esposa, la ateniense Oritía. Pero se mordió la lengua: ¿por qué pasar de un raptor a otro?\nLas bodas de Cadmo y Harmonía, Roberto Calasso\n\n¿A qué forma narrativa corresponde el fragmento anterior?",
+   "opts": [
+    "Leyenda.",
+    "Cantar de gesta.",
+    "Relato épico.",
+    "Mito."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 38,
+   "q": "Una profesora trabajará con sus estudiantes las habilidades de comprensión lectora a partir de la lectura de un texto dramático. ¿Cuál de las siguientes actividades permitirá a los estudiantes desarrollar habilidades de inferencia en la comprensión del texto?",
+   "opts": [
+    "Caracterizar a los personajes de la obra según sus valores.",
+    "Relatar en forma oral o escrita el desenlace de la obra.",
+    "Anotar las palabras desconocidas y buscarlas en el diccionario.",
+    "Dibujar un episodio de la obra que les haya llamado la atención."
+   ],
+   "answer": "A",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 39,
+   "q": "Texto: El noble loro de Tabatinga, cazado por el sabio profesor Monsieur le Docteur Guy de la Crotale y muerto en el altar de las artes frente al pintor Henri-Guy Silure-Portune de Rascasse, había vivido 85 años, 3 meses y 11 días. Que en paz descanse. Mas no descansó en paz. Henri-Guy, tiernamente, lo hizo embalsamar. Siguió el loro embalsamado y montado sobre fino pedestal de ébano hasta fines de 1915, fecha en que se supo que en las trincheras moría heroicamente el pintor. Su madre, viuda desde hacía siete años, pensó en viajar hacia el Nuevo Mundo y, antes de embarcarse, envió a remate gran número de sus muebles y objetos. Entre estos iba el loro de Tabatinga. [...] El loro de Tabatinga tomó sitio sobre mi mesa de trabajo [...] La noche del 9 de febrero, sorbiendo nuestras tazas de café en mi escritorio, mi tío me preguntó de pronto, alargando su índice tembloroso hacia el pájaro verde:\n–¿Y ese loro?\nEn breves palabras le conté cómo había llegado a mis manos después de una noche de diversiones y bullicio de mis mejores amigos y a la que no había podido asistir por haber ingerido el día antes enormes cantidades de comida y de alcoholes varios. Mi tío José Pedro clavóme entonces una mirada austera y luego, posándola sobre el ave, exclamó:\n–¡Infame bicho!\nEsto fue todo.\nEsto fue el desatar, el cataclismo, la catástrofe. Esto fue el fin de su destino y el comienzo del total cambio del mío. Esto –alcancé a observarlo con la velocidad del rayo en mi reloj mural– aconteció a los 10 y 2 minutos y 48 segundos de aquel fatal 9 de febrero de 1931.\n–¡Infame bicho!\nExactamente con perderse el último eco de la “o” final, el loro abrió sus alas, las agitó con vertiginosa rapidez y, tomando los aires con su pedestal de ébano siempre adherido a las patas, cruzó la habitación y, como un proyectil cayó sobre el cráneo del pobre tío José Pedro.\nEl pájaro verde, Juan Emar\n\n¿Cuál es la disposición temporal de los acontecimientos en la narración?",
+   "opts": [
+    "Se desarrollan hechos del pasado.",
+    "Se describe una situación próxima.",
+    "Se produce un salto breve hacia el futuro.",
+    "Se alternan hechos del pasado y del presente."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 40,
+   "q": "Texto: El noble loro de Tabatinga, cazado por el sabio profesor Monsieur le Docteur Guy de la Crotale y muerto en el altar de las artes frente al pintor Henri-Guy Silure-Portune de Rascasse, había vivido 85 años, 3 meses y 11 días. Que en paz descanse. Mas no descansó en paz. Henri-Guy, tiernamente, lo hizo embalsamar. Siguió el loro embalsamado y montado sobre fino pedestal de ébano hasta fines de 1915, fecha en que se supo que en las trincheras moría heroicamente el pintor. Su madre, viuda desde hacía siete años, pensó en viajar hacia el Nuevo Mundo y, antes de embarcarse, envió a remate gran número de sus muebles y objetos. Entre estos iba el loro de Tabatinga. [...] El loro de Tabatinga tomó sitio sobre mi mesa de trabajo [...] La noche del 9 de febrero, sorbiendo nuestras tazas de café en mi escritorio, mi tío me preguntó de pronto, alargando su índice tembloroso hacia el pájaro verde:\n–¿Y ese loro?\nEn breves palabras le conté cómo había llegado a mis manos después de una noche de diversiones y bullicio de mis mejores amigos y a la que no había podido asistir por haber ingerido el día antes enormes cantidades de comida y de alcoholes varios. Mi tío José Pedro clavóme entonces una mirada austera y luego, posándola sobre el ave, exclamó:\n–¡Infame bicho!\nEsto fue todo.\nEsto fue el desatar, el cataclismo, la catástrofe. Esto fue el fin de su destino y el comienzo del total cambio del mío. Esto –alcancé a observarlo con la velocidad del rayo en mi reloj mural– aconteció a los 10 y 2 minutos y 48 segundos de aquel fatal 9 de febrero de 1931.\n–¡Infame bicho!\nExactamente con perderse el último eco de la “o” final, el loro abrió sus alas, las agitó con vertiginosa rapidez y, tomando los aires con su pedestal de ébano siempre adherido a las patas, cruzó la habitación y, como un proyectil cayó sobre el cráneo del pobre tío José Pedro.\nEl pájaro verde, Juan Emar\n\n¿Qué elemento del texto anterior se relaciona con el mundo fantástico?",
+   "opts": [
+    "La forma en que el loro toma sitio sobre la mesa de trabajo.",
+    "Las acciones atribuidas al pájaro verde.",
+    "La reacción del tío José Pedro al ver el pájaro verde.",
+    "Las circunstancias en que el pájaro llega al narrador."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 41,
+   "q": "Texto: Los juegos del tiempo\nDicen que había una vez dos amigos que estaban contemplando un cuadro. La pintura, obra de quién sabe quién, venía de China. Era un campo de flores en tiempo de cosecha. Uno de los dos amigos, quién sabe por qué, tenía la vista clavada en una mujer, una de las muchas mujeres que en el cuadro recogían amapolas en sus canastas. Ella llevaba el pelo suelto, llovido sobre los hombros. Por fin ella le devolvió la mirada, dejó caer su canasta, extendió los brazos y, quién sabe cómo, se lo llevó. Él se dejó ir hacia quién sabe dónde, y con esa mujer pasó las noches y los días, quién sabe cuántos, hasta que un ventarrón lo arrancó de allí y lo devolvió a la sala donde su amigo seguía plantado ante el cuadro. Tan brevísima había sido aquella eternidad que el amigo ni se había dado cuenta de su ausencia. Y tampoco se había dado cuenta de que esa mujer, una de las muchas mujeres que en el cuadro recogían amapolas en sus canastas, llevaba, ahora, el pelo atado en la nuca.\nEduardo Galeano\n\n¿En qué momento del microcuento anterior se produce el efecto fantástico?",
+   "opts": [
+    "Cuando la mujer del cuadro aparece con el pelo tomado.",
+    "Cuando el protagonista clava la vista en la mujer del cuadro.",
+    "Cuando el espectador es devuelto al museo.",
+    "Cuando la mujer del cuadro se lleva al espectador."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 42,
+   "q": "Texto: 30 de mayo\nLo que dije el otro día sobre la pintura es aplicable a la poesía: basta con conocer lo que es bello y atreverse a expresarlo. En verdad, no se puede decir más en menos palabras. He asistido hoy a una escena que, fielmente referida, sería el mejor idilio del mundo; pero poesía, escenario, idilio... ¿qué falta hacen? ¿Es preciso, cuando debemos interesarnos en una manifestación de la naturaleza, que se halle artísticamente combinada?\nLas penas del joven Werther, Goethe\n\n¿A qué tipo de texto narrativo corresponde el fragmento anterior?",
+   "opts": [
+    "Ensayo.",
+    "Crónica.",
+    "Epístola.",
+    "Microcuento."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 43,
+   "q": "Texto: Hoy día se llora en Chile\npor una causa penosa:\nDios ha llamado a la Diosa\na su mansión tan sublime,\nde Sur a Norte se gime,\nse encienden todas las velas\npara alumbrarle a Gabriela\nla sombra que hoy es su mundo;\ncon sentimiento profundo\nyo le rezo en mi vihuela.\nPresidenta y bienhechora\nde la lengua castellana,\nla mujer americana\ninclina la vista y llora\npor la celestial señora\nque ha partido de este suelo,\nyo le ofrezco sin recelo\nen mi canto a lo divino,\nque un ave de dulce trino\nla acompañe al alto cielo.\n[...]\nHay una fiesta en la Gloria\ny un llorar aquí en la tierra,\ncomo si una grande guerra\nhaya manchado la historia;\njamás de nuestra memoria\nhas de borrarte, Gabriela;\nlos niños de las escuelas\nya no tienen su madrina:\nla Providencia Divina\nse llevó la flor más bella.\nVioleta Parra\n\n¿A qué forma lírica corresponde el fragmento poético anterior?",
+   "opts": [
+    "Oda.",
+    "Paya.",
+    "Décima.",
+    "Elegía."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 44,
+   "q": "Texto: Si solamente me tocaras el corazón,\nsi solamente pusieras tu boca en mi corazón,\ntu fina boca, tus dientes,\nsi pusieras tu lengua como una flecha roja\nallí donde mi corazón polvoriento golpea,\nsi soplaras en mi corazón, cerca del mar, llorando,\nsonaría con un ruido oscuro, con sonido de ruedas de tren con sueño,\ncomo aguas vacilantes,\ncomo el otoño en hojas,\ncomo sangre,\ncon un ruido de llamas húmedas quemando el cielo,\nsonando como sueños o ramas o lluvias,\no bocinas de puerto triste;\nsi tú soplaras en mi corazón, cerca del mar,\ncomo un fantasma blanco,\nal borde de la espuma,\nen mitad del viento,\ncomo un fantasma desencadenado, a la orilla del mar, llorando.\nComo ausencia extendida, como campana súbita,\nel mar reparte el sonido del corazón,\nlloviendo, atardeciendo, en una costa sola,\nla noche cae sin duda,\ny su lúgubre azul de estandarte en naufragio\nse puebla de planetas de plata enronquecida.\nBarcarola, Pablo Neruda\n\n¿Qué figura literaria da sentido al poema anterior?",
+   "opts": [
+    "Aliteración.",
+    "Hipérbole.",
+    "Anáfora.",
+    "Comparación."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 45,
+   "q": "Para cumplir con el objetivo “Analizar los poemas leídos para enriquecer su comprensión”, un profesor realiza una actividad en la que selecciona poemas que presentan figuras literarias y pide a los estudiantes que los expliquen con sus propias palabras.\n\n¿Cuál de los siguientes indicadores de evaluación aborda la actividad anterior?",
+   "opts": [
+    "Relacionan el tema de los poemas con otros textos leídos.",
+    "Reconocen el sentido connotativo y denotativo de los versos leídos.",
+    "Describen aspectos que expresan un estado de ánimo en los poemas leídos.",
+    "Vinculan los aspectos gramaticales de los poemas seleccionados con su sentido."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 46,
+   "q": "Texto: Se extingue el día / pero no el canto / de la alondra\n\n¿A qué composición poética corresponde el poema anterior?",
+   "opts": [
+    "Haikú.",
+    "Dístico.",
+    "Epigrama.",
+    "Poema diamante."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 47,
+   "q": "El objetivo de una clase es comprender las características del soneto.\n\n¿Cuál de estos conocimientos previos debe tener el estudiante para identificar versos endecasílabos?",
+   "opts": [
+    "Reconocer sinalefas.",
+    "Reconocer la anáfora.",
+    "Reconocer versos de arte menor.",
+    "Reconocer tercetos y cuartetos."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 48,
+   "q": "Texto: AUTORRETRATO\nYo baquiano me coloco\nsaludablemente loco\nyo cascajo soy, carajo\nsubo siempre para abajo\ntranseúnte que presiente\nque lo mira mal la gente\nyo soy cántaro quebrado\nsoy relámpago desierto\ncierzo malo, malhadado\nmal vigía de mi huerto.\nRafael Rubio\n\n¿A cuál de las siguientes figuras literarias corresponde el verso subrayado?",
+   "opts": [
+    "Metáfora.",
+    "Aliteración.",
+    "Comparación.",
+    "Personificación."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 49,
+   "q": "Texto: Dijiste:\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavaﬁs\n\n¿Cuál es el motivo lírico del poema anterior?",
+   "opts": [
+    "El ineludible transcurso del tiempo.",
+    "La imposibilidad de buscar nuevos rumbos.",
+    "La necesidad de escapar de la ciudad.",
+    "La existencia como un viaje interminable."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 50,
+   "q": "Una profesora dará inicio a la unidad de Lectura comprensiva de la comedia. Previamente realizará una evaluación diagnóstica, cuyo objetivo es: “Comprender los rasgos constitutivos de la comedia”.\n\n¿Qué aprendizaje es indispensable incluir en dicha evaluación?",
+   "opts": [
+    "Contexto histórico de las comedias.",
+    "Estructura interna y externa de las obras dramáticas.",
+    "Principales diferencias entre la comedia y la tragedia.",
+    "Estrategias para realizar interpretación de textos literarios."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 51,
+   "q": "Texto: Misiá Manuela sale a la galería.\nMISIÁ MANUELA: Adelante, Mateo. (Este entra. Es un hombre fuerte y tosco, de unos sesenta años. Enriqueta desaparece hacia el interior de la casa.)\nMATEO: Güenas tarde, su mercé...\nMISIÁ MANUELA: Me alegro de verte. Hace un mes que no tenía noticias del “Membrillar” y estaba inquieta...\nMATEO: No había podido venir, pus patrona, porque tenía a la Carmela enferma. Pero ahora ya está bien.\nMama Rosa, Fernando Debesa\n\n¿Qué elemento de la estructura dramática se marca con las acotaciones al inicio del fragmento anterior?",
+   "opts": [
+    "Acto.",
+    "Escena.",
+    "Aparte.",
+    "Diálogo."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 52,
+   "q": "Texto: GUERRERA: No en vano a mi ama la tildan de grande loca.\nPAULA: ¿Qué modo de hablar es ese, Lucía? Ahora es cuando siento ser de mi madre aborrecida, y de carecer en casa de la autoridad de hija, para echarte por la puerta o el balcón. Dime, atrevida; de mi madre, a quien venero, ¿hablas en presencia mía de ese modo? Su merced, que es cabeza de familia estando mi padre ausente, debe saber la doctrina cristiana. Si por acaso su obligación se la olvida o no la cumple, nosotras no debemos argüirla.\nGUERRERA: ¿Ahora sermón? Mire usted, mi señora doña Luisa; aunque usted quiera ser monja, que las monjas no predican.\nPAULA: Calla, y no acaso me obligues a que te tire una silla.\nGUERRERA: Así dicen, ¡vaya, vaya!, que he dicho una picardía muy grande. ¿Que mi ama es loca? ¿Hay alguien que no lo diga en Madrid?\nPACA: Una criada, ¿ha de tener osadía de hablar así?\nGUERRERA: ¿Por qué no? ¡Vaya, que es cosa inaudita el que una criada hable de su ama mil perrerías! Una cosa es que en cualquiera casa del lugar se estila.\nLAS DOS: Pues no ha de ser así en ésta; ¡infame!\nGUERRERA: ¡Qué tremolinatan a deshora! (Salen todas).\nLa bella madre, Ramón de la Cruz\n\n¿Qué opción caracteriza mejor a Guerrera en el fragmento anterior?",
+   "opts": [
+    "Descarada.",
+    "Iracunda.",
+    "Obstinada.",
+    "Prepotente."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 53,
+   "q": "Texto: Escena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\n\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
+   "opts": [
+    "El Rey.",
+    "Cade.",
+    "Clifford.",
+    "Buckingham."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  }
+ ]
+}

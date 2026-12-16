@@ -1,0 +1,629 @@
+{
+ "año": 2018,
+ "cuadernillo": "63.SC-L(18).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 B 2 D 3 B 4 A 5 A 6 C 7 A 8 B 9 A 10 C 11 C 12 C 13 B 14 D 15 C 16 A 17 B 18 A 19 B 20 B 21 C 22 D 23 A 24 A 25 B 26 A 27 A 28 A 29 D 30 A 31 A 32 B 33 B 34 D 35 B 36 C 37 B 38 A 39 C 40 D 41 A 42 A 43 C 44 A 45 B 46 B 47 C 48 A 49 A 50 C 51 A 52 C 53 C 54 D 55 B 56 B 57 B 58 C",
+ "pendientes": [
+  27,
+  35,
+  36,
+  37,
+  39,
+  46,
+  58
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Texto: A lo largo de los siglos, filósofos y artistas han ido proporcionando definiciones de lo bello, y gracias a sus testimonios se ha podido reconstruir una historia de las ideas estéticas a través de los tiempos. No ha ocurrido lo mismo con lo feo, que casi siempre se ha definido por oposición a lo bello y a lo que casi nunca se han dedicado estudios extensos, sino más bien alusiones parentéticas y marginales. Por consiguiente, si la historia de la belleza puede valerse de una extensa serie de testimonios teóricos (de los que puede deducirse el gusto de una época determinada), la historia de la fealdad por lo general deberá ir a buscar los documentos en las representaciones visuales o verbales de cosas o personas consideradas en cierto modo «feas». No obstante, la historia de la fealdad tiene algunos rasgos en común con la historia de la belleza. Ante todo, tan solo podemos suponer que los gustos de las personas corrientes se correspondieran de algún modo con los gustos de los artistas de su época.\nHistoria de la fealdad, Umberto Eco\n\n¿Cuál es el propósito comunicativo del fragmento anterior?",
+   "opts": [
+    "Cuestionar los cánones de la belleza y fealdad.",
+    "Dar cuenta de las dificultades que presenta el estudio de la fealdad.",
+    "Relatar la historia de la fealdad a través del tiempo.",
+    "Comentar distintas perspectivas sobre el concepto de belleza."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 2,
+   "q": "Texto: ¿Cómo puede distinguir cuándo una obra de arte es una tomadura de pelo y cuándo no?\nPor ejemplo, desde muy joven he estado yendo cada dos años a la Bienal de Venecia, las vi todas. Vi mucha gente, y vi la producción de arte contemporáneo. Pero lo que no me gusta es que cualquiera sin sensibilidad haga cualquier tontería y que haya curadores que a través de museos o instituciones confundan eso, que en realidad es una novedad de espectáculo, con la originalidad. No tiene nada que ver. Se puede encontrar arte contemporáneo hoy en día en una galería pequeña, por ejemplo; pero no en las bienales, que están en crisis y que solo muestran repetición, repetición, repetición; obras graciosas que no te dicen nada. Tonterías, chistes subidos a la categoría de arte (que no lo son, son una anécdota). Creo que la Bienal de Sao Paulo de este año, con su propuesta de dejar vacío un nivel para la reflexión sobre las bienales, originalmente estaba bien; pero también creo que su curador se atrevió poco. Debería haber vaciado todo el pabellón y dejar sólo un texto en la pared que contara por qué estaba vacío el espacio, cuáles son los problemas del arte contemporáneo, por qué no le habla a la gente, por qué no llega a la gente “normal”. En lugar de eso, el curador se quedó a medio camino: ha intentado meter un par de obras en otro nivel, como para quedar bien.\nEntrevista a Tony Puig\n\n¿Cuál es la finalidad del fragmento de la entrevista anterior?",
+   "opts": [
+    "Dar a conocer la situación real de las bienales en la actualidad.",
+    "Informar acerca del estado del arte y los artistas contemporáneos.",
+    "Exponer el rol fundamental del curador en el arte contemporáneo.",
+    "Exponer el pensamiento de Tony Puig sobre el arte contemporáneo."
+   ],
+   "answer": "D",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 3,
+   "q": "Texto: Jorge Luis Borges sí sabe leer y escribir. Con esta irónica respuesta al absurdo requerimiento de una planilla burocrática que cumplimenta su secretario, comienza la entrevista en la Biblioteca Nacional.\nSabemos que a usted no le gusta hablar de sí mismo, pero ¿se preguntó alguna vez qué piensan los argentinos cuando oyen el nombre, ya tan familiar, de Borges?\nYo diría que son excesivamente generosos cuando piensan en mí.\nLos jóvenes en especial, piensan en usted. Algunos lo admiran, otros lo atacan, ¿qué es la juventud, Borges?\nEs una etapa de incertidumbre, de ingenuidad y, en general, de desdicha.\nLe preguntamos algo más con respecto a los jóvenes argentinos. Hace una pausa -esos silencios tan propios de su conversación-, y dice:\nLos veo exactamente igual a los de otros países, aunque quizás son más tímidos acá. He encontrado el diálogo más fácil con los estudiantes de Estados Unidos que de la Argentina. [...]\n¿Cree que los jóvenes están demasiado politizados?\nCreo que sí, que es casi su única pasión. Cuando yo era joven la política nos interesaba muy poco.\nEntrevista a Jorge Luis Borges, Clarín literario\n\n¿Qué forma discursiva emplea el entrevistado en la entrevista anterior?",
+   "opts": [
+    "Argumentación.",
+    "Comentario.",
+    "Caracterización.",
+    "Descripción."
+   ],
+   "answer": "B",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 4,
+   "q": "Texto: Cortázar en sus últimos años hizo de la defensa de América Latina el sentido de su vida. De hecho, cuando la revista Life lo entrevista y le pregunta sobre el futuro de la novela, él responde que le importa “tres pitos, lo único importante es el futuro del hombre”. La paradoja resulta del hecho de que Cortázar asuma su condición de latinoamericano una vez instalado en París. Él se defiende diciendo que la distancia le permite otra mirada, no provinciana. José María Arguedas recoge el guante y lo corrige con ironía, explicándole que todos somos provincianos. Cortázar responde con dureza: “Existe una diferencia entre ser un provinciano como Lezama Lima, que precisamente sabe más de Ulises que la misma Penélope, y los provincianos de obediencia folklórica, para quienes la música de este mundo empieza y termina en las cinco notas de una quena”.\nDiario La Tercera, Marcelo Simonetti\n\n¿Qué forma básica de enunciación predomina en el fragmento anterior?",
+   "opts": [
+    "Narración.",
+    "Caracterización.",
+    "Descripción.",
+    "Comentario."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 5,
+   "q": "Texto: Es una frase corta: “Erradicar la Pobreza”. Una frase que pretende transmitir nuestro deseo y nuestro compromiso para sensibilizar con el objetivo de conseguir erradicar la pobreza, un objetivo necesario y realizable. [...] Muchas familias hoy padecen de malas condiciones de vida, de este modo, sobran ejemplos de niños del mundo que sufren y que son víctimas de la falta de conciencia y de la poca empatía de muchos. Erradicar la pobreza se convierte en el primer reto de toda la humanidad, la vida y la dignidad de las personas tiene que ponerse en primer lugar, por delante de cualquier otro reto. Si pretendemos transmitir la viabilidad y la necesidad de conseguir erradicar la pobreza, también hace falta tu compromiso, porque todas y todos podemos hacer algo para erradicar la pobreza, sin duda hay personas que por su posición, trabajo, riqueza o poder pueden conseguir más amplios y reconocidos logros, pero el tuyo, por pequeño que sea, tiene más valor por ser el tuyo, el propio, y junto al de muchos más conseguiremos un mundo más justo donde la dignidad de las personas y derechos básicos como alimentación, educación, sanidad, vivienda y seguridad sean una realidad.\nwww.erradicarlapobreza.es\n\n¿A qué tipo de argumento corresponde el fragmento subrayado en el texto anterior?",
+   "opts": [
+    "Afectivo.",
+    "Por analogía.",
+    "De datos.",
+    "Por generalización."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 6,
+   "q": "Texto: Todos ustedes deben haber visto alguna vez de esos libros llamados “Cómo aprender un idioma en diez días” o algo por el estilo que contribuyen a insuflarnos un optimismo que harta falta suele hacer en nuestra vida cotidiana [...] Partiendo de este postulado, creo que en Chile podríamos batir perfectamente un récord, publicitando un libro que se llamaría “Cómo aprender chileno en tres días”, y que luego de adquirirlo, un extranjero estaría en condiciones de darse a entender entre nosotros, acudiendo a unos cincuenta vocablos, una docena de frases hechas y otros garabatos [...] El lugar común suele reemplazar al pensamiento [...] Y el empobrecimiento del idioma trae el empobrecimiento de la acción, a la larga. Pero ya lo sabemos, toda moneda tiene su reverso. Hablaba de estos problemas con un escritor amigo y me decía que nuestra falta de vocabulario no es pobreza ni defecto, sino una virtud, un reflejo de una manera de ser sobria e introvertida al revés del común de los amigos latinoamericanos que dicen en largas y elocuentes frases lo que se podría resumir en dos palabras. Sin embargo, este mismo escritor me contaba que sus alumnos universitarios le habían pedido que suprimiera las interrogaciones orales, debido a que les costaba mucho menos expresarse por escrito.\nEl chileno básico, Jorge Teillier\n\n¿Cuál de las siguientes opciones representa mejor la postura del emisor del fragmento anterior?",
+   "opts": [
+    "La expresividad del chileno se advierte mejor por escrito que oralmente.",
+    "La economía del lenguaje de los chilenos refleja su carácter introvertido.",
+    "La manera de hablar de los chilenos refleja un empobrecimiento de su lengua.",
+    "La escasez de vocabulario del chileno permite que el extranjero se comunique con facilidad."
+   ],
+   "answer": "C",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 7,
+   "q": "Texto: El mito y la tradición oral\nSentados alrededor de un brasero, junto a la chimenea o en el ruedo familiar, los adultos de hoy escuchamos cuentos de hadas, gnomos y brujas durante nuestra niñez. Sin saberlo, al oír estas narraciones prodigiosas, estábamos cultivando nuestras emociones y formando la parte más cálida y humana de nuestro espíritu. ¡Cuán diferente es muchas veces la educación de la infancia en la actualidad cuando los ordenadores y Nintendos cultivan el mundo del niño logrando espíritus indiferentes, sin profundidad de sentimientos, materialistas y faltos de creatividad! Un niño criado sin canciones, sin poesía y sin lecturas en la infancia, educado solamente al amparo frío y calculador del juego computacional, es mucho más desvalido espiritualmente que uno que ha conocido el placer de la lectura. Quienes recuerden su infancia, hallarán una zona de su alma que todavía permanece encantada. Desde allí, seres misteriosos continúan dictándonos nuestras acciones más entrañables. Tal es la importancia educativa que les cabe a los cuentos que se narran a los niños. En ellos está el germen del cultivo de la espiritualidad, tan importante para la dimensión verdaderamente humana de la vida adulta.\nAlas para la infancia, Manuel Peña Muñoz\n\n¿Qué modelo de organización textual da forma al fragmento anterior?",
+   "opts": [
+    "Comparación y contraste.",
+    "Causa y efecto.",
+    "Enumeración.",
+    "Problema y solución."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 8,
+   "q": "Texto: Un día, en un país que no es el suyo, un periodista le pregunta si no cree que es porque la Academia lo considera un arte menor que no existe el Premio Nobel al periodismo. La mujer piensa que quizás sea saludable permanecer al margen de ciertas instituciones, pero después dice bueno, dice es probable, dice a lo mejor: no sabe qué decir. Más tarde, en el avión de regreso a casa, recuerda que, entre otras cosas, tampoco hay Premio Nobel a las matemáticas y que esa no es, precisamente, una ciencia menor. Otro día, en su país, un periodista le pregunta: “¿Qué mundos diferentes retrata la crónica que el periodismo tradicional deja de lado?”. Y la mujer responde: “A veces pienso que la respuesta es más sencilla de lo que parece: que el periodismo narrativo consiste en encontrar buenas historias y en contarlas bien, en una unión feliz entre el qué y el cómo. Se podría decir que no se trata de mundos sino de enfoques diferentes”.\nPeriodismo narrativo, maniobras de aproximación y alejamiento, Leila Guerriero\n\n¿Qué términos actúan como correferencia de la palabra “Academia” en el fragmento anterior?",
+   "opts": [
+    "Premio Nobel.",
+    "Ciertas instituciones.",
+    "Periodismo narrativo.",
+    "Ciencia menor."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 9,
+   "q": "Texto: Mi respuesta es que somos un producto de la imaginación de los hombres. La de los indios del Cusco, la de los navegantes del Estrecho, la del poeta épico Alonso de Ercilla, en los orígenes.\nEl país imaginario, Jorge Edwards\n\n¿Qué mecanismo de correferencia se emplea en el fragmento anterior?",
+   "opts": [
+    "Elipsis.",
+    "Catáfora.",
+    "Sinonimia.",
+    "Pronominalización."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 10,
+   "q": "Texto: Cualquier pescador que se precie de tal, puede pasarse el día entero metido en el agua, conviviendo con el frío, con tal de dar con un buen pez. Pero al final de la jornada, todos esperan lo mismo: un lugar tibio y seco donde refugiarse y repasar las capturas del día, con algo de buena comida y un tinto recién descorchado. Por eso, no es raro que en sitios como el “Patagonia Baker Lodge” se preparen cada temporada para regalonear a los mosqueteros con una que otra innovación. Como el sushi, que la chef del lodge, Anita, incorporó hace poco al menú de esta casona que valdría la pena conocer aunque uno no tuviese idea de cañas: el edificio principal está prácticamente encima de las aguas turquesa de este, el río más caudaloso de Chile, y un pisco en la terraza, esperando el atardecer, justifica el viaje.\nDiario El Mercurio\n\n¿Qué función cumple el conector subrayado en el texto anterior?",
+   "opts": [
+    "Condición.",
+    "Concesión.",
+    "Consecuencia.",
+    "Causa."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 11,
+   "q": "Texto: Como explica el mismo Aniceto Navia, el agricultor que perdió 13 animales tras la tormenta: “De haberlo sabido, hubiera metido en casa a los animales y no los hubiera dejado pastando toda la noche”.\nwww.fao.org\n\n¿Qué tipo de oración subordinada se emplea en el segmento subrayado del fragmento de noticia?",
+   "opts": [
+    "Causal.",
+    "Comparativa.",
+    "Condicional.",
+    "Consecutiva."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 12,
+   "q": "Texto: Beulah: En el horno hay un pollo.\nMamá: ¿Cuánto hace que lo pusiste?\nEl viaje feliz, T. Wilder\n\n¿Qué función del lenguaje cumple la expresión subrayada en el fragmento anterior?",
+   "opts": [
+    "Conectiva.",
+    "Sustantiva.",
+    "Adverbial.",
+    "Adjetiva."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 13,
+   "q": "Texto: Muchos escritores olvidan que la principal ocupación del narrador es narrar. A todos nos gusta que nos cuenten cuentos y, desde luego, a todos los que leen obras de ficción. Ahora hay muchas novelas desprovistas de ficción y de trama; se las llama novelas, pero adentro hay ensayos y pedantería.\nA la hora de escribir, Adolfo Bioy Casares\n\n¿Qué función gramatical cumple la oración subrayada en el fragmento anterior?",
+   "opts": [
+    "Complemento agente.",
+    "Complemento directo.",
+    "Complemento del nombre.",
+    "Complemento circunstancial."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 14,
+   "q": "Texto: No fue un avance grandioso, pero Wall Street pudo cerrar hoy una sesión positiva, la cuarta consecutiva, y con los indicadores cada vez más cerca de los récords vigentes.\nwww.elmostrador.cl\n\n¿Qué clase de coordinación se emplea al inicio del fragmento anterior?",
+   "opts": [
+    "Disyuntiva.",
+    "Concesiva.",
+    "Distributiva.",
+    "Adversativa."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 15,
+   "q": "Texto: (Música romántica de fondo). (Voz femenina): Intuition for men [Intuición para hombres] de Esteé Lauder. Nueva fragancia sensual... intrigante y exótica. Creada para capturar y expresar la calidez y fortaleza de la intuición masculina. Intuition for men, de Esteé Lauder. www.estudiooriente.cl\n\n¿Qué modo de enunciación se emplea en el mensaje radial anterior?",
+   "opts": [
+    "Invitación.",
+    "Promesa.",
+    "Aseveración.",
+    "Deseo."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 16,
+   "q": "Texto: En la película animada “Coco”, el protagonista, Miguel, hace un viaje mágico acompañado por su perro Dante y por Héctor, un simpático esqueleto. Miguel intenta desentrañar el pasado y entender sus constelaciones familiares. Entre otros aspectos, el niño busca comprender el misterio por el cual la música ha sido desterrada de su familia por varias generaciones. Él tiene gran talento musical y no logra entender qué está detrás de esta absurda prohibición.\nPor cierto la película va más allá de eso y tiene muchas lecturas posibles. Es un homenaje a la familia, a la importancia de honrar a los ancestros, resaltando la importancia de los lazos afectivos. Con una maravillosa estética, muy mexicana, nos acerca a una concepción de la vida y de la muerte. Sin duda la mejor medicina para la tristeza -tanto para niños como para adultos-, cuando se ha perdido a alguien muy querido, es la presencia y compañía cariñosa de los más cercanos, que permitirá recordar y reconstruir el legado de los que han partido.\nRevista Ya, Neva Milicic\n\n¿Cuál es el propósito comunicativo del fragmento anterior?",
+   "opts": [
+    "Persuadir sobre el valor de “Coco” como película.",
+    "Apreciar las características de una película animada.",
+    "Describir el viaje mágico que realiza un niño por México.",
+    "Opinar sobre las familias y los afectos de manos de un director."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 17,
+   "q": "Texto: Paz Mera no es una primeriza en el campo de la música brasileña. En el disco colaborativo “Eu nau sou brasileiro” la cantautora introdujo uno de sus más bellos temas, escrito en portugués en solo dos estrofas: “Meu cais” (“Mi muelle”). En “Procelária” Paz Mera recupera esa melodía, le añade una tercera estrofa -la traducción de una de ellas- e invita a Magdalena Matthey a cantar. Entonces escuchamos la cota de mayor altura poética en esta serie de nuevas canciones, todas despojadas de artificios porque están construidas con la voz y el piano. Nada más. Salvo en “Meus cais” donde Mera y Matthey se entrelazan en un equilibrado y bello empaste de timbres vocales. Es una canción de marcados rasgos melancólicos, como las nueve que la preceden. Si existen discos autobiográficos, “Procelária” es uno de ellos. Y si desaliento, soledad, sombra y temporal son palabras que aparecen en las letras, entonces Paz Mera le hace frente al momento como lo haría la propia procellaria, la llamada “golondrina de las tormentas” ave marina que nunca escapa al remolino, ni al oleaje, ni a la lluvia torrencial.\nAntonio Voland\n\n¿A qué tipo de texto periodístico pertenece el texto anterior?",
+   "opts": [
+    "Crónica.",
+    "Comentario.",
+    "Reportaje.",
+    "Editorial."
+   ],
+   "answer": "B",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 18,
+   "q": "Texto: El día a día en las salas de clases más difíciles de Chile\nAlumnos de segundo medio que deletrean palabras; otros que van al colegio a dormir, porque no tienen dónde hacerlo; profesores que, después de ocho horas de clases, corren a completar su sueldo en un liceo vespertino. Esa es la realidad de un establecimiento vulnerable relatada en primera persona por quien estuvo al frente de una clase. Martes de fines de mayo, sala del segundo medio C. “Un dí-a Di-os est-aba re-par-tiendo, repartiendo, vi-da a los a-ni-ma-les”. Uno de mis alumnos, L., intentaba leer un pequeño cuento acerca de cómo el gato logró tener siete vidas robándoselas a Dios. El ejercicio era medir su velocidad lectora para tener un diagnóstico y luego aplicar estrategias. Tomando en cuenta que en octavo un alumno debiera leer 180 palabras por minuto, establecimos que lo esperable para segundo medio serían 200 palabras. Sin embargo, de 30 alumnos evaluados en cada curso, solo dos o tres llegaban a esa cifra. La mayoría se ubicaba entre 150 y 180 palabras y en todas las salas había, sin excepción, alguien que leía menos de 100. En este caso, L. no llegaba a las 80. Otro dato desalentador: de los más de 150 estudiantes que pasaron por la lectura, solo uno me pidió terminar el cuento para saber su desenlace.\nDiario La Tercera\n\n¿A qué tipo de texto periodístico corresponde el fragmento anterior?",
+   "opts": [
+    "Crónica.",
+    "Columna.",
+    "Editorial.",
+    "Noticia."
+   ],
+   "answer": "A",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 19,
+   "q": "Texto: Despiértate del todo,\nque te veo dormido,\nun pedazo del pecho y otro de la cabeza:\nque aún no te has despertado como despierta un toro\ncuando se le acomete con traiciones lobunas.\nLevántate.\nResopla tu poder, despliega tu esqueleto,\nenarbola tu frente con las rotundas hachas,\ncon las dos herramientas de asustar a los astros,\nde amenazar al cielo con astas de tragedia.\nEsgrímete. [...]\nPartido en dos pedazos, este toro de siglos,\neste toro que dentro de nosotros habita:\npartido en dos mitades, con una mataría\ny con la otra mitad moriría luchando.\nMiguel Hernández\n\n¿Cuál es el contexto de producción al que alude el fragmento poético anterior?",
+   "opts": [
+    "La generación del ’98.",
+    "La Guerra Civil española.",
+    "La República española.",
+    "La cultura de la tauromaquia."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 20,
+   "q": "Texto: Abuela: Malo estuvo que cerraran la mina, aunque yo siempre odié el Chiflón, y los piques donde el padre, el esposo o el hijo de una se mortificaban, sudando en lo oscuro, llenándose los pulmones de polvillo. Y una siempre con el alma en un hilo cuando se oía la sirena anunciando derrumbe o explosión...\nMeche: ¡Jesús! Ahí corríamos al pique, esperando que el marido no estuviera entre los accidentados.[...]\nEl hijo: (Comenta al público) “Subiendo... último hombre” (Con algo de nostalgia). Un grito que escuchaba a diario cuando trabajé en el Chiflón... (Pausa, se desplaza, pensativo). Los mineros lo oyeron por última vez al finalizar el turno de la mañana el día en que, sin previo aviso, ¡cerraron la mina! Pero ignoraban, entonces, que no volverían a escucharlo. Que no habría más turnos, ni subida a la superficie apretujados en “La Jaula” con las tallas y comentarios del día. No más vida comunitaria.[...]\nEl hijo: (Hablando al público). Volví a Lota para quedarme. Pero quizá mi padre no quiera recibirme... Aún no se sabía del cierre cuando decidí dejar el trabajo en la mina. Furioso ¡me echó de la casa! De la modesta vivienda a la que tenían derecho los mineros. No sabía cómo se lo iba a anunciar, pero en cuanto lo vi seguí mi impulso de arrojar con rabia al piso mi ropa de trabajo y mi casco.\n¡Subiendo... último hombre!, Isidora Aguirre\n\n¿Qué visión del trabajo minero se desprende del fragmento anterior?",
+   "opts": [
+    "El aislamiento que padecían los trabajadores.",
+    "El sacrificio por las condiciones en que se realizaba.",
+    "El valor de la vida comunitaria desarrollada en la mina.",
+    "El perjuicio que provocaba el trabajo en la mina a nivel familiar."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 21,
+   "q": "Texto: A Dafne ya los brazos le crecían\ny en luengos ramos vueltos se mostraban;\nen verdes hojas vi que se tornaban\nlos cabellos qu’el oro escurecían;\nde áspera corteza se cubrían\nlos tiernos miembros que aún bullendo ’staban;\nlos blancos pies en tierra se hincaban\ny en torcidas raíces se volvían.\nAquel que fue la causa de tal daño,\na fuerza de llorar, crecer hacía\neste árbol, que con lágrimas regaba.\n¡Oh miserable estado, oh mal tamaño,\nque con llorarla crezca cada día\nla causa y la razón por que lloraba!\nGarcilaso de la Vega\n\n¿Qué rasgo característico de su contexto de producción se observa en el poema anterior?",
+   "opts": [
+    "La idealización del amor.",
+    "La visión de la mujer como mártir.",
+    "La referencia a la mitología griega.",
+    "La idea del amor como enfermedad."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 22,
+   "q": "Texto: A v e\nCanta\nsuave\nque tu canto encanta\nsobre el campo inerte\nsones\nvierte\ny ora-\nciones\nllora.\nDesde\nla cruz santa\nel triunfo del sol canta\ny bajo el palio azul del cielo\ndeshoja tus cantares sobre el suelo.\nLa capilla aldeana (fragmento)\n\n¿Según su forma, cuál es el contexto de producción del poema anterior?",
+   "opts": [
+    "Simbolismo.",
+    "Romanticismo.",
+    "Modernismo.",
+    "Vanguardia."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 23,
+   "q": "Texto: En la playa de Sidón un toro intentaba imitar un gorjeo amoroso. Era Zeus. Se sintió sacudido por un escalofrío, como cuando le picaban los tábanos. Pero esta vez era un escalofrío dulce. Eros le estaba colocando sobre la grupa a la joven Europa. Después la bestia blanca se arrojó al agua y su cuerpo imponente emergía lo suficiente para que la joven no se mojara. Muchos lo vieron. Tritón, con su concha sonora, replicó al mugido nupcial. Europa, temblorosa, se sostenía agarrada de uno de los largos cuernos del toro. Les vio también Bóreas, mientras surcaban las aguas. Malicioso y celoso, silbó a la vista de aquellos tiernos senos que su soplo descubría. Atenea enrojeció al espiar desde lo alto a su padre cabalgado por una mujer. También un marinero aqueo les vio, y palideció. ¿Quizá era Tetis, curiosa de ver el cielo? ¿O solo una Nereida, por una vez vestida? ¿O Poseidón falaz había raptado a otra muchacha?\nEuropa, mientras tanto, no veía el final de aquella loca travesía. Pero imaginaba su suerte, cuando hubieran recuperado la tierra firme. Y lanzó un mensaje a los vientos y a las aguas: “Decid a mi padre que Europa ha abandonado su tierra en la grupa de un toro, mi raptor, mi marinero, mi –supongo– futuro compañero de cama. Entregad, por favor, este collar a mi madre”. Estaba a punto de invocar también a Bóreas para que la alzara con sus alas, como había hecho con su esposa, la ateniense Oritía. Pero se mordió la lengua: ¿por qué pasar de un raptor a otro?\nLas bodas de Cadmo y Harmonía, Roberto Calasso\n\n¿Qué tipo de narrador presenta el fragmento anterior?",
+   "opts": [
+    "Omnisciente.",
+    "De conocimiento relativo.",
+    "Personaje.",
+    "Testigo."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 24,
+   "q": "Texto: El noble loro de Tabatinga, cazado por el sabio profesor Monsieur le Docteur Guy de la Crotale y muerto en el altar de las artes frente al pintor Henri-Guy Silure-Portune de Rascasse, había vivido 85 años, 3 meses y 11 días. Que en paz descanse. Mas no descansó en paz. Henri-Guy, tiernamente, lo hizo embalsamar. Siguió el loro embalsamado y montado sobre fino pedestal de ébano hasta fines de 1915, fecha en que se supo que en las trincheras moría heroicamente el pintor. Su madre, viuda desde hacía siete años, pensó en viajar hacia el Nuevo Mundo y, antes de embarcarse, envió a remate gran número de sus muebles y objetos. Entre estos iba el loro de Tabatinga. [...] El loro de Tabatinga tomó sitio sobre mi mesa de trabajo [...] La noche del 9 de febrero, sorbiendo nuestras tazas de café en mi escritorio, mi tío me preguntó de pronto, alargando su índice tembloroso hacia el pájaro verde:\n–¿Y ese loro?\nEn breves palabras le conté cómo había llegado a mis manos después de una noche de diversiones y bullicio de mis mejores amigos y a la que no había podido asistir por haber ingerido el día antes enormes cantidades de comida y de alcoholes varios. Mi tío José Pedro clavóme entonces una mirada austera y luego, posándola sobre el ave, exclamó:\n–¡Infame bicho!\nEsto fue todo.\nEsto fue el desatar, el cataclismo, la catástrofe. Esto fue el fin de su destino y el comienzo del total cambio del mío. Esto -alcancé a observarlo con la velocidad del rayo en mi reloj mural- aconteció a las 10 y 2 minutos y 48 segundos de aquel fatal 9 de febrero de 1931.\n–¡Infame bicho!\nExactamente con perderse el último eco de la “o” final, el loro abrió sus alas, las agitó con vertiginosa rapidez y, tomando los aires con su pedestal de ébano siempre adherido a las patas, cruzó la habitación y, como un proyectil cayó sobre el cráneo del pobre tío José Pedro.\nEl pájaro verde, Juan Emar\n\n¿Cuál es la disposición temporal de los acontecimientos en el fragmento anterior?",
+   "opts": [
+    "Se desarrollan hechos del pasado.",
+    "Se describe una situación próxima.",
+    "Se produce un salto breve hacia el futuro.",
+    "Se alternan hechos del pasado y del presente."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 25,
+   "q": "Texto: El noble loro de Tabatinga, cazado por el sabio profesor Monsieur le Docteur Guy de la Crotale y muerto en el altar de las artes frente al pintor Henri-Guy Silure-Portune de Rascasse, había vivido 85 años, 3 meses y 11 días. Que en paz descanse. Mas no descansó en paz. Henri-Guy, tiernamente, lo hizo embalsamar. Siguió el loro embalsamado y montado sobre fino pedestal de ébano hasta fines de 1915, fecha en que se supo que en las trincheras moría heroicamente el pintor. Su madre, viuda desde hacía siete años, pensó en viajar hacia el Nuevo Mundo y, antes de embarcarse, envió a remate gran número de sus muebles y objetos. Entre estos iba el loro de Tabatinga. [...] El loro de Tabatinga tomó sitio sobre mi mesa de trabajo [...] La noche del 9 de febrero, sorbiendo nuestras tazas de café en mi escritorio, mi tío me preguntó de pronto, alargando su índice tembloroso hacia el pájaro verde:\n–¿Y ese loro?\nEn breves palabras le conté cómo había llegado a mis manos después de una noche de diversiones y bullicio de mis mejores amigos y a la que no había podido asistir por haber ingerido el día antes enormes cantidades de comida y de alcoholes varios. Mi tío José Pedro clavóme entonces una mirada austera y luego, posándola sobre el ave, exclamó:\n–¡Infame bicho!\nEsto fue todo.\nEsto fue el desatar, el cataclismo, la catástrofe. Esto fue el fin de su destino y el comienzo del total cambio del mío. Esto -alcancé a observarlo con la velocidad del rayo en mi reloj mural- aconteció a las 10 y 2 minutos y 48 segundos de aquel fatal 9 de febrero de 1931.\n–¡Infame bicho!\nExactamente con perderse el último eco de la “o” final, el loro abrió sus alas, las agitó con vertiginosa rapidez y, tomando los aires con su pedestal de ébano siempre adherido a las patas, cruzó la habitación y, como un proyectil cayó sobre el cráneo del pobre tío José Pedro.\nEl pájaro verde, Juan Emar\n\n¿Qué elemento del fragmento anterior se relaciona con el mundo fantástico?",
+   "opts": [
+    "La forma en que el loro toma sitio sobre la mesa de trabajo.",
+    "Las acciones atribuidas al pájaro verde.",
+    "La reacción del tío José Pedro al ver el pájaro verde.",
+    "Las circunstancias en que el pájaro llega al narrador."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 26,
+   "q": "Texto: Ella era una mujer muy callada, así como usted. Se sentaba frente a esa estufa, con su gran trenza cruzada sobre la cabeza y solía adivinar lo que yo pensaba. Yo quería aprender a hacerlo así que después de mucho insistirle me dio la primera lección. Ella escribía utilizando una sustancia invisible, y sin que yo la viera, una frase en la pared. Cuando por la noche yo veía la pared, adivinaba lo que ella había escrito. ¿Quiere que hagamos la prueba?\nComo agua para chocolate, Laura Esquivel\n\n¿Cuál es el comportamiento del narrador en el fragmento anterior?",
+   "opts": [
+    "Dialoga con un personaje de la obra.",
+    "Describe el lugar donde conoció a una mujer.",
+    "Hace peticiones y expresa dudas.",
+    "Expresa sus sentimientos a quien lo escucha."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 28,
+   "q": "Texto: Es una araña enorme que ya no anda;\nuna araña incolora, cuyo cuerpo,\nuna cabeza y un abdomen, sangra.\nHoy la he visto de cerca. Y con qué esfuerzo\nhacia todos los flancos\nsus pies innumerables alargaba.\nY he pensado en sus ojos invisibles,\nlos pilotos fatales de la araña.\nEs una araña que temblaba fija\nen un filo de piedra;\nel abdomen a un lado,\ny al otro la cabeza.\nCon tantos pies la pobre, y aún no puede\nresolverse. Y, al verla\natónita en tal trance,\nhoy me ha dado qué pena esa viajera.\nEs una araña enorme, a quien impide\nel abdomen seguir a la cabeza.\nY he pensado en sus ojos\ny en sus pies numerosos...\n¡Y me ha dado qué pena esa viajera!\nCésar Vallejo\n\n¿Qué figura literaria se presenta en los versos subrayados en el poema anterior?",
+   "opts": [
+    "Anáfora.",
+    "Epíteto.",
+    "Hipérbole.",
+    "Aliteración."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 29,
+   "q": "Texto: Hay una ciudad muy lejos\nallá los pobres se van,\nlas murallas son de pan\ny los pilares de queso.\nLlevada de su pretexto\nla ciudad tiene ese honor,\ny por este bello don\nque su poder le origina,\nlas tejas de “sopaipillas”\ny los ladrillos “alfajor”.\nLa ciudad de Cofralande\nes muy buena con los pobres,\nallí no se gasta un cobre\nlos comercios son de balde.\nEs cosa muy admirable\nlos vivientes bien lo dicen,\npor hambre nadie se aflige\nni aunque la quieran pasar;\npara el que quiera fumar\nhay cigarros de tabique.\nAntonio Suárez\n\n¿A qué forma poética corresponde el poema anterior?",
+   "opts": [
+    "Copla.",
+    "Romance.",
+    "Soneto.",
+    "Décima."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 30,
+   "q": "Texto: AUTORRETRATO\nYo baquiano me coloco\nsaludablemente loco\nyo cascajo soy, carajo\nsubo siempre para abajo\ntranseúnte que presiente\nque lo mira mal la gente\nyo soy cántaro quebrado\nsoy relámpago desierto\ncierzo malo, malhadado\nmal vigía de mi huerto.\nRafael Rubio\n\n¿A qué figura literaria corresponde el verso subrayado en el poema anterior?",
+   "opts": [
+    "Metáfora.",
+    "Aliteración.",
+    "Comparación.",
+    "Personificación."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 31,
+   "q": "Texto: Una herida arroja luz propia,\nDicen los cirujanos.\nSi todas las luces de la casa estuvieran apagadas\nPodrías adornar esta herida\nCon su brillo.\nAmable lector, propongo simplemente una analogía.\nUn retraso.\nEmplear retraso en lugar de cuadro o pintura:\nUn retraso de vidrio,\nComo decimos un poema en prosa o una escupidera de plata\nDijo Duchamp\nRefiriéndose a La novia desnudada por sus solteros\nQue se partió en ocho pedazos durante el trayecto del Museo\nDe Brooklyn\nA Connecticut (1912)\n¿Qué es lo que se está retrasando?\nEl matrimonio, supongo.\nEse lugar vacilante, como lo llamaba mi marido.\nMira la palabra\nCómo brilla.\nLa belleza del marido, Anne Carson\n\n¿A qué elemento hace referencia la figura retórica subrayada en el poema anterior?",
+   "opts": [
+    "Al matrimonio como lugar de la herida.",
+    "Al retraso como lugar de indecisión ante la vida.",
+    "Al marido como sujeto vacilante dentro del matrimonio.",
+    "A la obra de Duchamp como expresión de arte incomprendido."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 32,
+   "q": "Texto: Dijiste:\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavaﬁs\n\n¿Cuál es el motivo lírico del poema anterior?",
+   "opts": [
+    "El ineludible transcurso del tiempo.",
+    "La imposibilidad de buscar nuevos rumbos.",
+    "La necesidad de escapar de la ciudad.",
+    "La existencia como un viaje interminable."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 33,
+   "q": "Texto: Misiá Manuela sale a la galería.\nMISIÁ MANUELA: Adelante, Mateo. (Este entra. Es un hombre fuerte y tosco, de unos sesenta años. Enriqueta desaparece hacia el interior de la casa.)\nMATEO: Güenas tarde, su mercé...\nMISIÁ MANUELA: Me alegro de verte. Hace un mes que no tenía noticias del “Membrillar” y estaba inquieta...\nMATEO: No había podido venir, pus patrona, porque tenía a la Carmela enferma. Pero ahora ya está bien.\nMama Rosa, Fernando Debesa\n\n¿Qué elemento de la estructura dramática se marca con las acotaciones al inicio del fragmento anterior?",
+   "opts": [
+    "Acto.",
+    "Escena.",
+    "Aparte.",
+    "Diálogo."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 34,
+   "q": "Texto: Voz 1: Sí, sí, sí. ¿Qué quiere usted?\nCristián: ¿Y usted quién es? (Grita furiosamente) ¡Aló!, ¿quién es usted?\nVoz 1: ¡El dueño de casa ha salido! ¿Y?\nCristián: ¡Vaya noticia! ¡Ya sé que ha salido! Porque el dueño de casa ¡soy yo! ¿Quién es usted?\nMiguel: ¡Qué pesadez! ¡Dios mío! ¡No nos dejan trabajar! Aló, ¿quién es? ¿Qué desea?\nCristián: ¿Cómo que qué desea? ¿Podrían decirme, qué hacen ustedes en mi casa?\nMiguel: ¡Ah! ¿Es usted el dueño de casa? ¡No sabe usted lo que me alegro!\nCristián: ¿Cómo?\nMiguel: ¿Tendría usted la bondad de decirnos dónde están las llaves del escritorio? Llevamos un largo rato buscándolas.\nCristián: Pero, ¿qué dice usted?\nMiguel: ¡Que estamos locos buscando las llaves de estos cajones!\nCristián: Pero, ¿para qué?\nMiguel: Para no vernos obligados a descerrajar los once cajones; lo cual, además de ser muy molesto, sería una lástima, pues el escritorio es magnífico. ¿Qué necesidad habrá de destrozar un mueble tan fino como este?\nCristián: ¡Ah! ¡Canallas! ¡Bandidos! ¡Ladrones! Han entrado a mi casa para robarme. ¡Espérense! ¡Allá voy! ¡No tardará la policía en atraparlos!\nLos ladrones. Arkady Averchenko\n\n¿Cuál de los siguientes enunciados permite caracterizar a Miguel como un personaje sarcástico en el fragmento dramático anterior?",
+   "opts": [
+    "¡Qué pesadez! ¡Dios mío!",
+    "¡Ah! ¿Es usted el dueño de casa?",
+    "¡Que estamos locos buscando las llaves de estos cajones!",
+    "Para no vernos obligados a descerrajar los once cajones [...]."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 38,
+   "q": "Los alumnos de 8º Básico trabajan en una antología de tiras cómicas, seleccionadas por ellos, las cuales no llevan títulos. La profesora solicita que realicen la siguiente actividad: Lean las tiras cómicas, establezcan la relación entre los recursos icónicos y verbales, y, luego, escriban un título a cada tira cómica.\n\n¿Qué aprendizaje se promueve con la estrategia de poner un título a cada tira cómica?",
+   "opts": [
+    "Determinar el tema de la historia.",
+    "Identificar el carácter narrativo de la historia.",
+    "Descubrir la secuencia lógica de la narración.",
+    "Describir el propósito narrativo de la historia."
+   ],
+   "answer": "A",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 40,
+   "q": "Para abordar la comprensión lectora desde distintos niveles, en un 7º Básico, el profesor entrega a los estudiantes el siguiente microcuento:\n\nTexto: El planeta azul\n- ¡Abuela! ¿De qué color era el agua en el planeta en el que tú naciste? -preguntó el pequeño, chapoteando entre las rojas y cálidas aguas del mar de Marte.\n- Azul, querido.\n- ¿Y el cielo? -preguntó, alzando la mirada al anaranjado cielo que lo cubría.\n- También azul, querido -respondió la abuela, sonriendo nostálgicamente.\n- ¡Ay! ¿Pero es que todo en ese planeta era azul? -protestó el pequeño, con aburrimiento.\n- Sí, querido. De hecho, es por eso que antes solía llamársele el Planeta Azul.\n- ¡Bah! No te creo -sentenció el pequeño, ubicando en el cielo la grotesca mancha morada en la que la Tierra se había convertido.\nHelder Amos\n\nUna vez que los estudiantes han realizado la lectura del microcuento, el profesor les solicita hacer una actividad enfocada en el nivel crítico de comprensión lectora.\n\n¿Cuál de las siguientes actividades permitiría trabajar dicho nivel?",
+   "opts": [
+    "Analizar las ideas principales del texto.",
+    "Describir qué pasó con el planeta de la abuela y explicar por qué ahora es morado.",
+    "Identificar los planetas referidos en el texto y describirlos a partir de la historia narrada.",
+    "Reconocer el conflicto presente en el relato y analizar el mensaje que entrega el texto."
+   ],
+   "answer": "D",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 41,
+   "q": "En un 6º Básico un profesor se encuentra trabajando con sus estudiantes el siguiente objetivo: “Comprender textos aplicando estrategias de comprensión lectora”. Para abordar el objetivo realiza la siguiente actividad: Les entrega a los estudiantes un cuento y solicita a uno de ellos que realice la lectura oral del siguiente fragmento:\n\nTexto: Vivió en China un picapedrero llamado Chen, que estaba muy descontento con su suerte. Cobraba un pobre sueldo y tenía una pobre choza. Siempre estaba quejándose. Una noche tuvo una aparición, el dios de la ambición. “¿Qué deseas?”, le preguntó. “Me gustaría ser un gran mandarín”. (El profesor pregunta al curso: ¿qué será un mandarín?, y sigue leyendo para que los estudiantes reflexionen sobre la pregunta). Y al momento se vio en un palacio espléndido, rodeado de numerosa servidumbre que cumplía todos sus deseos. (Un estudiante responde que podría ser una especie de rey o un hombre muy rico. Entonces el profesor le pregunta por qué, a lo que el estudiante responde que hay palabras en el texto como “palacio espléndido” y “numerosa servidumbre”, las cuales se relacionan con el lugar donde vive un rey y con riqueza).\n\n¿A qué modalidad de lectura corresponde la estrategia anterior?",
+   "opts": [
+    "Guiada.",
+    "Sostenida.",
+    "Compartida.",
+    "Expresiva."
+   ],
+   "answer": "A",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 42,
+   "q": "¿Cuál de los siguientes enunciados es el más apropiado para hacer un análisis contextual del vocabulario con los alumnos?",
+   "opts": [
+    "El vate dejó la poesía para dedicarse al deporte.",
+    "Su sonrisa pueril iluminaba las mañanas de quienes la rodeaban.",
+    "Las alubias se habían derramado por doquier.",
+    "Después de un sueño breve, su despertar fue agónico y azorado."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 43,
+   "q": "Un profesor busca que los estudiantes conozcan las características del texto expositivo. Para ello, en una de sus actividades, les da a leer el siguiente texto:\n\nTexto: Todo lo que comemos influye en nuestra salud, nuestra forma, peso y funcionamiento de nuestro cerebro. Hay muchos alimentos buenos, pero existen algunos que son especialmente beneficiosos. Se llaman los superalimentos. Son principalmente alimentos de origen vegetal, pero también pescados y productos lácteos. Están llenos de cantidades superiores a la media de vitaminas, nutrientes, antioxidantes, proteínas, enzimas o grasas saludables, necesarios para mantener la salud.\n\nEl profesor pregunta a los estudiantes por qué el texto anterior es expositivo. Varios de ellos sostienen que es expositivo porque busca convencer al lector de consumir superalimentos y no informar.\n\n¿Qué rasgo del texto dificulta a los estudiantes reconocer su propósito?",
+   "opts": [
+    "La enumeración de características de cierto grupo de alimentos.",
+    "La descripción de los efectos del consumo de cierto grupo de alimentos.",
+    "La presencia de juicios valorativos junto con la exposición de información.",
+    "La analogía entre los alimentos beneficiosos para la salud y los que comemos a diario."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 44,
+   "q": "Los alumnos de un 7º Básico escribieron cuentos para confeccionar una antología. Una de las dificultades que deben superar es la ortografía de sus escritos.\n\n¿Cuál de las siguientes opciones es la estrategia más adecuada para enfrentar este problema?",
+   "opts": [
+    "Practicar la revisión y reescritura compartida de los cuentos.",
+    "Trabajar con un diccionario al momento de escribir.",
+    "Hacer una clase con ejemplos tomados de los cuentos producidos.",
+    "Preparar dictados con las palabras difíciles de escribir."
+   ],
+   "answer": "A",
+   "area": "Escritura"
+  },
+  {
+   "n": 45,
+   "q": "En un 7º Básico, un profesor se encuentra trabajando con los estudiantes el concepto de polisemia. Para esto, entrega una guía que contiene el siguiente ejercicio: Lea el fragmento y preste atención a la palabra subrayada:\n\nTexto: Existen estudios que muestran que el 35 % de la contaminación por mercurio es ocasionada por las baterías que se incineran con la basura doméstica. Para tener una dimensión del problema de contaminación, basta mencionar que una sola pila botón (como las que utilizan los relojes) puede contaminar 6,5 millones de litros de agua, la misma cantidad que tiene una piscina olímpica.\nDiario El Clarín\n\nLuego, les presenta las siguientes oraciones, las cuales contienen el término “batería”, y les solicita que indiquen cuál de ellas contiene la misma acepción de la palabra “batería” que la del fragmento anterior.\n1. La batería de artillería permitió que los militares resistieran con fuerza el combate.\n2. El chef del restaurante decidió comprar una batería de cocina nueva, ya que la que usaba estaba muy desgastada.\n3. Un sobrio espectáculo brindó la banda de músicos en su concierto, demostrando un gran nivel en el uso de la batería.\n4. Las baterías suponen un real peligro para los niños, por lo cual los juguetes que las usen deben contar con un tornillo de seguridad.\n\nLos estudiantes responden que el término de la oración 4 contiene la misma acepción que la del fragmento.\n\n¿Por qué es adecuado utilizar esta estrategia para que los estudiantes comprendan la polisemia?",
+   "opts": [
+    "Porque posibilita distinguir palabras según criterios de sinonimia.",
+    "Porque permite discriminar el significado de un término.",
+    "Porque ayuda a clasificar palabras según su connotación.",
+    "Porque permite agrupar vocabulario en un campo semántico."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 47,
+   "q": "Una profesora está en la etapa de revisión del proceso de escritura de un texto informativo que están produciendo sus estudiantes de 5º Básico. La docente observa que varios estudiantes no usan correctamente la b, puesto que escribieron reiteradamente con v, los siguientes verbos: escuchava, amavan, exhives y escrivo.\n\n¿Cuál de las siguientes actividades podría ser la más adecuada para que los estudiantes logren aplicar correctamente el uso de la b en las palabras anteriores?",
+   "opts": [
+    "Hacer un listado de palabras de uso común que se escriben con b que tengan la misma conjugación verbal que las que tenían errores ortográficos, confeccionar un crucigrama haciendo uso de ellas.",
+    "Averiguar reglas ortográficas del uso de b, tales como los verbos terminados en -aber y -eber, completar oraciones asignadas usando palabras que contengan el uso de las reglas investigadas.",
+    "Investigar sobre el uso de las formas verbales cuyo infinitivo termina en –bir y las terminaciones del pretérito imperfecto del indicativo terminados en –ar, escribir un texto empleando las palabras.",
+    "Buscar en el diccionario las palabras que presentan errores en el uso de b, para observar cómo se escriben de manera correcta, inventar oraciones en que se empleen dichas palabras."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 48,
+   "q": "En un 6º Básico, un profesor de Lenguaje y Comunicación dará inicio a la siguiente unidad: “Escribir correctamente, aplicando las reglas ortográficas del acento dierético”.\n\n¿Qué aprendizaje deben manejar los estudiantes para que puedan comprender el acento dierético?",
+   "opts": [
+    "Concepto de hiato.",
+    "Concepto de acento prosódico.",
+    "Reconocimiento de monosílabos.",
+    "Reconocimiento de palabras homófonas."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 49,
+   "q": "Durante una clase dedicada a los signos de puntuación, una profesora entrega al curso un texto en el que se usan comillas. Luego les pide a los estudiantes que, según lo aprendido en clases, expliquen el uso específico de las comillas del siguiente texto:\n\nTexto: Debido a que la conectividad constante es hoy en día una realidad extendida, estar siempre disponible en el celular se ha convertido casi en una obligación. Dada su amplia penetración en la población, se han generado expectativas de uso ubicuas, como refleja el hecho de que para la mayoría de los jóvenes la posición de apagado ha sido borrada de su modelo cultural de teléfono celular. Este contacto permanente puede acarrear disonancias emocionales, ya que cuando enviamos un mensaje de texto, esperamos que el destinatario esté conectado; un retraso en la respuesta puede ser considerado como un desafecto personal. El teléfono celular nos libera, para darnos movilidad, pero se convierte en una atadura, ya que se espera que estemos siempre localizables, siempre “de guardia”.\nJavier Serrano-Puche\n\n¿Qué aprendizaje previo debieran manejar los estudiantes para poder explicar el uso de comillas en el texto anterior?",
+   "opts": [
+    "Reconocer una frase hecha.",
+    "Identificar una cita textual.",
+    "Distinguir registros de formalidad.",
+    "Reproducir el pensamiento del emisor."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 50,
+   "q": "Lea la siguiente situación: En un 7º Básico, en el eje de Escritura, un docente está trabajando con sus estudiantes el siguiente objetivo: “Comprender distintos mecanismos de cohesión textual”. Con el fin de obtener información sobre el objetivo trabajado, aplica una evaluación que contiene el siguiente ejercicio: Lea el siguiente fragmento y reemplace el término que se repite.\n\nTexto: Por fin te decidiste y adoptaste un lindo cachorrito. Pero, ¿tuviste en cuenta todos los cuidados que debes tener para que la adaptación del cachorrito a su nuevo ámbito sea lo menos traumática posible? Uno de los temas más complicados para resolver suele ser su cuidado durante la noche. Si el cachorrito se queda solo en el lugar que le has asignado en tu casa, como suelen aconsejar muchos expertos, seguramente llorará sin cesar y con todas sus fuerzas.\n\n¿Cuál de los siguientes indicadores de evaluación corresponde al ejercicio de la evaluación?",
+   "opts": [
+    "Distinguen la adecuación comunicativa que presenta el texto.",
+    "Reconocen la coherencia de un texto.",
+    "Aplican sinonimia como recurso de correferencia.",
+    "Distinguen las relaciones semánticas entre conectores."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 51,
+   "q": "Un profesor de 8º Básico desea evaluar la producción textual de sus alumnos. Para ello, les solicita que escriban la reseña de una película realizando las distintas etapas del proceso de escritura. Al final de la clase, uno de los estudiantes entrega el siguiente texto:\n\nTexto: Reseña de la película\nLa historia comienza cuando Rango, tras llevar toda la vida como mascota de una familia, se pierde en el desierto de Mojave, llegando hasta un poblado perdido llamado Polvo. Es tan polvoriento como su nombre indica. Rango espera poder integrarse a las actividades de Polvo, y rápidamente empieza a destacar entre la población de Polvo. Cuando Rango se convierte sin pretenderlo en el nuevo sheriff de Polvo, Rango se da cuenta de que se ha metido en un buen lío. Es una tradición que los tipos buenos no duren mucho en Polvo, pero Rango está listo para arriesgarse en Polvo, mientras recorre su camino para convertirse en lo único que Rango no puede imitar: ser un héroe de verdad.\n\n¿Cuál de los siguientes indicadores no ha sido logrado por el estudiante, según se aprecia en su escrito?",
+   "opts": [
+    "Usa apropiadamente la correferencia del texto.",
+    "Utiliza de forma adecuada los conectores del texto.",
+    "Emplea correctamente la ortografía puntual del texto.",
+    "Establece relaciones precisas entre el párrafo y el título del texto."
+   ],
+   "answer": "A",
+   "area": "Escritura"
+  },
+  {
+   "n": 52,
+   "q": "En la unidad del texto expositivo una profesora solicita a los estudiantes que escriban una noticia a partir de información entregada en una guía. Los alumnos realizan la actividad y uno de ellos entrega la siguiente noticia:\n\nTexto: Nace un panda en un zoológico de Japón\nSegún las estimaciones, quedan en libertad menos de dos mil ejemplares en tres provincias del centro-sur de China.\nUn oso panda nació este lunes poco antes del mediodía en el zoológico Ueno de Tokio. Aún es tan pequeño que cabe en la palma de una mano. El recién nacido no se despega de su madre, que tiene 11 años y pesa más de cien kilos. El nuevo oso panda no ha sido pesado todavía, pero se calcula que ronda los 200 gramos, según los responsables del zoológico. Este es el primer nacimiento exitoso de un panda, en este parque, en los últimos 24 años.\n\n¿Qué instrucción debiera dar el profesor al estudiante para que la noticia anterior cumpla con su estructura?",
+   "opts": [
+    "Fíjese si el lead responde a las preguntas periodísticas básicas.",
+    "Verifique si el cuerpo de la noticia entrega detalles de esta.",
+    "Revise si la bajada de la noticia corresponde a la síntesis de esta.",
+    "Compruebe si el titular suscita el interés del lector."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 53,
+   "q": "Una profesora de 5º Básico, cuyo objetivo de clase es trabajar con los estudiantes la aplicación del concepto de campo semántico, propone la lectura del siguiente fragmento:\n\nTexto: El paisaje vegetacional de la Región Metropolitana se caracteriza por ser predominantemente de cordillera, aunque en los valles y cuencas se desarrolla la estepa de acacia. En esta región existe un fuerte retroceso de la vegetación nativa, producto de la alta urbanización.\nDebido al alto grado de población que presenta la región, el paisaje se ha visto alterado, disminuyendo notablemente la vegetación natural, permaneciendo solo en las laderas y faldeos cordilleranos. La agricultura y las plantaciones forestales de especies exóticas, como eucaliptos, álamos y pinos, han transformado el paisaje agrícola de la región.\nSobre los 500 metros de altura se encuentran bosques esclerófilos característicos por su follaje duro y siempre verde que necesita una mayor precipitación (entre 400 y 1000 mm) para desarrollarse.\nBiblioteca del Congreso Nacional\n\nUtilizando el fragmento anterior, ¿cuál de las siguientes actividades realizadas por los estudiantes sería la más adecuada para trabajar el objetivo anterior?",
+   "opts": [
+    "Reconocer ejemplos de sinonimia en el texto.",
+    "Investigar el significado de términos desconocidos.",
+    "Clasificar palabras del texto a partir de un hiperónimo.",
+    "Agrupar palabras del texto según su categoría gramatical."
+   ],
+   "answer": "C",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 54,
+   "q": "En una clase de Lenguaje, para aplicar el concepto de “propaganda”, el profesor solicita a sus estudiantes que elaboren una campaña que promueva el cuidado del medioambiente dentro de la escuela. Para esto se asignan diversas tareas, como identificar la situación del colegio en torno al cuidado del medioambiente, planificar los objetivos de la campaña, formular una estrategia creativa y buscar los recursos técnicos para realizar el proyecto. Para monitorear el cumplimiento de la primera etapa de la campaña el profesor entrega a cada grupo una pauta de cotejo para que ellos se autoevalúen.\n\n¿Por qué es adecuado utilizar una pauta de cotejo en esta primera etapa de la campaña?",
+   "opts": [
+    "Porque cada alumno podrá conocer cómo es su desempeño en las tareas asignadas.",
+    "Porque los alumnos podrán valorar en categorías las actividades que han realizado.",
+    "Porque los estudiantes podrán analizar en detalle cada una de las acciones que han llevado a cabo.",
+    "Porque los estudiantes podrán corroborar si han realizado las tareas propuestas en torno a la campaña."
+   ],
+   "answer": "D",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 55,
+   "q": "En un 7º Básico una profesora diseña un instrumento para evaluar la ampliación del léxico de sus estudiantes.\n\n¿Cuál de los siguientes indicadores da cuenta de que los estudiantes abordan adecuadamente la ampliación del léxico utilizando estrategias para determinar el significado de palabras nuevas?",
+   "opts": [
+    "Sustituyen términos que se repiten usando sinónimos.",
+    "Destacan palabras nuevas y las definen según el contexto.",
+    "Buscan el significado de distintas palabras en el diccionario.",
+    "Realizan oraciones con el sinónimo de palabras desconocidas."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 56,
+   "q": "Los estudiantes de un 7º Básico están trabajando la estructura formal de una noticia, y para ello el profesor les ha solicitado que produzcan un texto noticioso.\n\n¿Cuál de los siguientes instrumentos de evaluación resulta más adecuado para verificar la presencia de los elementos estructurales de la noticia en el texto producido?",
+   "opts": [
+    "Escala de apreciación.",
+    "Lista de cotejo.",
+    "Registro anecdótico.",
+    "Pauta de observación."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 57,
+   "q": "En una clase de 8º Básico, en la unidad acerca de la epopeya, un profesor diseña un instrumento para evaluar el siguiente objetivo de aprendizaje: “Comprender el contexto de producción en el que se enmarca la epopeya”.\n\n¿Cuál de los siguientes indicadores de evaluación da cuenta de que los estudiantes abordan el objetivo de aprendizaje planteado?",
+   "opts": [
+    "Caracteriza física y psicológicamente al héroe de la epopeya.",
+    "Describe los rasgos culturales propios del pueblo al que alude la epopeya.",
+    "Describe los valores que exalta la epopeya dando importancia a las intervenciones divinas.",
+    "Reconoce el sentido didáctico de la epopeya, considerando el significado moralizante para la sociedad."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  }
+ ]
+}

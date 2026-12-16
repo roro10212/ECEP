@@ -1,0 +1,577 @@
+{
+ "año": 2021,
+ "cuadernillo": "SC-L(21).pdf",
+ "total_cuadernillo": 50,
+ "clave_oficial": "1 D 2 D 3 C 4 D 5 C 6 D 7 C 8 C 9 C 10 C 11 C 12 A 13 A 14 B 15 D 16 C 17 D 18 C 19 B 20 D 21 C 22 C 23 C 24 B 25 A 26 B 27 C 28 D 29 A 30 B 31 C 32 B 33 A 34 B 35 B 36 C 37 A 38 C 39 C 40 A 41 D 42 A 43 C 44 C 45 D 46 D 47 C 48 B 49 B 50 C",
+ "pendientes": [
+  30,
+  36,
+  37
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Una docente en un 6° Básico se encuentra ejercitando la comprensión lectora con los estudiantes. Dentro de las actividades les da a leer el siguiente poema con el objetivo de que puedan interpretarlo:\n\nTexto: Mariposa del aire,\nqué hermosa eres,\nmariposa del aire\ndorada y verde.\nLuz de candil,\nmariposa del aire\n¡quédate ahí, ahí, ahí!...\n¡Quédate ahí!\nMariposa, ¿estás ahí?\nMariposa, Federico García Lorca\n\n¿Qué estrategia de comprensión lectora sería pertinente aplicar después de la lectura, para alcanzar el objetivo propuesto?",
+   "opts": [
+    "Responder a la pregunta: ¿cuál es el motivo lírico del poema?",
+    "Responder a la pregunta: ¿adónde crees que se fue la mariposa?",
+    "Compartir con los compañeros lo que saben sobre las mariposas.",
+    "Marcar los términos que hablan de la mariposa y relacionarlos con el poema."
+   ],
+   "answer": "D",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 2,
+   "q": "Un profesor de un 8° Básico trabajará con los estudiantes el siguiente objetivo: “Desarrollar investigaciones evaluando adecuadamente las fuentes de información consultadas”. Para ello les propone un proyecto que consiste en escoger un escritor de su interés para investigar acerca de su obra y luego presentar el trabajo a sus compañeros.\n\n¿Con cuál de las siguientes actividades se promueve en los estudiantes la búsqueda apropiada de información para la realización de los proyectos señalados?",
+   "opts": [
+    "Pedir que revisen la información que poseen en función de sus objetivos, para encontrar citas que respalden sus conclusiones.",
+    "Orientar la búsqueda de información a partir de la formulación de preguntas sobre alguno de sus libros, como por ejemplo: ¿cómo se refleja el estilo particular del escritor en esta obra?",
+    "Buscar libros de los autores escogidos o, si no han escogido, sugerir alguno a partir de un género de su interés para tener una visión más amplia de la temática.",
+    "Proponer la aplicación de un checklist en los textos encontrados, a partir de indicadores como: “Está escrito con claridad”, “Identifica a su autor o institución responsable”, “Presenta un lenguaje técnico sobre el tema”."
+   ],
+   "answer": "D",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 3,
+   "q": "En un 8° Básico, durante el desarrollo de la unidad sobre narraciones épicas, una docente trabajará algunos fragmentos del Cantar de Mio Cid, con el objetivo de que los estudiantes contrasten los estereotipos presentes en el texto con su mundo actual.\n\nEn ese contexto, ¿cuál de las siguientes actividades responde al objetivo de la clase dando cuenta del enfoque cultural y comunicativo de la asignatura?",
+   "opts": [
+    "Representar grupalmente un pasaje de la obra leída en que se manifieste algún valor del protagonista, adaptando el texto al lenguaje actual.",
+    "Escoger, individualmente, un personaje de la obra leída con el que se sientan identificados y compararlo con algún personaje contemporáneo. Luego, fundamentar oralmente el motivo de su elección.",
+    "Escribir los valores que se destacan en el personaje principal y, luego, compararlos con los que practican personas públicas del mundo contemporáneo. Finalmente, exponer al curso el trabajo realizado, utilizando un lenguaje adecuado a la situación.",
+    "Investigar acerca del contexto histórico medieval en el que se enmarcan los cantares de gesta y los elementos compositivos de dicho género literario. Luego, exponer brevemente lo investigado, utilizando un lenguaje formal."
+   ],
+   "answer": "C",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 4,
+   "q": "Un docente, en la unidad sobre género lírico en un 8° Básico, trabajará el reconocimiento de los tópicos literarios. Uno de los objetivos de la clase es que los estudiantes reconozcan en fragmentos de poemas distintos tópicos literarios, como el Collige, virgo, rosas.\n\n¿Cuál de los siguientes fragmentos de poemas es un buen ejemplo del tópico mencionado, que podría utilizar el docente con estudiantes que se están iniciando en este contenido?",
+   "opts": [
+    "Tengo miedo a perder la maravilla / de tus ojos de estatua, y el acento / que de noche me pone en la mejilla / la solitaria rosa de tu aliento.",
+    "¡No me admiró tu olvido! Aunque de un día, / me admiró tu cariño mucho más; / porque lo que hay en mí que vale algo, / eso... ni lo pudiste sospechar.",
+    "Alma a quien todo un dios prisión ha sido, / venas que humor a tanto fuego han dado, / médulas que han gloriosamente ardido: / su cuerpo dejará no su cuidado; / serán ceniza, mas tendrá sentido; / polvo será, mas polvo enamorado.",
+    "¡Tómame ahora que aún es temprano / y que tengo rica de nardos la mano! / Hoy, y no más tarde. Antes que anochezca / y se vuelva mustia la corola fresca. / Hoy, y no mañana. / Oh amante, ¿no ves / que la enredadera crecerá ciprés?"
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 5,
+   "q": "En un 7° Básico, durante la unidad Mitos y relatos de creación, un docente se encuentra trabajando el siguiente objetivo de aprendizaje: “Analizar la función de los personajes en los mitos de creación”. Para ello ha escogido una selección de relatos creados por diferentes culturas.\n\n¿Cuál de las siguientes actividades es adecuada para que los estudiantes aborden dicho objetivo?",
+   "opts": [
+    "Elaborar fichas mencionando los personajes de cada mito y la cultura a la que pertenecen.",
+    "Crear esquemas distinguiendo personajes principales, secundarios e incidentales de los mitos seleccionados.",
+    "Elaborar cuadros en los que relacionen algunos personajes de cada mito con las realidades explicadas en dichas narraciones.",
+    "Escribir textos breves en los que informen acerca de las características de los principales personajes de los mitos seleccionados."
+   ],
+   "answer": "C",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 6,
+   "q": "Tras una actividad en la que los estudiantes de un 8° Básico tuvieron que escribir un texto informativo, la profesora se da cuenta de que la mayor parte del curso tiene problemas al usar la correferencia, pues incurren en la repetición léxica y no utilizan otros mecanismos, como pronombres o deícticos, entre otros.\n\n¿Qué estrategia remedial propuesta por la profesora ayudaría a los estudiantes a reforzar el uso de la correferencia en su escritura?",
+   "opts": [
+    "Revisar nuevamente las diferentes clases de palabras que pueden utilizarse para aplicar la correferencia en un texto.",
+    "Entregar a los estudiantes, a modo de repaso, una guía con listas de sinónimos, pronombres y deícticos, que incluya ejemplos de su uso.",
+    "Hacer una corrección entre pares en la que cada estudiante corrija el texto de un compañero, poniendo especial atención en los mecanismos de correferencia utilizados por este.",
+    "Devolver el texto a cada estudiante con marcas en cada repetición y pedir que lo reescriban, reemplazando las repeticiones por palabras que mantengan el sentido de cada enunciado."
+   ],
+   "answer": "D",
+   "area": "Escritura"
+  },
+  {
+   "n": 7,
+   "q": "Durante la unidad de poesía en un 8° Básico, una docente da a leer el siguiente fragmento de un poema a los estudiantes, para que reconozcan la relación entre los aspectos formales y el contenido del poema:\n\nTexto: Alamedas\nRema la rama de álamo arriba\nrema la rama, vamos remando\nbajo las hojas, vamos volando\nsube la savia, mástil subida.\nReman las hojas por el torrente\nde la alameda. Vente, pues, siente\ncómo bucean entre los cielos\nlos brazos verdes por el poniente.\nRafael Rubio\n\n¿Cuál de las siguientes preguntas posibilitaría que los estudiantes relacionen la figura predominante con el sentido del poema?",
+   "opts": [
+    "¿Qué figuras retóricas son utilizadas en el poema?",
+    "¿Cómo se relaciona el estilo de versificación con el título del poema?",
+    "¿Existe alguna relación entre los sonidos y lo que sucede en el poema?",
+    "¿Qué función cumple la métrica en la distribución y comprensión del poema?"
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 8,
+   "q": "Una profesora de 8° Básico, durante la unidad del Género lírico, desea ejemplificar las figuras retóricas mediante versos de poemas de distintos autores.\n\n¿Cuál de los siguientes fragmentos de poemas puede utilizar la docente para ejemplificar directamente el hipérbaton?",
+   "opts": [
+    "Temprano levantó la muerte el vuelo, / temprano madrugó la madrugada, / temprano estás rodando por el suelo.",
+    "La noche sosegada / en par de los levantes de la aurora, / la música callada, / la soledad sonora.",
+    "Con tanta mansedumbre el cristalino / Tajo en aquella parte caminaba, / que pudieran los ojos el camino / determinar apenas que llevaba.",
+    "Porque la noche está de ojos abiertos / porque la noche pasa y digo amor / porque has venido a recoger tu imagen / y eres mejor que todas tus imágenes."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 9,
+   "q": "Una profesora de 6° Básico evaluará el siguiente objetivo de aprendizaje: “Escribir textos breves de diversos géneros para persuadir al receptor”. Para esto, presenta al curso una infografía titulada: “Efectos del reciclaje y su impacto en el calentamiento global”. Luego entrega la siguiente instrucción: Lean la infografía y escriban una carta dirigida al director del colegio. Utilicen sus conocimientos y la información leída.\n\n¿Qué otra instrucción debe agregar la profesora para asegurarse de que el objetivo será evaluado?",
+   "opts": [
+    "Respeta la estructura de la carta.",
+    "Investiga sobre el tema del reciclaje.",
+    "El propósito de la carta es solicitar contenedores en el colegio para reciclar.",
+    "Una vez escrita la carta, léela y verifica que se comprenda lo que escribiste."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 10,
+   "q": "Un profesor comenzará a trabajar con un 5° Básico la identificación de rimas consonantes.\n\n¿Qué conocimiento previo necesitan tener los estudiantes para abordar el objetivo propuesto?",
+   "opts": [
+    "Distinguir la sinalefa.",
+    "Identificar la ley del acento final.",
+    "Reconocer vocales y sílabas tónicas.",
+    "Clasificar palabras según su acentuación."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 11,
+   "q": "Un docente, en un 8° Básico, al finalizar la unidad del Género dramático, solicita a los estudiantes que creen un breve texto. Al revisarlos, se encuentra con la siguiente creación de un estudiante:\n\nTexto: Una casa como cualquier otra. A la derecha, el hijo en la pieza jugando en el computador, y a la izquierda, el papá sirviendo la once.\nPAPÁ: Hijo, ven a tomar once. Es la décima vez que te lo digo.\nHIJO: Ya voy, dame unos minutos.\nPAPÁ: (Enojadísimo) ¡Ven inmediatamente!\nHIJO: Sí, ya voy, es que estoy terminando una partida de Free Fire.\nPero el papá ya no aguanta más y va muy enojado a hablar con su hijo, para decirle que cómo es posible que esté tan obsesionado que ya no comparta con su padre.\nHIJO: Pero papá, es para mi futuro. ¡Seré un influencer gamer! —el papá se queda en la pieza mirando a su hijo pensativamente—.\nPAPÁ: Solo quería compartir contigo el único rato que podemos estar juntos.\nHIJO: ¡Oh, lo siento! Dame solo 5 minutos y voy.\nY así es como termina otro día en una familia común y corriente.\n\n¿Qué dificultad en el proceso de aprendizaje de producción de textos dramáticos se advierte en la creación del estudiante?",
+   "opts": [
+    "Mezcla el lenguaje acotacional con el aparte.",
+    "Confunde el aparte con el diálogo de los personajes.",
+    "Confunde la voz de los personajes con la voz del narrador.",
+    "Desconoce la función de las acotaciones en una obra dramática."
+   ],
+   "answer": "C",
+   "area": "Escritura"
+  },
+  {
+   "n": 12,
+   "q": "Un docente está trabajando la puntuación con sus estudiantes de 7° Básico. Para esto, entrega una guía que contiene el siguiente ejercicio: Lea el siguiente fragmento y ponga la coma, cuando corresponda, en el segmento subrayado.\n\nTexto: Sergio Gómez es un columnista editor profesor de castellano y escritor chileno que debe su fama principalmente a las novelas juveniles que ha escrito, en particular la serie del detective adolescente Quique Hache.\n\nLos estudiantes realizan la actividad correctamente, poniendo la coma en el segmento subrayado después de las palabras: columnista y editor.\n\n¿Qué aprendizaje previo requieren los estudiantes para aplicar correctamente la coma en el segmento subrayado?",
+   "opts": [
+    "Reconocer elementos sintácticos análogos.",
+    "Identificar oraciones subordinadas adjetivas.",
+    "Identificar el vocativo dentro de una oración.",
+    "Distinguir elementos conjuntivos dentro de una oración."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 13,
+   "q": "Durante la unidad de Poesía en un 6° Básico, en un contexto de evaluación, un docente da a leer a los estudiantes el siguiente fragmento de un poema de Nicanor Parra, para que lo analicen, identificando elementos del lenguaje poético:\n\nTexto: Sueños\nSueño con una mesa y una silla\nSueño que me doy vuelta en automóvil\nSueño que estoy filmando una película\nSueño con una bomba de bencina\nSueño que soy un turista de lujo\nSueño que estoy colgando de una cruz\nSueño que estoy comiendo pejerreyes\nSueño que voy atravesando un puente\nSueño con un aviso luminoso.\nNicanor Parra\n\nVarios estudiantes comentan que el poema no tiene sentido porque es repetitivo y los versos no se conectan entre sí.\n\nAtendiendo a los comentarios de los estudiantes, ¿qué pregunta del docente podría guiarlos para realizar una correcta interpretación del poema?",
+   "opts": [
+    "¿Cómo se relaciona esa repetición y aparente falta de sentido con el título del poema?",
+    "¿Qué recursos retóricos presenta el poema que nos permiten reconstruir el sentido de los versos?",
+    "¿Qué sentimiento quiere expresar el hablante lírico a través de las imágenes oníricas que construye?",
+    "¿Cómo se llama la figura retórica que consiste en la repetición de una misma frase en varios versos seguidos?"
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 14,
+   "q": "Luego de la lectura de un cuento en una clase de un 5° Básico, una docente evaluará el siguiente objetivo de aprendizaje: “Interpretar aspectos relevantes del mundo narrativo presentes en el cuento leído”.\n\n¿Cuál de los siguientes indicadores daría cuenta del aprendizaje planteado?",
+   "opts": [
+    "Relacionan el cuento con alguna experiencia propia o hecho conocido.",
+    "Explican cómo el narrador se relaciona con los hechos de la historia.",
+    "Escogen a un personaje, anotan sus características y las ejemplifican con citas del texto.",
+    "Seleccionan oraciones del cuento leído en las que se describa el ambiente en que transcurre la acción."
+   ],
+   "answer": "B",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 15,
+   "q": "Una docente, en un 8° Básico, durante la unidad del Género lírico, evaluará formativamente el siguiente objetivo: “Comprender las características formales de un poema”.\n\n¿Cuál de las siguientes actividades permitirá recoger evidencia directamente del logro del objetivo propuesto?",
+   "opts": [
+    "Presentar un poema y pedir a los estudiantes que identifiquen los símbolos del poema y que luego se reúnan en pequeños grupos para analizarlos con sus compañeros.",
+    "Presentar un soneto y un poema en verso libre que traten sobre la misma temática y, a partir de la distinción de adjetivos y términos sinónimos, comparar las similitudes y diferencias entre ambos poemas.",
+    "Presentar un poema y pedir a los estudiantes que identifiquen el hablante, motivo y objeto lírico, para desarrollar por escrito un análisis personal del texto en que mencionen los tópicos presentes en él.",
+    "Presentar un poema y pedir a los estudiantes que identifiquen, mediante una guía de preguntas, la cantidad de versos, estrofas, presencia o ausencia de rima, metro y caracterización de estos, así como la presencia de figuras literarias."
+   ],
+   "answer": "D",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 16,
+   "q": "Una profesora de 7° Básico aplicará una evaluación formativa cuyo objetivo es: comprender el conflicto en una obra dramática. Para ello, realizará junto con sus estudiantes la lectura dramatizada de una obra.\n\n¿Cuál de los siguientes desempeños evidenciaría que los estudiantes comprendieron el conflicto en una obra dramática?",
+   "opts": [
+    "Describen las acciones del protagonista y antagonista de la obra leída.",
+    "Identifican la aparición del protagonista y antagonista en cada escena.",
+    "Identifican el deseo o voluntad del protagonista y antagonista en la obra leída.",
+    "Emiten un juicio sobre el comportamiento del protagonista y antagonista en la obra leída."
+   ],
+   "answer": "C",
+   "area": "Evaluación y didáctica"
+  },
+  {
+   "n": 17,
+   "q": "Lea el siguiente microcuento:\n\nTexto: Un hombre sueña que ama a una mujer. La mujer huye. El hombre envía en su persecución los perros de su deseo. La mujer cruza un puente sobre un río, atraviesa un muro, se eleva sobre una montaña. Los perros atraviesan el río a nado, saltan el muro y al pie de la montaña se detienen jadeando. El hombre sabe, en su sueño, que jamás en su sueño podrá alcanzarla. Cuando despierta, la mujer está a su lado y el hombre descubre, decepcionado, que ya es suya.\nLa mujer, Ana María Shua\n\n¿Qué efecto produce el uso de narrador omnisciente en el microcuento anterior?",
+   "opts": [
+    "Conocer, mediante el sueño del protagonista, cómo es la relación de este con su mujer.",
+    "Comprender el amor que siente el hombre por la mujer.",
+    "Entender el sueño del protagonista como una realidad paralela dentro de la narración.",
+    "Comprender el sentimiento que experimenta el protagonista al despertar y ver a su mujer."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 18,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Como de costumbre, el futuro era un naipe tapado, incierto, asociado al azar, a los sueños y a un presente que vivía al compás resignado de días y meses a los que de vez en cuando conseguía encontrar un sentido. Solo el pasado remitía a ciertas certezas, alegres o tristes, que asomaban sus narices por la rendija de los recuerdos. Tenía ante mí la única carta recibida en los últimos cuatro meses —descontando del recuento las ofertas de los bancos, las cuentas de los servicios básicos del departamento y los catálogos de grandes tiendas comerciales, entre otras chucherías impresas que mandaba al papelero con la certera puntería de un Tim Duncan o Emanuel Ginóbili—. El negocio de las investigaciones policiacas seguía a maltraer, pese a que los diarios llenaban sus páginas con estadísticas del mundo financiero, líos políticos y noticias de robos, secuestros y estafas. Los grandes delitos no ocurrían en las calles ni en los callejones mal iluminados, sino que al interior de grandes salones palaciegos, en los despachos empresariales y del gobierno de turno; [...]\nLos fuegos del pasado, Ramón Díaz Eterovic\n\n¿Cuál es la figura retórica en torno a la cual se organiza el texto anterior?",
+   "opts": [
+    "El hipérbaton, como reflejo del caos interior del protagonista.",
+    "La antítesis, para demostrar los dos mundos en que se debate el protagonista.",
+    "La metáfora, para referirse a la situación vital en que se encuentra el protagonista.",
+    "La comparación, para establecer la relación entre la situación económica del protagonista y su mundo interior."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 19,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Últimamente lo han desazonado los triviales y aun así bien aireados lapsos en la seguridad de los aeropuertos [...]. Llaves de coche y de casa dispuestas en abanico como una mano de cartas, con sus llaveros y cadenitas y artilugios de recuerdo; la mirada vacía y sin parpadeos de las gafas de vista cansada con montura metálica metidas en estuches de paño; cremalleras como esqueletos de serpientes en miniatura [...]. No es de extrañar que una y otra vez las armas peligrosas se deslicen como un soplo ante los ojos vidriosos de quien se pasa ocho horas descifrando imágenes bidimensionales de neceseres, buscando el tumor de la malicia, la silueta repentina del propósito mortal, en mitad del flujo oceánico y anodinamente cotidiano de las vidas estadounidenses, reducidas a sus más básicas pepitas: los enseres necesarios para una estancia de pocos días en otra ciudad o estado, disfrutando de la comodidad materialista a que corresponde nuestra norma, mundialmente anormal. Tijeras para las uñas o alfileres de costura: mientras estos son detectados y confiscados, cuchillos de diez centímetros pasan por cañas de bota vistas de perfil, o una diminuta pistola fabricada, en su mayor parte, de plástico, se cuela fijada con cinta adhesiva al fondo de una escudilla de peltre para la que, en caso de pregunta, se esgrime la excusa de que se trata de un regalo para un bautizo que se celebra al día siguiente en Des Moines. Las inspecciones siempre terminan, o deberían terminar, con el secretario dando unas palmaditas en el hombro uniformado a los mal pagados guardianes y diciéndoles que sigan así; que están defendiendo la democracia.\nTerrorista, John Updike\n\n¿Cuál es el punto de vista del narrador en el texto anterior?",
+   "opts": [
+    "Objetivo.",
+    "Crítico.",
+    "Determinista.",
+    "Escéptico."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 20,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Cada nueve años entran en la casa nueve hombres para que yo los libere de todo mal. Oigo sus pasos o su voz en el fondo de las galerías de piedra y corro alegremente a buscarlos. La ceremonia dura pocos minutos. Uno tras otro caen sin que yo me ensangriente las manos. Donde cayeron, quedan, y los cadáveres ayudan a distinguir una galería de las otras. Ignoro quiénes son, pero sé que uno de ellos profetizó, en la hora de su muerte, que alguna vez llegaría mi redentor. Desde entonces no me duele la soledad, porque sé que vive mi redentor y al fin se levantará sobre el polvo. Si mi oído alcanzara todos los rumores del mundo, yo percibiría sus pasos. Ojalá me lleve a un lugar con menos galerías y menos puertas. ¿Cómo será mi redentor?, me pregunto. ¿Será un toro o un hombre? ¿Será tal vez un toro con cara de hombre? ¿O será como yo?\nLa casa de Asterión, Jorge Luis Borges\n\n¿Qué tipo de narrador presenta el fragmento anterior?",
+   "opts": [
+    "Testigo.",
+    "Personaje.",
+    "De conocimiento relativo.",
+    "Protagonista."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 21,
+   "q": "Lea el siguiente poema:\n\nTexto: Crótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
+   "opts": [
+    "Alegoría.",
+    "Personificación.",
+    "Onomatopeya.",
+    "Aliteración."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 22,
+   "q": "Lea el siguiente poema:\n\nTexto: Hechizo el de tu piel anaranjada,\nque ha incendiado los cobres de mi pelo,\nlíbrame del cristal de su señuelo,\nlas señales que tejen tu mirada.\nMiénteme con tus dedos, irisada,\nme embriagas la cordura y el anhelo,\nversos tuyos son luces y cae el velo:\ntu razón la moneda más versada.\nNo juegues con los sueños de mi boca\nal mezclar en mi azúcar tu veneno,\nesquivo el roce ambiguo que me toca\nparece dulce curva, y es tu seno.\nNo pruebes mi entereza porque es poca,\nno enredes piel y entrega con el cieno.\nSeñales, Idoia Arbillaga\n\n¿Qué características estructurales y de sentido propias del soneto posee el poema anterior?",
+   "opts": [
+    "Catorce versos heptasílabos divididos en cuatro estrofas. La primera estrofa apela al receptor.",
+    "Dos cuartetos y dos tercetos con rima asonante. El segundo cuarteto presenta el motivo del soneto.",
+    "Dos cuartetos y dos tercetos con rima consonante. El último terceto entrega la conclusión del soneto.",
+    "Catorce versos endecasílabos divididos en cuatro estrofas. La tercera estrofa desarrolla el motivo del poema."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 23,
+   "q": "Lea el siguiente poema:\n\nTexto: Ya descuajeringándome, ya hipando\nhasta las cachas de cansado ya,\ninmensos montes todo el día alzando\nde acá para acullá de bofes voy,\nfuera cien mil palmos con mi lengua,\ncayéndome a pedazos tal mis padres,\naunque en verdad yo por mi seso raso,\ny aun por lonjas y levas y mandones,\nque a la zaga me van dejando estable\nya a más hasta el gollete no poder,\nal pie de mis hijuelas avergonzado,\ncual un pobre amanuense del Perú.\nCarlos Germán Belli\n\n¿Qué figura literaria predomina en los versos subrayados del poema anterior?",
+   "opts": [
+    "Anáfora.",
+    "Oxímoron.",
+    "Hipérbaton.",
+    "Comparación."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 24,
+   "q": "Lea el siguiente fragmento poético:\n\nTexto: Aplica, pues, un rato los sentidos\nal bajo son de mi zampoña ruda,\nindigna de llegar a tus oídos,\npues d'ornamento y gracia va desnuda;\nmas a las veces son mejor oídos\nel puro ingenio y lengua casi muda,\ntestigos limpios d'ánimo inocente,\nque la curiosidad del elocuente.\nPor aquesta razón de ti escuchado,\naunque me falten otras, ser merezco;\nlo que puedo te doy, y lo que he dado,\ncon recebillo tú, yo m'enriquezco.\nGarcilaso de la Vega\n\n¿A qué tipo de poema corresponde el fragmento anterior?",
+   "opts": [
+    "Oda.",
+    "Égloga.",
+    "Elegía.",
+    "Soneto."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 25,
+   "q": "Lea el siguiente fragmento dramático:\n\nTexto: POLICHINELA: ¡Oh amor, amor, amor...! ¿Qué diablo de fantasías se te han metido en la cabeza, desdichado Polichinela? Descuidas tu negocio y dejas tus asuntos abandonados. No comes, apenas si bebes, pasas las noches en claro, y todo esto ¿por qué? Por una dragona, una verdadera dragona; una diablesa, que te rechaza y que se burla de cuanto le digas. Pero es inútil razonar sobre este punto, pues eres tú, Amor, quien lo ordena, y es necesario enloquecer, como le ha sucedido a tantos otros. Verdaderamente, no es esto lo que mejor le cuadra a un hombre de mis años; pero... ¿qué le vamos a hacer? La discreción no depende de nuestra voluntad, y un viejo puede perder la cabeza de igual modo que un mozalbete... Voy a ver si logro amansar un tanto a mi tigresa, dándole serenata. En ocasiones no hay nada tan conmovedor como un amante que se llega a la puerta de la adorada y les canta sus dolencias a los goznes y los cerrojos.\n\nA partir del fragmento anterior, ¿cuál es la característica de Polichinela?",
+   "opts": [
+    "Un viejo enamorado.",
+    "Un hombre discreto.",
+    "Un adulto fantasioso.",
+    "Un joven amante."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 26,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Escena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\nEnrique VI, William Shakespeare\n\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
+   "opts": [
+    "El Rey.",
+    "Cade.",
+    "Clifford.",
+    "Buckingham."
+   ],
+   "answer": "B",
+   "area": "Literatura"
+  },
+  {
+   "n": 27,
+   "q": "Lea el siguiente fragmento de una obra dramática:\n\nTexto: (La noche de ese día. Ya en toda la habitación no queda nada más que el decorado inicial. Todo está revuelto. Todo patas arriba. La cortina ya no está. En vez de ella, cuelgan pantalones de hombre. De esquina a esquina cuelgan guirnaldas de camisas de hombre atadas de las mangas, entrelazadas de otras, hechas de enaguas y corpiños atados. Los muebles han sido compuestos con trozos de los muebles primitivos, unidos por retazos de chalecos de lana, frazadas y colchas desgarradas. Las lámparas que colgaban están de pie. Las que estaban de pie cuelgan. Los muros están cubiertos de dibujos y figuras infantiles hechas con tizones de corcho quemado: “El Gato”, “El Malo”, “La Mano”, etc... También hay dichos: “Yo soy bueno”, “Cristo es rey”, “Dios está a mi diestra”, “Viva Yo”. En esencia, nada está en su lugar. Lo único que guarda alguna apariencia de arreglo premeditado son las flores de papel. Grandes flores de papel, nuevas y más numerosas, que cuelgan profusamente de las guirnaldas, de los muros, que cubren los rincones. Eva, de pie en medio del desorden, se deja probar un vestido de novia, que el Merluza acomoda sobre su cuerpo con solicito cuidado).\nFlores de papel, Egon Wolf\n\n¿A qué elemento del género dramático corresponde el fragmento anterior?",
+   "opts": [
+    "Escena.",
+    "Aparte.",
+    "Acotación.",
+    "Acto."
+   ],
+   "answer": "C",
+   "area": "Literatura"
+  },
+  {
+   "n": 28,
+   "q": "Lea el siguiente fragmento de una obra dramática:\n\nTexto: La acción transcurre en San Carlos de Chiloé, en 1834.\nVIEJO. Aquí hay gato encerrado. Sí. No hay nadie tan rico para gastar tanto dinero con un fin tan inútil. Es oscuro, lo repito. Mire que andarlos vigilando a los bichos esos. No me creo que el rey de Inglaterra haya mandado a un hombre solamente a buscar lagartos y escarabajos y romper piedras. Y además, si nosotros hubiéramos mandado a alguien allá diciendo que sólo iba a hacer eso, estoy seguro de que allá lo ejecutarían.\nDARWIN. Entonces, devuélvame mis Dytrisia lepidoptera larvaria.\nVIEJO. No. Qué se ha imaginado, jovencito. Usted cree que yo no sé lo que pretende. Yo no nací ayer, sabe. Los gusanos me los quedo. A mí nadie va a engañarme así.\nGAY. Por favor. Permítame, Charles.\nDARWIN. Adelante, Claudio.\nGAY. Gracias, señor. Es claro que usted no nació ayer. Nadie pretende negárselo. Es más, creo que todos estamos de acuerdo en que usted presenta claramente el aspecto de una persona que nació hace más de sesenta años. Sí. El señor Darwin no pretende engañarlo. Solamente necesitamos que alguien se preocupe de estas larvas durante la semana para poder hacernos de las... ¿cómo se dice? Ah, sí. Mariposas, eso es todo.\nVIEJO. Si no me sueltan voy a ponerme a gritar. Y mi nieta es la nuera del gobernador. Ya van a ver.\nGAY. Maravilloso. Si le gusta más, yo podría hacerle un retrato a su nieta y así usted se lo regala. Y a cambio nos...\nVIEJO. La vanidad es un pecado terrible, ustedes quieren tentarme. Ave retro.\nThe Day Was Truly Chilean, Andrés Kalawski\n\n¿Cuál de los siguientes adjetivos caracteriza mejor al personaje del Viejo?",
+   "opts": [
+    "Terco.",
+    "Cascarrabias.",
+    "Mezquino.",
+    "Desconfiado."
+   ],
+   "answer": "D",
+   "area": "Literatura"
+  },
+  {
+   "n": 29,
+   "q": "Lea el siguiente fragmento:\n\nTexto: SR. TEPÁN.- Entonces, ¿cómo ha venido a la guerra?\nZEPO.- Yo estaba un día en mi casa arreglando una plancha eléctrica de mi madre cuando vino un señor y me dijo: «¿Es usted Zepo? Sí. Pues que me han dicho que tienes que ir a la guerra.» Y yo entonces le pregunté: «Pero, ¿a qué guerra?» Y él me dijo: «Qué bruto eres, ¿es que no lees los periódicos?» Yo le dije que sí, pero no lo de las guerras...\nZAPO.- Igualito, igualito me pasó a mí.\nSR. TEPÁN.- Sí, igualmente te vinieron a ti a buscar.\nSRA. TEPÁN.- No, no era igual, aquel día tú no estabas arreglando una plancha eléctrica, sino una avería del coche.\nSR. TEPÁN.- Digo en lo otro. (A ZEPO.) Continúe. ¿Y qué pasó luego?\nZEPO.- Le dije que además tenía novia y que si no iba conmigo al cine los domingos lo iba a pasar muy aburrido. Me respondió que eso de la novia no tenía importancia.\nZAPO.- Igualito, igualito que a mí.\nZEPO.- Luego bajó mi padre y dijo que yo no podía ir a la guerra porque no tenía caballo.\nZAPO.- Igualito dijo mi padre.\nZEPO.- Pero el señor dijo que no hacía falta caballo y yo le pregunté si podía llevar a mi novia, y me dijo que no. Entonces le pregunté si podía llevar a mi tía para que me hiciera natillas los jueves, que me gustan mucho.\nPicnic, Fernando Arrabal\n\n¿Cuál es la visión de mundo que se desprende del fragmento anterior?",
+   "opts": [
+    "El sinsentido de la guerra.",
+    "La negación de la guerra.",
+    "La ingenuidad de algunas personas al ir a la guerra.",
+    "La ignorancia de las personas sobre la realidad de la guerra."
+   ],
+   "answer": "A",
+   "area": "Literatura"
+  },
+  {
+   "n": 31,
+   "q": "Lea el siguiente texto:\n\nTexto: ¿SE HAN FIJADO?, Sergio Freire. Especie de compendio de lo que su joven autor ha venido mostrando en El club de la comedia, que se inspira en la exitosa serie norteamericana Seinfeld: dar una mirada humorística, deslenguada y hasta transgresora de modos y costumbres de sus compatriotas. En sus sarcásticas páginas nada ni nadie se salva: sexo, política, lenguaje, medios de comunicación, religión y clases sociales. (Editorial Planeta, Santiago, 140 páginas. Precio de referencia: $5.700.) Revista Caras\n\n¿Qué propósito predomina en el texto anterior?",
+   "opts": [
+    "Opinar.",
+    "Formar opinión.",
+    "Informar.",
+    "Entretener."
+   ],
+   "answer": "C",
+   "area": "Textos y géneros"
+  },
+  {
+   "n": 32,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Lo que no sabemos del clima nos está matando\n13 de enero de 2020\nPor Mark Buchanan\nDurante más de 30 años, los científicos han tratado de informar a los gobiernos y al público sobre la urgente amenaza del calentamiento global, trabajando arduamente —como exigen las normas científicas— por reconocer honestamente los límites de lo que saben. No ha funcionado. Como señala un informe reciente del Programa de Naciones Unidas para el Medio Ambiente, las emisiones de dióxido de carbono han aumentado, no disminuido, incluso en los pocos años después del prometedor Acuerdo de París. Las propias proyecciones de los países para su uso de combustibles fósiles sugieren que las emisiones seguirán creciendo por lo menos hasta el 2030, lo que empeorará el problema climático.\nelmostrador.cl\n\n¿En qué tipo de argumento se basa el fragmento anterior?",
+   "opts": [
+    "De hechos.",
+    "De autoridad.",
+    "De causalidad.",
+    "De generalización."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 33,
+   "q": "Lea el siguiente texto:\n\nTexto: La campaña “Ya tienes edad para leer esto”, que a finales de julio lanzó la editorial Anagrama, apuntaba en la dirección correcta. Delphine de Vigan, Nabokov o Cioran no son lecturas demasiado fuertes o prematuras. Al contrario, funcionan como lubricantes hormonales: estimulan la transgresión, pero también la encauzan. Nos permiten alfabetizar el deseo y sublimar el fracaso, poner palabras a una visceralidad recién descubierta.\nwww.playgroundmag.net/los-adolescentes-no-necesitan-ayuda-necesitan-sufrir.html\n\n¿A qué tipo de argumento corresponde el segmento subrayado?",
+   "opts": [
+    "Emocional.",
+    "Causalidad.",
+    "Analogía.",
+    "Basado en hechos."
+   ],
+   "answer": "A",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 34,
+   "q": "Lea el siguiente fragmento:\n\nTexto: La renuncia de Rodrigo Sandoval a la dirección del Departamento de Extranjería y Migración da cuenta de las serias dificultades que han existido en este y otros gobiernos para sacar adelante una nueva ley migratoria. La actual legislación está vigente desde hace cuarenta y dos años, y, si la consideramos desde el retorno a la democracia, hemos esperado veintisiete años para contar con una ley que responda a los requerimientos y estándares internacionales en esta materia. Frente a esto, ¿dónde radica la dificultad, si todos estamos consensuando que la legislación actual no guarda ninguna relación con la realidad migratoria que vive Chile?\nEl tema migratorio se ha instalado en las agendas políticas de prácticamente todos los países y en cada uno de ellos surgen discursos y voces que buscan controlar, reducir, seleccionar o simplemente rechazar a los migrantes. Por otra parte, otros sectores, no siempre mayoritarios, recuerdan la responsabilidad que tiene cada Estado de proteger los derechos de todas las personas que se encuentran viviendo en un territorio determinado. Ahora bien, en periodos de crisis económicas o en contextos de países en vías de desarrollo que reciben a migrantes, se suma el argumento o cuestionamiento del tipo ¿por qué los migrantes tendrían que tener derechos si apenas alcanza para los nacionales?\nPero las resistencias continúan y los discursos xenófobos y racistas comienzan a ganar territorio y espacios, amparados en un descontento social que nada tiene que ver con los migrantes, sino con las condiciones de precariedad que se acrecientan bajo un modelo económico sustentado en un crecimiento desigual.\nEl Mostrador, Carolina Stefoni, 31 de julio, 2017.\n\n¿A qué parte de la estructura del texto argumentativo corresponde el segmento subrayado?",
+   "opts": [
+    "Tesis.",
+    "Respaldo.",
+    "Argumento.",
+    "Garantía."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 35,
+   "q": "Lea el siguiente fragmento:\n\nTexto: La situación y preocupaciones de los estudiantes de hoy han cambiado. Hoy los estudiantes se encuentran en el dilema de escoger entre lo que de ellos se pide, que es prepararse para competir en un mercado profesional, y el impulso de su empatía social que los lleva a desear cambiar un orden político cultural generador de excesivas desigualdades que traen pobreza y sufrimiento material y espiritual.\nLa diferencia que existe entre prepararse para devolver al país lo que uno ha recibido de él trabajando para acabar con la pobreza, y prepararse para competir en el mercado ocupacional, es enorme. Se trata de dos mundos completamente distintos. Cuando yo era estudiante, como ya lo dije, deseaba retribuir a la comunidad lo que de ella recibía, sin conflicto, porque mi emoción y mi sensibilidad frente al otro, y mi propósito o intencionalidad respecto del país, coincidían. Pero actualmente esta coincidencia entre propósito individual y propósito social no se da, porque en el momento en que uno se forma como estudiante para entrar en la competencia profesional, uno hace de su vida estudiantil un proceso de preparación para participar en un ámbito de interacciones que se define en la negación del otro bajo el eufemismo: mercado de la libre y sana competencia. La competencia no es ni puede ser sana, porque se constituye en la negación del otro.\nLa sana competencia no existe. La competencia es un fenómeno cultural y humano y no constitutivo de lo biológico. Como fenómeno humano, la competencia se constituye en la negación del otro. Observen las emociones involucradas en las competencias deportivas. En ellas no existe la sana convivencia porque la victoria de uno surge de la derrota del otro, y lo grave es que, bajo el discurso que valora la competencia como un bien social, uno no ve la emoción que constituye la praxis del competir, y que es la que constituye las acciones que niegan al otro. [...]\nDe modo que los jóvenes chilenos están ahora, implícita o explícitamente, empujados por el sistema educacional actual a formarse para realizar algo que no está declarado como proyecto nacional, pero que configura un proyecto nacional fundado en la lucha y la negación mutua bajo la invitación a la libre competencia. Incluso más, se habla de libre competencia como si esta fuese un bien trascendente válido en sí y que todo el mundo no puede sino valorar positivamente y respetar como a una gran diosa, o tal vez un gran dios, que abre las puertas al bienestar social, aunque de hecho niega la cooperación en la convivencia que constituye lo social.\nHumberto Maturana\n\n¿Qué tipo de argumento se utiliza para defender la idea de que la sana competencia no existe?",
+   "opts": [
+    "Por valores.",
+    "Por analogía.",
+    "Por generalizaciones.",
+    "Por relaciones causales."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 38,
+   "q": "Lea el siguiente fragmento de entrevista:\n\nTexto: ¿Cuál pudo ser entonces el motivo de que ese fruto de la Nueva Era, según su modo de ver, esté aún pendiente?\nUna de las críticas a la Nueva Era es su gran narcisismo. El ataque a esa gente que se está mirando el ombligo. El preocuparse de sí mismo era visto como un gran descuido a las responsabilidades. Yo formé parte de ese movimiento y comprobé la vitalidad que tenía la gente. Eran casi heroicos. Se podría decir que seguían, en cierta manera, los preceptos del Cristo cuando dice: “deja tu familia y sígueme”. Que la gente dejara atrás todas las convenciones y marchara a la aventura fue interpretado negativamente. Se les acusó de gente irresponsable que dejaba sus ocupaciones, como si no fuera un proceso natural en el que primero has de ser larva para luego ser crisálida, antes de llegar a mariposa. Hay personas que tienen que ser menos útiles a la sociedad de lo que puedan ser otras, porque se están buscando el alma.\nEntrevista a Claudio Naranjo\n\n¿Cuál de los siguientes enunciados corresponde a una opinión en el fragmento de la entrevista anterior?",
+   "opts": [
+    "Que la gente dejara atrás todas las convenciones y marchara a la aventura fue interpretado negativamente.",
+    "Una de las críticas a la Nueva Era es su gran narcisismo. El ataque a esa gente que se está mirando el ombligo.",
+    "Hay personas que tienen que ser menos útiles a la sociedad de lo que puedan ser otras, porque se están buscando el alma.",
+    "El preocuparse de sí mismo era visto como un gran descuido a las responsabilidades. Yo formé parte de ese movimiento y comprobé la vitalidad que tenía la gente."
+   ],
+   "answer": "C",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 39,
+   "q": "Lea la siguiente situación comunicativa:\n\nTexto: —¿Qué hay para mañana, entonces? —Pues, para mañana se estima una máxima de nueve grados. —¿Y llueve al fin? —Mañana no, pero sí está anunciado un poco de lluvia para este fin de semana. —Pero eso lo estamos escuchando hace rato, ¿qué pasa con los pronósticos? Llevamos dos semanas paseando paraguas y de lluvia... nada... —Bueno, paciencia. Recuerde que estas son solo probabilidades. El clima es lo más inestable que tenemos en nuestro planeta. —Entonces, parece que lluvia. ¿El sábado? —Desde el viernes en la noche podríamos tener nuestras primeras gotas. —Ojalá, mire que harta falta nos hace.\n\n¿Qué enunciado del texto anterior corresponde a un hecho?",
+   "opts": [
+    "Pues, para mañana se estima una máxima de nueve grados.",
+    "¿Qué pasa con los pronósticos?",
+    "Está anunciado un poco de lluvia para este fin de semana.",
+    "En la noche podríamos tener nuestras primeras gotas."
+   ],
+   "answer": "C",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 40,
+   "q": "Lea el siguiente cuento:\n\nTexto: El pequeño Louis tenía tres años y solo intentaba trabajar el cuero como veía hacer a su padre, pero tuvo un accidente y se hizo daño en un ojo. En su casa llamaron enseguida a un médico, que lo trató como pudo y lo envió a París para que lo operasen.\nApenas pudieron hacer nada: él perdió el ojo. Y peor todavía, la infección le pasó al otro, y con solo cinco años se quedó ciego [...] Su padre se empeñó en que él llevase una vida lo más normal posible, por difícil que eso fuera a principios del siglo XIX. A su vez, le enseñó a moverse por su pueblo con bastones que él se fabricaba y lo inscribió en el colegio local. En contra de lo que se esperaba él sacó buenas notas, gracias a su memoria y tenacidad prodigiosas. Pronto le ofrecieron estudiar en París, en una de las primeras escuelas para ciegos del mundo.\nCuentos para niños que sueñan con cambiar el mundo, Marcelo Mazzanti\n\n¿Cuál es la dificultad de coherencia presente en el segmento subrayado del cuento anterior?",
+   "opts": [
+    "Pérdida de referente del pronombre.",
+    "Incoherencia entre sujeto y predicado.",
+    "Mal uso de conectores para unir las ideas de los enunciados.",
+    "Problemas de concordancia sintáctica entre los elementos de las oraciones."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 41,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Para el poeta mapuche Elicura Chihuailaf, la literatura pasa entre el encuentro de la oralidad y la escritura, y ambas están comunicadas a través del hilo conductor que es su cosmovisión, la que fue traspasada a través de la convivencia en su comunidad, que a su vez definiría una manera de ver la vida, conviviendo con un azul presente desde su infancia, siendo este, el espíritu mapuche que predominaría en todo su entorno.\nEl azul en la cultura Mapuche\n\n¿A qué fenómeno de cohesión corresponden los términos subrayados en el fragmento anterior?",
+   "opts": [
+    "Sinonimia.",
+    "Catáfora.",
+    "Hiperonimia.",
+    "Pronominalización."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 42,
+   "q": "Lea el siguiente titular:\n\nTexto: Miles de jóvenes en Estados Unidos protestan contra violencia de armas. Hubieron manifestaciones desde Maine hasta Hawái. AP - WASHINGTON, Estados Unidos, 14 marzo 2018\n\n¿Qué tipo de error gramatical presenta el segmento subrayado?",
+   "opts": [
+    "Falta de concordancia en verbos impersonales.",
+    "Falta de concordancia entre verbo y complemento directo.",
+    "Falta de concordancia entre sujeto compuesto y verbo.",
+    "Falta de concordancia verbal del pasado simple para la tercera persona plural."
+   ],
+   "answer": "A",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 43,
+   "q": "Lea el siguiente texto:\n\nTexto: España no es un buen lugar para morirse. Lo atestigua un informe internacional (de The Economist Intelligence Unit) sobre la situación y el número de unidades contra el dolor, los cuidados paliativos, la disposición de medicamentos para afrontar el final de la vida, etc. Sobre 40 países estudiados, España se sitúa en el puesto 26. Reino Unido —con una nota de 7,9 sobre 10— es el mejor lugar en atención al final de la vida; en cambio, India (con un 1,9), el peor. España suspende con un 4,2.\nLa lucha por la salud da valor al enfermo mientras es posible sanar. Después, la batalla contra la muerte puede convertirse en un martirio. Por eso, la mayoría de la sociedad espera la despenalización de la eutanasia, y para pronto. “La muerte bella, es decir, buena, rápida, leve, sin sufrimientos”, escribió en 1977 Hans Küng, director de la Fundación Ética Mundial. “¿Dónde está escrito en la Biblia que la persona no pueda decidir responsablemente sobre la fase última de su vida? No quiero imponer a nadie mi opinión sobre la eutanasia, pero tampoco deseo que nadie me prive de mi libertad para devolver la vida a las manos del Creador”, sostiene el teólogo suizo, uno de los grandes pensadores cristianos contemporáneos. Lo que mata es la enfermedad, no la retirada de un soporte que prolongue artificialmente una agonía.\nLos expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa. Por lo menos el 80% de las personas que mueren es porque están en una situación tal que el médico considera que ya no hay nada más que hacer y, mediante un pacto con la familia, se deja de administrar el tratamiento. La bioética lo expresa de esta sutil manera: nunca es lícito hacer el mal, pero a veces no es lícito hacer el bien.\nDiario El País, Juan Bedoya\n\n¿Cuál de las siguientes oraciones presenta una coordinación adversativa en el texto anterior?",
+   "opts": [
+    "La bioética lo expresa de esta sutil manera; nunca es lícito hacer el mal.",
+    "Los expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa.",
+    "Reino Unido —con una nota de 7,9 sobre 10— es el mejor lugar en atención al final de la vida; en cambio, India (con un 1,9), el peor.",
+    "Por lo menos el 80% de las personas que mueren es porque están en una situación tal que el médico considera que ya no hay nada más que hacer."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 44,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Acodada en el muro que rodea la terracita, mira hacia el monte lejano, metido como en un espejismo. Es el fuego otra vez. Otro incendio. Ahora un poco más cerca de la estancia. Bajo el sol del mediodía las llamas no se distinguen, pero hay algo que sube, como un vapor, desde el corazón mismo del monte. Y el olor del humo que llega, intermitente, según las vueltas que pegue el aire, casi quieto. La semana pasada hubo otro, pero duró poco porque llegaron las lluvias. Ahora, el día luminoso, de postal turística, no promete esa chance.\nEl incendio, Selva Almada\n\n¿Cuál es el propósito comunicativo en la oración coordinada subrayada del fragmento anterior?",
+   "opts": [
+    "Distinguir entre el incendio que sube y el monte.",
+    "Aludir a otro incendio que no se había mencionado anteriormente.",
+    "Aportar la idea de que el humo hace evidente un fuego aún no visible.",
+    "Contraponer al personaje en la terraza con el paisaje incendiado bajo el sol."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 45,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Alberto Blest Gana publicó la novela más lograda de ese periodo, Martín Rivas, el que concluyó con la aparición como folletín de El ideal de un calavera. Debido a la importancia de su obra, algunos de los principales críticos contemporáneos le han dedicado diversas notas en la prensa nacional.\nFundador de la novela chilena, Alberto Blest Gana, memoriachilena.gob.cl\n\n¿Cuál es el propósito comunicativo de la oración subordinada subrayada en el fragmento anterior?",
+   "opts": [
+    "Señalar el origen del reconocimiento de las obras de Blest Gana entre los críticos.",
+    "Destacar el valor literario de la obra de Blest Gana según la opinión de los críticos.",
+    "Explicar por qué dos de las obras de Blest Gana llaman la atención de los críticos.",
+    "Establecer la razón por la cual la obra de Blest Gana es analizada por los críticos."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 46,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Iba a añadir que el asesino debía conocer los movimientos de la señora Clutton, quien normalmente asistía a una clase los viernes por la tarde, pero no estoy segura de que aquello sea relevante.\nLa sala del crimen, Adam Dalgliesh\n\n¿Por qué la palabra subrayada posee acento prosódico?",
+   "opts": [
+    "Porque es monosílaba.",
+    "Porque posee un solo significado.",
+    "Porque cumple la función de pronombre interrogativo.",
+    "Porque cumple la función de pronombre relativo."
+   ],
+   "answer": "D",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 47,
+   "q": "Lea el siguiente fragmento de una columna de opinión:\n\nTexto: Aunque las razones son variadas, en esta columna analizaremos cuáles son los principales desaciertos que explican el fracaso de la última temporada de Game of Thrones [...] Si bien Martin empezó a publicar la saga Canción de hielo y fuego en 1996, su escritura le ha tomado más tiempo del previsto y aún le quedan por escribir dos de los siete libros que la conforman. De hecho, muchos señalan que los problemas con la serie empezaron cuando dejó de ser una adaptación y pasó a ser un guión original.\nGame of Thrones, 3 personajes que arruinaron la última temporada, Ana Pais\n\n¿Qué palabra presenta un uso erróneo de la tilde en el fragmento de la columna de opinión anterior?",
+   "opts": [
+    "Aún.",
+    "Más.",
+    "Guión.",
+    "Cuáles."
+   ],
+   "answer": "C",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 48,
+   "q": "Lea el siguiente fragmento:\n\nTexto: Solía ser la más silenciosa del montón. “La pesaita que pasaba de largo y sin saludar” y, también, la más solitaria entre los Parra. “Siempre he sido muy sola. Esa es mi premisa”, dice Isabel, la mayor y única hija viva de Violeta, y una de las voces de la Nueva Canción Chilena.\nEntrevista a Isabel Parra\n\n¿Qué norma de acentuación se aplica a la palabra subrayada en el fragmento anterior?",
+   "opts": [
+    "Acentuación gráfica de grave.",
+    "Acentuación especial dierética.",
+    "Acentuación especial diacrítica.",
+    "Acentuación gráfica de esdrújula."
+   ],
+   "answer": "B",
+   "area": "Gramática y normativa"
+  },
+  {
+   "n": 49,
+   "q": "Lea el siguiente texto:\n\nTexto: Vamos ahora a retroceder en el tiempo, ya que hablaremos hoy de William Blake, que nació en Londres en 1757 y murió en esa ciudad en 1827. Las razones que me han llevado a no estudiar antes a Blake son fácilmente explicables, porque mis propósitos eran los de explicar el movimiento romántico fundándolo en algunas figuras representativas: en Macpherson, el precursor, y luego en los dos grandes poetas Wordsworth y Coleridge. En cambio, William Blake queda, no sólo fuera de la corriente pseudoclásica, de la corriente representada —por elegir el término más alto— por Pope, sino que queda fuera del movimiento romántico también. Es un poeta individual, y si a algo podemos vincularlo —ya que como dijo Rubén Darío, no existe el Adán literario—, tendríamos que vincularlo a tradiciones mucho más antiguas, a los herejes cátaros del sur de Francia, a los gnósticos del Asia Menor y de Alejandría de los primeros siglos de la era cristiana, y desde luego al pensador sueco, grande y visionario, Emmanuel Swedenborg. De suerte que él era como un individuo aislado, sus contemporáneos lo consideraron un poco como loco, quizá lo fue. Fue visionario, como lo había sido Swedenborg también, desde luego, y sus obras circularon poco en su tiempo. Además, se lo conocía más como grabador, como dibujante, que como escritor.\nBorges profesor. Curso de literatura inglesa en la Universidad de Buenos Aires, Martín Arias y Martín Hadis\n\n¿Qué elemento permite al orador expresarse de forma clara y adecuada?",
+   "opts": [
+    "Conceptos clave.",
+    "Progresión temática.",
+    "Vocabulario variado.",
+    "Información fidedigna."
+   ],
+   "answer": "B",
+   "area": "Comprensión lectora"
+  },
+  {
+   "n": 50,
+   "q": "Lea el siguiente fragmento de entrevista:\n\nTexto: L.M.: El amor y la censura se entrecruzan en sus relaciones con él (su padre).\nN.P.: Hay momentos muy poéticos en mis relaciones con él. Por ejemplo, cuando íbamos al campo. Mi abuela tenía unas propiedades en los alrededores de San Carlos, en Ñiquén, hacia la costa, y más de alguna vez yo fui con mi padre. Nos íbamos en tren hasta Ñiquén y después a pie (el lugar estaba a unos kilómetros de distancia, “leguas” se decía en esos tiempos). Para mí esto era muy impresionante; son experiencias mágicas que yo no he logrado descifrar todavía plenamente ni mucho menos destruir. Él buscaba huevos, robaba huevos de los pájaros, de las diucas, y me los daba.\nL.M.: Qué lindo es eso.\nN.P.: Eso es muy lindo. Y todo esto entre los espinos, entre ese paisaje gredoso y arcilloso de la zona. La caminata era larga, seguramente que a mí me daba hambre y entonces esos huevos de diuca eran pero manjares del cielo. Y yo lo veo todavía semienredado en las ramas de los espinos tratando de alcanzar el nido. Era una relación muy idílica.\nEntrevista a Nicanor Parra, Leonidas Morales\n\n¿Qué forma discursiva emplea el entrevistado?",
+   "opts": [
+    "Argumentación.",
+    "Explicación.",
+    "Narración.",
+    "Descripción."
+   ],
+   "answer": "C",
+   "area": "Comprensión lectora"
+  }
+ ]
+}
