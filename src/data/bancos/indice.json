@@ -1,9 +1,23 @@
 [
  {
+  "id": "basica-lenguaje",
+  "nivel": "Educación Básica",
+  "nombre": "Lenguaje y Comunicación",
+  "preguntas": 248,
+  "años": "2017–2024"
+ },
+ {
   "id": "basica-matematica",
   "nivel": "Educación Básica",
   "nombre": "Matemática",
   "preguntas": 151,
+  "años": "2017–2024"
+ },
+ {
+  "id": "especial-di",
+  "nivel": "Educación Especial",
+  "nombre": "Discapacidad Intelectual",
+  "preguntas": 387,
   "años": "2017–2024"
  }
 ]
