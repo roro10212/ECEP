@@ -176,7 +176,7 @@
     "Agregan en su texto un vocabulario que otorgue precisión al tema abordado en la redacción."
    ],
    "answer": "B",
-   "area": "Escritura"
+   "area": "Evaluación y didáctica"
   },
   {
    "n": 15,
@@ -200,7 +200,7 @@
     "Explicar qué concepción de la muerte se desprende del rito funerario descrito en el fragmento y fundamentar lo declarado con evidencias del texto."
    ],
    "answer": "D",
-   "area": "Literatura"
+   "area": "Evaluación y didáctica"
   },
   {
    "n": 17,
@@ -408,7 +408,7 @@
   },
   {
    "n": 34,
-   "q": "Lea el siguiente fragmento poético:\n\nTexto: “La dulce boca que a gustar convida\nun humor entre perlas destilado,\ny a no invidiar aquel licor sagrado\nque a Júpiter ministra el garzón de Ida,\namantes, no toquéis si queréis vida,\nporque entre un labio y otro colorado\nAmor está, de su veneno armado,\ncual entre flor y flor sierpe escondida.”\nSoneto LXXXII, Luis de Góngora\n\nConsiderando las claves contextuales, ¿a qué período histórico y cultural corresponde el fragmento poético anterior?",
+   "q": "Lea el siguiente fragmento poético:\n\nTexto: “La dulce boca que a gustar convida\nun humor entre perlas destilado,\ny a no invidiar aquel licor sagrado\nque a Júpiter ministra el garzón de Ida,\namantes, no toquéis si quieres vida,\nporque entre un labio y otro colorado\nAmor está, de su veneno armado,\ncual entre flor y flor sierpe escondida.”\nSoneto LXXXII, Luis de Góngora\n\nConsiderando las claves contextuales, ¿a qué período histórico y cultural corresponde el fragmento poético anterior?",
    "opts": [
     "Barroco.",
     "Edad Media.",
@@ -452,7 +452,7 @@
     "Incorporación de incisos aclaratorios."
    ],
    "answer": "A",
-   "area": "Textos y géneros"
+   "area": "Comprensión lectora"
   },
   {
    "n": 40,
@@ -480,7 +480,7 @@
   },
   {
    "n": 42,
-   "q": "¿Cuál de las siguientes alternativas contiene un argumento del texto anterior?",
+   "q": "¿Cuál de las siguientes alternativas contiene un argumento del texto?",
    "opts": [
     "“… Hace varios años, en la televisión chilena, se presentó un comercial que marcó un hito. En este, mientras el actor Nissim Sharim pedalea por la ciudad en bicicleta para visitar a su novia, los vecinos le gritan ‘¡Cómprate un auto, Perico!’”.",
     "“…Todos los meses desembarcan en Chile barcos llenos de autos. Así, algunas familias juntan tres, cuatro o más autos, mientras que otras toman extenuantes créditos para comprar uno”.",
@@ -492,7 +492,7 @@
   },
   {
    "n": 43,
-   "q": "¿Qué tipo de argumento se presenta en el siguiente fragmento del texto anterior?\n\nTexto: “[...] Primero, se protege el medio ambiente. La bicicleta es un medio de transporte limpio. No contamina el aire, no emite ruidos en su uso y genera una mínima contaminación visual porque utiliza espacios reducidos. Por esta razón, las personas preocupadas del cuidado del medio ambiente están utilizando la bicicleta”.",
+   "q": "¿Qué tipo de argumento se presenta en el siguiente fragmento?\n\nTexto: “[...] Primero, se protege el medio ambiente. La bicicleta es un medio de transporte limpio. No contamina el aire, no emite ruidos en su uso y genera una mínima contaminación visual porque utiliza espacios reducidos. Por esta razón, las personas preocupadas del cuidado del medio ambiente están utilizando la bicicleta”.",
    "opts": [
     "Uno basado en la descripción situacional.",
     "Uno basado en la opinión de especialistas.",
