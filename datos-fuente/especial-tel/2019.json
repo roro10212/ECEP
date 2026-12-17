@@ -1,0 +1,521 @@
+{
+  "año": 2019,
+  "cuadernillo": "10.ED-TEL(19).pdf",
+  "total_cuadernillo": 58,
+  "clave_oficial": "1 D 2 C 3 C 4 D 5 C 6 C 7 A 8 A 9 D 10 D 11 B 12 C 13 B 14 A 15 D 16 C 17 C 18 B 19 D 20 B 21 D 22 D 23 A 24 C 25 B 26 B 27 D 28 A 29 C 30 B 31 A 32 D 33 C 34 B 35 B 36 C 37 D 38 C 39 C 40 A 41 D 42 A 43 A 44 D 45 D 46 B 47 C 48 C 49 A 50 B 51 A 52 B 53 C 54 B 55 C 56 A 57 B 58 D",
+  "pendientes": [
+    36
+  ],
+  "compartidas": {
+    "4": "2018-6",
+    "8": "2018-8",
+    "11": "2018-10",
+    "13": "2017-4",
+    "14": "2018-12",
+    "15": "2017-6",
+    "16": "2018-16",
+    "17": "2018-18",
+    "20": "2018-20",
+    "21": "2017-7",
+    "27": "2017-18",
+    "32": "2018-32",
+    "42": "2017-43",
+    "43": "2017-45",
+    "47": "2018-47",
+    "53": "2018-53"
+  },
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Cuál de las siguientes decisiones responde a las orientaciones del enfoque ecológico funcional promovidas por el Mineduc?",
+      "opts": [
+        "Eliminar objetivos de aprendizaje, teniendo en cuenta las expectativas e intereses del entorno escolar frente a las posibilidades de aprendizaje y progresos de los estudiantes.",
+        "Incorporar objetivos de aprendizaje que permitan a los estudiantes integrarse a los distintos procesos sociales y económicos de los lugares en donde se desenvuelven cotidianamente.",
+        "Seleccionar objetivos de aprendizaje transversales, priorizando la dimensión afectiva y sociocultural de base, con la finalidad de cumplir con las demandas del contexto más cercano al estudiante.",
+        "Priorizar objetivos de aprendizaje, organizándolos por medio de progresiones de aprendizaje en espiral que respondan a las necesidades de los estudiantes para desenvolverse de manera independiente."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 2,
+      "q": "Lea la siguiente situación: El equipo de aula del 2° Básico de un establecimiento con PIE desea realizar una serie de actividades circunscritas en el modelo biopsicosocial para brindar mayores oportunidades de aprendizaje a todas y todos sus estudiantes, especialmente a aquellos con mayores necesidades educativas. Para ello, selec- cionan rutinas centradas en la resolución de problemas, en las que se fomenta la autorregulación y se considera la mayor cantidad posible de contextos de participación, exploración y descubrimiento, así como el uso oportuno y eficiente de recursos. ¿Cuál de las siguientes estrategias pedagógicas responde a la situación descrita?",
+      "opts": [
+        "Juego centralizador.",
+        "Experiencias educativas de transición.",
+        "Circuitos comunitarios de aprendizaje.",
+        "Modelado o aprendizaje observacional."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 3,
+      "q": "Lea la siguiente situación: Pedro, estudiante de 3° Básico, presenta desafíos en las áreas de lectura y escritura, los cuales persisten desde el inicio de su escolaridad: tiene dificultades para comprender lo que él escribe y sus tareas o evaluaciones son ininteligibles tanto para sus padres como para sus profesores. Habitualmente requiere de mucho más tiempo que sus pares para realizar lectura independiente, a pesar de no presentar dificultades comprensivas con textos que no sean los suyos. Pese a sus desafíos, Pedro es uno de los estudiantes más queridos del curso y su pasatiempo favorito es grabar en un antiguo celular entrevistas de todos sus compañeros y profesores, ya que dice querer ser un youtuber destacado y el mejor periodista del internet del futuro. Desde la perspectiva de la neurodiversidad, ¿cuál de las siguientes estrategias es pertinente para apoyar al estudiante?",
+      "opts": [
+        "Solicitar su incorporación al taller de escritura y caligrafía y reemplazar la lectura independiente por lectura compartida.",
+        "Entregar un resumen escrito con la información que se va a enseñar en clases e incorporar lecturas en duplas de compañeros.",
+        "Incluir en sus actividades el uso de la tecnología: escribir en un recurso digital (tablet, computador) e incorporar audiolibros.",
+        "Asignar más tiempo para la escritura independiente y recibir apoyo de educadora diferencial frente a la lectura y evaluaciones extensas."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 5,
+      "q": "Según las orientaciones de las Bases Curriculares de Educación Parvularia, ¿cuál de los siguientes núcleos debe ser abordado de manera transversal?",
+      "opts": [
+        "Lenguaje verbal.",
+        "Pensamiento matemático.",
+        "Corporalidad y movimiento.",
+        "Comprensión del entorno sociocultural."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 6,
+      "q": "Lea la siguiente situación: A un Segundo Nivel de Transición de una escuela con PIE, asisten estudiantes de distintas nacionalidades. Durante parte de su rutina diaria, ellos interpretan diversas canciones y juegos musicales, utilizando diferentes recursos presentes en el aula. Para incorporar las diferentes culturas de los estudiantes a esta actividad, la educadora ha trabajado en conjunto con algunos apoderados para dar a conocer canciones, cuentos y juegos infantiles populares de los distintos países natales. ¿Qué principio de la educación parvularia orienta las acciones pedagógicas de la educadora?",
+      "opts": [
+        "Principio del juego.",
+        "Principio de unidad.",
+        "Principio de singularidad.",
+        "Principio de potenciación."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 7,
+      "q": "Lea la siguiente situación: En el Primer Nivel de Transición de una escuela rural, la educadora trabaja el objetivo de aprendizaje: “Establecer relaciones de semejanzas y diferencias de animales y plantas, a partir de algunas carac- terísticas (tamaño, color, textura y morfología)”. Con el propósito de entregar a las y los estudiantes múltiples medios de participación, y respondiendo al principio de significado de las bases curriculares de la educación parvularia, la educadora los invita a salir al patio a identificar especies que se encuentran en el entorno de la escuela. De acuerdo con la situación presentada, ¿cuál es el aporte del principio de significado a la actividad planificada?",
+      "opts": [
+        "Considera los conocimientos y experiencias previas de las y los estudiantes, vinculando los aprendizajes con la vida cotidiana.",
+        "Considera las distintas necesidades e intereses de las y los estudiantes, tomando en cuenta las distintas formas y ritmos de aprendizaje.",
+        "Considera a las y los estudiantes como protagonistas de sus aprendizajes, proporcionándoles ambientes lúdicos y de pensamiento científico.",
+        "Considera las distintas experiencias de las y los estudiantes, permitiendo la construcción de los aprendizajes desde un enfoque transdisciplinar."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 9,
+      "q": "Lea la siguiente situación: En el 1° Básico de una escuela con PIE, dos de sus estudiantes, Carla y Benjamín, presentan déficit atencional, por lo cual requieren apoyos al seguir las rutinas y finalizar sus tareas. En su clase, la educadora de la asignatura de Historia, Geografía y Ciencias Sociales ha planificado una actividad en la que los estudiantes deben mencionar algunas de sus actividades diarias, contestando a preguntas en torno asu responsabilidad y actitud en el desarrollo de esas tareas. Esta actividad atiende al OA13, “Mostrar actitudes y realizar acciones concretas en su entorno cercano (familia, escuela y comunidad) que reflejen: la responsabilidad” y aborda el desafío presentado por los estudiantes al tomar conciencia y autoevaluar su propio rol en las acciones propias del hogar y la escuela, en el desarrollo y finalización de estas. De acuerdo con las orientaciones de las Bases Curriculares de Educación Básica, ¿qué dimensión de los objetivos de aprendizaje transversales se implementa en el caso presentado?",
+      "opts": [
+        "Dimensión física.",
+        "Dimensión afectiva.",
+        "Dimensión cognitiva.",
+        "Dimensión proactividad y trabajo."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 10,
+      "q": "Lea la siguiente situación: En el Primer Nivel de Transición de una escuela especial de lenguaje, la educadora mantiene la siguiente conversación con sus estudiantes que tienen entre tres y cuatro años: Profesora: ¿Les gustó el cuento? Estudiantes: Sí... Profesora: ¿Qué le pasaba a la tortuga? Andrés: Un tortuga y el liebe corre... eh descue ganó Profesora: Entonces la tortuga le ganó a la liebre, ¿cómo? Andrés: Un totuga camino lento eh ganó. ¿En cuál de las siguientes dimensiones del lenguaje Andrés presenta un mayor desafío respecto del nivel de desarrollo esperado para su edad?",
+      "opts": [
+        "Semántico.",
+        "Fonológico.",
+        "Pragmático.",
+        "Morfosintáctico."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 12,
+      "q": "Lea la siguiente situación: Francisca es una estudiante con NEE que asiste al 3° Básico de una escuela con PIE. A pesar del trabajo realizado por el equipo en diversificar las estrategias implementadas en el aula, se ha observado que la estudiante experimenta importantes desafíos para el logro de los objetivos de aprendizaje propuestos para su nivel. A partir de ello, se ha realizado una evaluación diagnóstica individual de la estudiante. Según las orientaciones del Decreto N°83, ¿qué opción indica la acción que debe realizar el equipo de aula después de la evaluación diagnóstica, en el caso presentado?",
+      "opts": [
+        "Identificar el estilo y ritmo de aprendizaje de la estudiante para definir el tipo de apoyo que requiere.",
+        "Definir los objetivos de aprendizaje y contenidos que se eliminarán del plan de trabajo con la estudiante.",
+        "Definir los tipos de adecuaciones curriculares que requiere la estudiante para favorecer su acceso al currículum.",
+        "Registrar el plan de adecuaciones curriculares para la estudiante, señalando las estrategias que se implementarán."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 18,
+      "q": "Considerando la elaboración del Plan de Apoyo Individual, ¿cuál de los siguientes procedimientos es el más adecuado para determinar las necesidades de apoyo de un estudiante?",
+      "opts": [
+        "Entrevistas.",
+        "Estudio de caso.",
+        "Pautas de cotejo.",
+        "Registro anecdótico."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 19,
+      "q": "Según las orientaciones del Decreto N°1.300/02, ¿cuál de las siguientes alternativas corresponde a una modalidad de atención a estudiantes con TEL en escuela de lenguaje?",
+      "opts": [
+        "Implementar el plan de estudio de desarrollo lingúístico en el aula con la educadora especialista y el fonoaudiólogo.",
+        "Llevar a cabo, por parte del fonoaudiólogo, la implementación efectiva de las planificaciones del aula elaboradas.",
+        "Realizar el apoyo en aula de recursos con el profesor especialista junto a grupos conformados por cinco estudiantes.",
+        "Trabajar colaborativamente entre el profesor especialista y el fonoaudiólogo en la implementación de la planificación del curso."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 22,
+      "q": "¿Cuál de las siguientes actividades es apropiada para fortalecer la función interaccional del componente pragmático?",
+      "opts": [
+        "Interpretar los personajes de un cuento y luego explicar a los compañeros la razón de por qué eligieron ese cuento.",
+        "Escuchar un cuento sobre las relaciones interpersonales para luego anunciar a sus pares la moraleja asociada a la historia.",
+        "Clasificar en tarjetas de imágenes, que contienen situaciones que ocurren en el aula diariamente, aquellas que están bien o mal.",
+        "Representar a un entrevistador y su entrevistado en un juego de roles improvisado a partir de un tema entregado por la educadora."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 23,
+      "q": "De acuerdo con el enfoque cognitivo, ¿cuál de las siguientes afirmaciones corresponde a un planteamiento sobre el desarrollo del lenguaje?",
+      "opts": [
+        "Postula que el desarrollo del lenguaje necesita de un cierto nivel de desarrollo de otras dimensiones que permiten su expresión.",
+        "Considera que el desarrollo del lenguaje se construye a través de las interacciones que se generan entre el individuo y su entorno.",
+        "Propone que el motor del lenguaje infantil se encuentra en la imitación de modelos lingúísticos y refuerzos que entregan los adultos.",
+        "Plantea que el desarrollo del lenguaje se produce gracias a la existencia de estructuras innatas que predisponen a los estímulos lingúísticos."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 24,
+      "q": "Lea la siguiente situación: Juanita es una estudiante de 2° Básico que presenta TEL. El equipo de aula ha detectado que la estudiante presenta desafíos en tareas de razonamiento lógico, que implican el almacenaje y procesamiento de información, por tanto, se han planificado actividades que le permitan estimular la habilidad psicolinguística de asociación auditiva. ¿Cuál de las siguientes experiencias de aprendizaje es pertinente para alcanzar el objetivo propuesto por el equipo de aula?",
+      "opts": [
+        "Contar cuentos junto a sus compañeros.",
+        "Escuchar y discriminar absurdos verbales.",
+        "Escuchar y comprender analogías verbales.",
+        "Descubrir conceptos a partir de adivinanzas."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 25,
+      "q": "Lea la siguiente situación: Algunos de los estudiantes del 1° Básico de una escuela con PIE presentan los siguientes desafíos a nivel pragmático: Valentina no logra mantener el tópico de la conversación, lo cual afecta las interacciones con sus pares quienes terminan confundidos. María se muestra tímida al momento de expresar lo que quiere, lo cual afecta sus posibilidades de comunicar necesidades, tales como ir al baño o plantear dudas. Carolina presenta desafíos, tanto al momento de exponer sus ideas en contextos lúdicos como en situaciones en las que se inventan diferentes juegos y sus reglas. Camilo no logra expresar sus sentimientos, deseos o gustos, por lo que en ocasiones sus pares ter- minan quedándose con los objetos con los que él quiere jugar. ¿Cuál de los estudiantes presenta dificultades en la función personal del lenguaje?",
+      "opts": [
+        "María.",
+        "Camilo.",
+        "Carolina.",
+        "Valentina."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 26,
+      "q": "Lea la siguiente situación: Emilia, de tres años y medio, es evaluada por el fonoaudiólogo de una escuela especial de lenguaje como parte del proceso de evaluación diagnóstica. Uno de los test aplicados por el profesional arroja el siguiente resultado: se observan 57 procesos de simplificación fonológica, encontrándose en riesgo. En su mayoría, los procesos son de estructura silábica y asimilación. ¿A cuál de los siguientes test fonoaudiológicos corresponde el resultado presentado anteriormente?",
+      "opts": [
+        "Test para la comprensión auditiva del lenguaje (TECAL).",
+        "Test para evaluar procesos de simplificación fonológica (TEPROSIF-R).",
+        "Screening Test of Spanish Grammar sub prueba expresiva.",
+        "Screening Test of Spanish Grammar sub prueba comprensiva."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 28,
+      "q": "Lea la siguiente situación: La fonoaudióloga de una escuela con PIE se encuentra revisando las derivaciones realizadas por las educadoras de párvulos y de diferencial. Observa los siguientes antecedentes: Daniela requiere de apoyos para mejorar la producción de fonemas, pues realiza abundantes pro- cesos de simplificación. Álvaro requiere de apoyos para mejorar sus estructuras morfosintácticas, pues presenta alteraciones significativas en el discurso. Gabriela presenta desafíos para articular correctamente el fonema /r/, pues lo sustituye aisladamente y en el interior de la palabra. Remigio manifiesta un habla entrecortada y repetición de algunas sílabas y sonidos, además de de- safíos en la imitación de movimientos. Según las orientaciones del DSM-5, ¿cuál de los siguientes estudiantes cumple con los criterios asociados aun TEL?",
+      "opts": [
+        "Álvaro.",
+        "Remigio.",
+        "Daniela.",
+        "Gabriela."
+      ],
+      "answer": "A",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 29,
+      "q": "Lea la siguiente situación: Clara es una estudiante de Segundo Nivel de Transición con TEL mixto, que asiste a una escuela especial de lenguaje. Al inicio del año escolar, el equipo de aula le realizó diversas evaluaciones para definir el plan individual de la estudiante y en la actualidad requieren conocer los avances que ha presentado en relación con los objetivos propuestos a comienzos de año. ¿Cuál de los siguientes procedimientos de evaluación es el más apropiado para el caso mencionado?",
+      "opts": [
+        "Entrevista con la familia sobre los avances observados en el hogar.",
+        "Implementación de un estudio de caso con apoyo de distintos profesionales.",
+        "Observación y registro en situaciones de juego espontáneo o dirigido por un adulto.",
+        "Implementación de una prueba estandarizada sobre los objetivos de la educación parvularia."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 30,
+      "q": "Lea la siguiente situación: Esteban, estudiante de 2° Básico que presenta TEL mixto, acaba de ingresar a una escuela con PIE. Desde su escuela anterior se informa que, pese a las medidas de acompañamiento tomadas, ha manifestado escasos avances en las áreas abordadas, por lo cual, en el contexto de la evaluación inicial de ingreso, el equipo de aula ha decidido realizar un estudio de caso con la familia y con todos los profesionales que participan en su proceso de aprendizaje, con el fin de recabar toda la información relevante en torno a sus necesidades educativas especiales y de esta forma fundamentar las decisiones respecto de los apoyos que requiere para progresar en sus estudios. ¿Cuál de las siguientes actividades curriculares no lectivas es pertinente realizar a partir de la infor- mación recogida en el estudio de caso?",
+      "opts": [
+        "Gestión y comunicación fluida con la familia.",
+        "Construcción de un Plan de Apoyo Individual.",
+        "Producción de informes de avances semestrales.",
+        "Elaboración de una adaptación curricular de acceso."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 31,
+      "q": "Lea la siguiente situación: Agustín es un estudiante de cuatro años que está siendo evaluado para su ingreso a una escuela especial de lenguaje. Al completar la anamnesis, la mamá de Agustín le comenta al educador que en la casa todos los hermanos del estudiante y la familia del papá se han demorado en aprender a leer. Asimismo, señala que Agustín tenía dificultades para hacer las tareas en su otro jardín y que para ella es difícil apoyarlo porque no finalizó su escolaridad, por lo cual a veces le cuesta entender cómo realizarlas. En su clase durante los primeros días, Agustín se muestra retraído, solo interactúa con algunos compañeros, aquellos que asistían junto con él al jardín anterior. ¿En cuál de los siguientes ámbitos requiere apoyo el estudiante?",
+      "opts": [
+        "Familiar.",
+        "Cognitivo.",
+        "Individual.",
+        "Emocional."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 33,
+      "q": "De acuerdo con el Decreto N°1.300/02, ¿cómo se distribuye el trabajo del plan específico de estudio que realiza la fonoaudióloga en la escuela de lenguaje?",
+      "opts": [
+        "En sesiones individuales, con una duración de 30 minutos, dos veces a la semana.",
+        "En sesiones individuales o grupales de 30 minutos de duración, una vez a la semana.",
+        "En sesiones individuales o en grupos de hasta 3 niños y/o niñas con una duración de 30 minutos.",
+        "En sesiones grupales de 1 hora con hasta 3 niños y/o niñas, en conjunto con la educadora direferencial."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 34,
+      "q": "Según el Decreto N°1300/02, ¿cómo se definen los apoyos pedagógicos para los estudiantes con TEL?",
+      "opts": [
+        "El educador especialista recibe las orientaciones y requerimientos de la evaluación fonoaudiológica; conforme al diagnóstico realiza un plan de apoyo y adaptaciones curriculares.",
+        "El educador especialista aplica pruebas que complementan las evaluaciones fonoaudiológicas y definen en conjunto un plan de apoyo para el progreso del estudiante en sus aprendizajes.",
+        "El educador especialista realiza un plan individual de apoyo conforme a las orientaciones de las bases curriculares y los requerimientos que presente el estudiante durante el proceso educativo.",
+        "El educador especialista realiza una evaluación psicopedagógica que complementa la evaluación fonoaudiológica; conforme a esos resultados, el educador especialista define los requerimientos de apoyo individual y apoyos en aula."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 35,
+      "q": "Lea la siguiente situación: Al Primer Nivel de Transición de una escuela con PIE asiste Carlos, quien presenta TEL mixto. Su educadora ha observado que manifiesta desafíos para iniciar y mantener conversaciones, a las cuales responde con frases cortas y, generalmente, poco congruentes. En instancias de juego libre, a menudo llora cuando sus compañeros toman los juguetes disponibles que le interesan, no solicita los útiles de aseo cuando los necesita y, usualmente, no avisa cuando quiere ir al baño o tiene hambre. Su fonoaudióloga aprecia en él un vocabulario reducido para su edad y que presenta dificultades comprensivas. Según el caso presentado, ¿qué apoyo es el más pertinente para ser implementado con el estudiante?",
+      "opts": [
+        "Trabajar la construcción de oraciones, ampliando progresivamente su extensión.",
+        "Trabajar el ámbito pragmático, abordando y desarrollando las funciones del lenguaje.",
+        "Trabajar morfología, usando adecuadamente la concordancia de género y número en oraciones.",
+        "Trabajar conciencia fonológica, eliminando gradualmente procesos de simplificación."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 37,
+      "q": "Lea la siguiente situación: Jacinta, estudiante que presenta un TEL expresivo, asiste a Segundo Nivel de Transición en una escuela de lenguaje. A partir de los enunciados emitidos por la estudiante, tanto el educador como la fonoaudióloga, identifican que presenta procesos fonológicos de simplificación, pues asimila algunos fonemas, por ejemplo, dice [nuna] en vez de [luna]. ¿Cuál de las siguientes actividades es apropiada para trabajar los procesos de asimilación presentados por la estudiante?",
+      "opts": [
+        "Agrupar imágenes que contengan en su nombre el mismo sonido final.",
+        "Separar autónomamente las sílabas de una palabra utilizando las palmas.",
+        "Marcar las palabras más largas a partir de un grupo de palabras presentadas.",
+        "Diferenciar imágenes que contengan en su nombre un solo fonema de diferencia."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 38,
+      "q": "Lea la siguiente situación: Al Segundo Nivel de Transición de una escuela con PIE asiste Andrés, estudiante con TEL mixto. Parte del trabajo desarrollado con él se ha enfocado en el aumento de vocabulario, lo que le ha permitido manejar diversas categorías semánticas básicas, tales como animales, vestuario, alimentos, entre otras. Sin embargo, al momento de utilizar estas palabras, confunde aquellas que corresponden a la misma categoría, por ejemplo, en vez de decir “cuchara” dice “tenedor”. ¿Cuál de las siguientes actividades permite apoyar los requerimientos presentados por Andrés?",
+      "opts": [
+        "Escuchar una serie de oraciones desorganizadas dadas por la profesora y expresarlas de forma correcta.",
+        "Jugar al memorice, agrupando en pares las imágenes que suenan igual y mencionar el nombre de cada una ellas.",
+        "Responder a preguntas tales como: ¿qué utilizo para comer?, ¿qué me sirve como abrigo?, entre otras, con apoyo de imágenes.",
+        "Describir imágenes de situaciones cotidianas, respondiendo a preguntas tales como: ¿qué ves?, ¿qué hacen los personajes?, entre otras."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 39,
+      "q": "Lea la siguiente situación: El 1° Básico de una escuela con PIE está compuesto por 35 estudiantes. Se caracterizan por disfrutar de juegos y actividades con material concreto, disfrutan de la lectura y de escuchar audiolibros, aunque, pese al goce que les producen las narraciones, sus evaluaciones en comprensión lectora han arrojado bajos resultados. El equipo PIE, a partir de registros de observación, ha detectado que presentan difi- cultades de acceso al léxico, en especial tres estudiantes con TEL, por lo cual ha decidido realizar todos los días actividades al inicio y cierre de la jornada que apoyen el incremento de su vocabulario. ¿Cuál de las siguientes actividades es pertinente para trabajar con los estudiantes?",
+      "opts": [
+        "El juego del veo-veo: los estudiantes deben adivinar palabras, por ejemplo: “comienza con la letra r y terminen con la letra n, es pequeño y come queso: “ratón”.”",
+        "Jugar a la pesca: se le entrega a cada estudiante una caña con la que debe atrapar una serie de peces con imán, cada pez tiene una sílaba y al sacar uno, debe decir palabras que comiencen con esa sílaba.",
+        "Jugar a la caja de las sorpresas: el estudiante saca un objeto de una caja con diversos elementos, por ejemplo: telescopio, lupa, etc, lo describe y en conjunto con sus compañeros buscan el nombre de la palabra, hablando de su función o signos linguísticos.",
+        "Juego de secuencias de palabras: el estudiante escucha al comienzo palabras cortas que van aumentando a medida que va mejorando su retención de términos (el número de estímulos va de 2 a palabras). Ejemplos: perro, caracol, etc."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 40,
+      "q": "Lea la siguiente situación: Una educadora diferencial se encuentra trabajando en el aula de recursos con dos estudiantes de 1° Básico que presentan diagnóstico de TEL. La actividad planificada procura desarrollar el componente morfosintáctico de la siguiente forma: de una caja que contiene diferentes elementos, los estudiantes van sacándolos uno a uno, al mismo tiempo que realizan oraciones a partir del objeto extraído. ¿Cuál de los siguientes objetivos se trabaja a través de la actividad descrita?",
+      "opts": [
+        "Expresar estructuras oracionales de modo oral.",
+        "Expandir oraciones complejas, añadiendo elementos a estas.",
+        "Reformular los elementos de frases dadas, respetando su estructura.",
+        "Usar pronombres, respetando la concordancia con el resto de la frase."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 41,
+      "q": "Lea la siguiente situación: El equipo de aula de un Segundo Nivel de Transición de una escuela especial de lenguaje ha identificado que algunos estudiantes del nivel presentan dificultades para adaptar su discurso en función de distintos interlocutores, especialmente cuando se comunican con sus pares, quienes en ocasiones no logran comprender lo que les desean expresar. Esta situación se produce en diversos contextos, tanto dentro del aula como durante los recreos. ¿Cuál de las siguientes actividades es la más adecuada para abordar la necesidad identificada por el equipo de aula?",
+      "opts": [
+        "Se les entregan distintos enunciados para diferentes contextos comunicativos, los cuales deben reproducir como una respuesta imitativa.",
+        "Se les solicita presentar a sus compañeros su juguete favorito y posteriormente responder preguntas presentadas previamente.",
+        "Se les muestran imágenes en las que se aprecian diversas emociones y los estudiantes deben identificar cómo se siente el niño en cada una de ellas.",
+        "Seles distribuyen diversos elementos en la sala; en parejas, cada estudiante debe dar indicaciones, sin nombrar el elemento, para que su compañero lo descubra."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 44,
+      "q": "Lea la siguiente situación: La docente de 1° Básico de un establecimiento con PIE ha planificado la creación de un cuento con sus estudiantes entre los cuales se encuentran dos que presentan TEL. Durante la actividad, cada niño irá agregando nueva información a lo contado anteriormente: Profesora: Había una vez un ratón que salió a jugar y se encontró... Estudiante 1: Un gran pedazo de queso. Profesora: Ah, ¿de queso?... había una vez un ratón que salió a jugar y se encontró un gran pedazo de queso... Estudiante 2: pero no se lo pudo comer porque... Profesora: Había una vez un ratón que salió a jugar y se encontró un gran pedazo de queso, pero no se lo pudo comer porque estaba... Estudiante 3: Cerca de un gato gordo y peludo.... ¿Cuál de las siguientes opciones explica por qué la actividad anteriormente descrita favorece el desarrollo morfosintáctico de los estudiantes?",
+      "opts": [
+        "Permite estabilizar la estructura de la oración creada.",
+        "Posibilita el uso de preguntas con las partículas apropiadas.",
+        "Otorga un modelo de imitación de frases para repetir en seguida.",
+        "Permite expandir la oración y recibir modelos de conectores apropiados."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 45,
+      "q": "Lea la siguiente situación: Romina, estudiante con TEL que asiste al 2° Básico de una escuela con PIE, se frustra habitualmente en las actividades de lectura que se organizan en su curso. Su educadora lo aduce al ejercicio de comparación que ha establecido con sus pares, quienes a diferencia suya en su mayoría ya poseen una lectura fluida, mientras que ella se encuentra recién comenzando el proceso lector. El equipo de aula ha decidido incorporar a sus planificaciones de lectura actividades de metacognición, con el fin de que la estudiante comprenda su proceso de acercamiento a la lectura. ¿Cuál de las siguientes actividades es pertinente para lograr el objetivo planteado por el equipo de aula?",
+      "opts": [
+        "La educadora le entregará un cuento a cada estudiante, lo leerán de manera individual y completarán una ficha de la lectura señalando los personajes principales y secundarios, acontecimientos y desenlace de la historia.",
+        "La educadora les leerá un cuento breve y simple al comienzo de la actividad, luego al finalizar la lectura les preguntará sobre los sucesos más relevantes y les solicitará que realicen un dibujo sobre el nudo o desarrollo.",
+        "La educadora le entregará un set de láminas a cada estudiante para que arme un cuento de su interés, lo relate a sus compañeros y conteste preguntas literales sobre los diferentes aconteci- mientos sucedidos en la narración.",
+        "La educadora le entregará un cuento a cada estudiante, este lo leerá de manera individual y luego completará una pauta respondiendo para qué le sirvió y qué habilidades del pensamiento utilizó para comprender el cuento leído."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 46,
+      "q": "Lea la siguiente situación: A un 2° Básico de un establecimiento con PIE asiste Claudio, quien presenta TEL mixto. El equipo de aula ha definido apoyar al estudiante con una estrategia que le permita hacerse entender de manera eficiente en su entorno escolar, pues ha observado que tanto los profesores como los compañeros no logran comprenderlo, lo cual acaba generando en Claudio conductas de frustración y/o aislamiento social. ¿Cuál de las siguientes estrategias de apoyo en el aula es la más pertinente para abordar el desafío del estudiante?",
+      "opts": [
+        "Designar a un compañero que actúe como tutor y lo ayude a comunicarse e interactuar con los adultos o pares.",
+        "Disponer de un sistema de comunicación alternativa para apoyar la intención comunicativa del estudiante.",
+        "Instruir al estudiante para que apoye el mensaje oral que quiere transmitir con información escrita en frases simples.",
+        "Generar un espacio acogedor en el aula donde el estudiante pueda sentirse contenido frente a situaciones que le provoquen frustración."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 48,
+      "q": "Lea la siguiente situación: Joaquín, un estudiante con TEL que cursa Segundo Nivel de Transición, manifiesta el siguiente comportamiento al interior de su sala de clases: Realiza rutina diaria en el contexto escolar con apoyo de su educadora. No logra seguir la secuencia de sacar material del mueble, jugar y luego ordenar. Omite pasos en tareas que presentan etapas o secuencias indicadas previamente. ¿Qué estrategia es favorable para lograr la adaptación del estudiante a rutinas de trabajo?",
+      "opts": [
+        "Asignar un tutor sombra que se encargue por un periodo de modelar acciones y rutinas de trabajo, hasta que el estudiante las incorpore y las pueda realizar de manera autónoma.",
+        "Incorporar un cronómetro o señal auditiva que indique al estudiante que debe realizar respectivas tareas asociadas a la rutina de clase o dejar de realizar algunas que no responden a ella.",
+        "Otorgar apoyos verbales y visuales individuales, por ejemplo: horarios, normas de clase usando tarjetas de referencia, normas de las zonas de recreo y sala, que permitan apoyar la comprensión de la rutina.",
+        "Planear actividades en las que pueda poner en práctica comportamientos o acciones apropiados en diferentes momentos de la rutina, realice juegos de roles o simule situaciones que le permitan identificar pautas de comportamiento."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 49,
+      "q": "Lea la siguiente situación: En el Primer Nivel de Transición de una escuela especial de lenguaje se encuentran trabajando en el núcleo de convivencia y ciudadanía, específicamente el respeto de normas y acuerdos. En el curso hay algunos estudiantes que presentan desafíos para seguir algunas de las normas de convivencia que se han establecido de común acuerdo entre los diferentes miembros de la comunidad educativa. Según las orientaciones de las Bases Curriculares de Educación Parvularia, ¿cuál de las siguientes estrategias es más pertinente para abordar los desafíos presentados por los estudiantes?",
+      "opts": [
+        "Propiciar juegos colaborativos, para luego reflexionar sobre las actitudes que facilitaron o dificultaron el logro del juego.",
+        "Escribir con la profesora las normas de convivencia establecidas en sala y discutirlas en conjunto al iniciar cada jornada de clases.",
+        "Organizar juegos de roles, en los que algunos estudiantes imiten a sus compañeros y luego comenten cómo se sienten ante esas actitudes.",
+        "Dialogar con los estudiantes que presentan mayores desafíos y sus familias acerca de los motivos de las conductas que vulneran la sana convivencia."
+      ],
+      "answer": "A",
+      "area": "Convivencia y apoyo socioemocional"
+    },
+    {
+      "n": 50,
+      "q": "Lea la siguiente situación: En una escuela con PIE, los estudiantes de 1° Básico están trabajando el OA “Contar números del 0 al 100 de len1, de 2en2, de 5en 5 y de 10 en 10, hacia adelante y hacia atrás, empezando por cualquier número menor que 100”. Tomás, uno de sus estudiantes con TEL, aún manifiesta desafíos en tareas que son lingúísticamente demandantes, como la de contar de 1 en 1 llegar al 100, evidenciando dificultades para evocar los números a partir de su nombre. ¿Cuál de las siguientes adecuaciones curriculares es más apropiada para dar respuesta a las necesidades del estudiante?",
+      "opts": [
+        "Adaptación de acceso en la organización del tiempo, otorgando mayor tiempo para las respuestas.",
+        "Adaptación de acceso en la forma de respuesta, a través del uso de diversos recursos gráficos o concretos.",
+        "Adaptación en la graduación de las actividades, definiendo metas alcanzables como graficar los numerales.",
+        "Adaptación curricular de acceso en el entorno, a través de la eliminación de distractores visuales en el aula."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 51,
+      "q": "Lea la siguiente situación: Al 2° Básico de un establecimiento con PIE asiste Isabel, estudiante con TEL mixto, quien, a pesar de las estrategias diversificadas implementadas por el equipo de aula, aún presenta importantes desafíos en lectura. Actualmente, la estudiante lee algunas palabras bisilábicas y trisilábicas con apoyo del educador, pero no comprende lo que lee. El educador señala que Isabel manifiesta poco interés por la lectura y se frustra al no poder entender como sus compañeros. ¿Cuál de las siguientes adecuaciones curriculares es más pertinente para dar respuesta a los desafíos de Isabel y fomentar su participación?",
+      "opts": [
+        "Adaptar previamente las lecturas por trabajar, incorporando pictogramas a los textos entregados a la estudiante.",
+        "Adecuar el tiempo para realizar las actividades de lectura, entregando más tiempo a la estudiante para su desarrollo.",
+        "Reorganizar el entorno, permitiendo que la estudiante pueda acceder libremente a distintos libros para revisarlos cuando ella lo desee.",
+        "Establecer la ayuda de un profesional que la apoye permanentemente durante las actividades de lectura hasta que logre realizarlas autónomamente."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 52,
+      "q": "Lea la siguiente situación: A un Segundo Nivel de Transición de una escuela con PIE asiste Carolina, quien presenta TEL. La estudiante manifiesta una lectura silábica e imprecisa y, al momento de leer, confunde fonemas y/o se salta palabras, lo que dificulta su comprensión lectora. A pesar de las estrategias diversificadas implementadas por el equipo de aula, la estudiante sigue requiriendo apoyos para acceder a los objetivos de aprendizaje de su nivel. ¿Cuál de las siguientes adecuaciones curriculares es más apropiada para dar respuestas a las necesidades de la estudiante?",
+      "opts": [
+        "Organizar y destinar más tiempo al desarrollo de actividades lectoras de textos simples y breves adecuados a su edad.",
+        "Graduar el nivel de complejidad de las actividades, definiendo metas alcanzables como fortalecer la conciencia fonológica.",
+        "Eliminar ciertos contenidos del currículum vigente dando prioridad a aquellos que permiten el desarrollo de la lectura.",
+        "Organizar la sala de clases de tal manera que no existan distractores que afecten la comprensión del estudiante al momento de leer."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 54,
+      "q": "Lea la siguiente situación: El equipo de aula de un 2° Básico en un establecimiento con PIE ha detectado, a través de diferentes evaluaciones, que algunos de sus estudiantes entre ellos tres que presentan TEL han manifestado desafíos en tareas que requieren un tiempo prolongado de atención, y les demandan la lectura de textos simples de baja extensión y la escritura de frases completas. Debido a esto, el equipo ha deter- minado flexibilizar las prácticas de evaluación dentro del aula, con el fin de diversificar las respuestas educativas en función de las necesidades educativas de los estudiantes. ¿Cuál de los siguientes procedimientos es pertinente para atender a las diferencias individuales y diversificar la evaluación de los estudiantes?",
+      "opts": [
+        "Organizar y mantener un ambiente de aula estructurado, ordenado y predecible, pero flexible y que dé cabida a la espontaneidad.",
+        "Incluir y combinar variadas modalidades de actividades, es decir, considerar tanto ejercicios prácticos como escritos en lo planeado.",
+        "Priorizar aquellos objetivos que aumenten tanto la autonomía personal como las habilidades sociales y comunicativas del estudiante.",
+        "Asignar y establecer tareas o funciones que le permitan al estudiante captar la atención y aprovechar al máximo la libertad de movimiento en el aula."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 55,
+      "q": "Considerando el apoyo a la dimensión afectiva de las y los estudiantes, ¿cuál de las siguientes orientaciones responde al principio “múltiples formas de compromiso”?",
+      "opts": [
+        "Ofrecer alternativas de información visual y auditiva; uso de símbolos y claves; activar conocimientos previos e individuales de los estudiantes.",
+        "Ilustrar el contenido a través de diferentes medios; crear formas personalizadas de presentar la información y ayudar a destacar las ideas propias.",
+        "Optimizar elecciones individuales; promover colaboración; aumentar retroalimentación a la meta y disminuir amenazas o distracciones.",
+        "Variar modos de respuesta e interacciones con pares; usar múltiples medios para la comunicación y desarrollo de estrategias individuales para alcanzar los objetivos."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 56,
+      "q": "Lea la siguiente situación: Juan, estudiante con TEL de 1° Básico en un establecimiento con PIE, presenta bastantes desafíos al momento de iniciar una situación comunicativa. Es retraído y, salvo en situaciones lúdicas, intenta evi- tar la interacción con sus compañeros. El docente de aula ha definido incorporar en su próxima clase una actividad que permita presentar un nuevo contenido, permitiendo la participación de todos sus estudiantes, sobre todo de Juan. ¿Cuál de las siguientes estrategias es pertinente para trabajar con los estudiantes?",
+      "opts": [
+        "Planificar una actividad de juego de rol.",
+        "Organizar secuencias de preguntas intercaladas.",
+        "Adecuar objetivos pertinentes para el estudiante.",
+        "Agregar ilustraciones a la información presentada."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 57,
+      "q": "Lea la siguiente situación: El equipo PIE de una escuela rural ha evidenciado que las familias, al ser citadas para realizar el Plan de Apoyo Individual o durante las primeras reuniones de evaluación de progreso, presentan los siguientes comportamientos: Algunos apoderados manifiestan no querer participar de las entrevistas o reuniones por falta de tiempo, otros muestran su disconformidad porque no comprenden el funcionamiento del PIE. Indican que la educadora del curso les comentó que aplicará otras formas de evaluar y esto es algo que les preocupa. Mencionan que no desean que otros apoderados se enteren de que sus hijos/as son apoyados por el PIE, ya que serán discriminados. El equipo PIE se encuentra preocupado por esta situación, debido a que las familias manifiestan desinterés por asistir y opinar acerca de las decisiones asociadas al Plan de Apoyo Individual (PAI). ¿Cuál de las siguientes estrategias es pertinente para favorecer la participación de las familias en las decisiones relacionadas al Plan de Apoyo Individual (PAI)?",
+      "opts": [
+        "Firmar una carta que comprometa a las familias a participar de entrevistas y reuniones, indicando que si no asisten no podrán seguir recibiendo apoyos de los especialistas del programa.",
+        "Programar sesiones y acciones de sensibilización de la comunidad educativa, padres y estudiantes respecto al valor de la diversidad, las implicancias y el rol de distintos actores en el proceso.",
+        "Al iniciar cada año, informar en una reunión general a las familias que los estudiantes requieren de apoyo familiar para potenciar los procesos de enseñanza y presentar las características del TEL.",
+        "Desarrollar talleres con profesionales especialistas que apoyen a las familias de estudiantes con TEL, ya que la escasa información acerca del trastorno conduce a las familias al distanciamiento o actuar de manera pasiva."
+      ],
+      "answer": "B",
+      "area": "Familia y comunidad"
+    },
+    {
+      "n": 58,
+      "q": "Lea la siguiente situación: A un Primer Nivel de Transición asiste Gastón, estudiante con TEL mixto. Este es el primer año de escolarización del estudiante y ha presentado importantes desafíos para acceder a los aprendizajes del currículum, participar en clases y realizar las rutinas de aula, situación que se manifiesta especialmente en su llegada a clases, cuando generalmente se desorienta y frustra al no poder realizar las actividades al mismo tiempo que sus compañeros. Actualmente, el equipo de aula se encuentra en proceso de confección del Plan de Apoyo Individual (PAI) del estudiante, en el cual se ha definido incorporar adecuaciones en la organización del tiempo y del horario. ¿Cuál de las siguientes estrategias es la más pertinente para incorporar a la familia en las adecuaciones que se realizarán como parte del Plan de Apoyo Individual (PAI)?",
+      "opts": [
+        "Incorporar imágenes para apoyar a Gastón con los pasos que se deben realizar durante la rutina de llegada al colegio.",
+        "Invitar a la sala a un familiar de Gastón para que pueda ayudarlo con las actividades que debe realizar al llegar al colegio.",
+        "Apoyar a la familia para que practique las rutinas del colegio en el hogar, facilitando el proceso de adaptación de Gastón.",
+        "Acordar con la familia la llegada de Gastón antes de que comience la rutina para recibir orientaciones de las tareas de inicio de jornada."
+      ],
+      "answer": "D",
+      "area": "Familia y comunidad"
+    }
+  ]
+}

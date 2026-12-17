@@ -1,0 +1,696 @@
+{
+  "año": 2017,
+  "cuadernillo": "10 INSTRUMENTO EE-TEL(17).pdf",
+  "total_cuadernillo": 58,
+  "clave_oficial": "1 B 2 B 3 A 4 B 5 D 6 D 7 D 8 A 9 B 10 C 11 C 12 B 13 C 14 C 15 D 16 B 17 D 18 D 19 A 20 C 21 C 22 D 23 A 24 A 25 B 26 C 27 C 28 A 29 A 30 C 31 C 32 D 33 B 34 A 35 C 36 C 37 B 38 C 39 B 40 A 41 D 42 D 43 A 44 C 45 A 46 C 47 A 48 A 49 C 50 C 51 A 52 C 53 C 54 C 55 C 56 B 57 B 58 B",
+  "pendientes": [
+    49
+  ],
+  "compartidas": {},
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Cuál de las siguientes acciones de un docente expresa con mayor precisión el enfoque de educación para la diversidad propuesto por el Ministerio de Educación?",
+      "opts": [
+        "Elaborar actividades de aprendizaje basadas en planes específicos que atiendan diferentes tipos de discapacidad.",
+        "Construir actividades para el aprendizaje a partir del currículum, con recursos y apoyos adicionales e individuales.",
+        "Desarrollar prácticas pedagógicas que respeten el principio de igualdad, a través de metodologías y estrategias equivalentes.",
+        "Distribuir a los estudiantes considerando sus niveles de competencia y desempeño logrados en sus aprendizajes."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 2,
+      "q": "Lea la siguiente definición: Necesidad Educativa que corresponde a las “diferentes capacidades, intereses, niveles, ritmos y estilos de aprendizaje que mediatizan el proceso de aprendizaje haciendo que sean únicos e irrepetibles en cada caso” (MINEDUC, 2011). ¿A qué tipo de Necesidad Educativa se refiere la definición anterior?",
+      "opts": [
+        "Común.",
+        "Individual.",
+        "Especial transitoria.",
+        "Especial permanente."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 3,
+      "q": "Lea la siguiente descripción: Es un profesional que forma parte del equipo de aula, trabaja colaborativamente con todos los profesionales de apoyo, aplica la evaluación diagnóstica inicial mediante pruebas con normas de referencia nacional, apoya activamente los procesos de detección y superación de las necesidades educativas especiales. Según el Decreto N° 170, ¿a cuál de los siguientes profesionales se hace referencia en la descripción anterior?",
+      "opts": [
+        "Fonoaudiólogo.",
+        "Profesor de aula.",
+        "Psicopedagogo.",
+        "Profesor de educación especial."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 4,
+      "q": "¿Cuál es la asignación horaria de los apoyos profesionales para NEET que establece el Decreto N° 170 en los establecimientos con PIE?",
+      "opts": [
+        "Mínimo 1 hora semanal de atención fonoaudiológica en sesiones individuales o en grupos de hasta tres estudiantes.",
+        "Mínimo 8 horas pedagógicas semanales de apoyo en sala de clases regular en establecimientos con Jornada Escolar Completa.",
+        "Mínimo 5 horas cronológicas semanales de coordinación para la planificación, evaluación y seguimiento con profesionales de educación regular y apoderados.",
+        "Mínimo 12 horas cronológicas semanales de apoyo de profesionales o recursos humanos especializados en grupos de no más de 5 estudiantes por curso, en establecimientos sin Jornada Escolar Completa."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 5,
+      "q": "¿Cuál de las siguientes opciones contiene uno de los requisitos para el ingreso de estudiantes con TEL a un Programa de Integración Escolar?",
+      "opts": [
+        "Tener un trastorno del habla u orgánico diagnosticado.",
+        "Tener un retraso simple del lenguaje diagnosticado.",
+        "Presentar dificultades en el componente fonológico del lenguaje.",
+        "Presentar una evaluación diagnóstica integral realizada por profesionales competentes."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 6,
+      "q": "Según lo establecido en el Decreto N° 83, ¿cuál es el principal propósito de la información levantada por una evaluación diagnóstica que considera elementos como progreso, estilo y ritmos de aprendizaje de todos los estudiantes?",
+      "opts": [
+        "Identificar los intereses y motivaciones académicas que presentan los estudiantes de todo el curso.",
+        "Aportar datos relevantes sobre los factores que favorecen o dificultan el aprendizaje de un grupo de estudiantes.",
+        "Identificar a los estudiantes que requieran ingresar al PIE y derivar al proceso de evaluación diagnóstica integral.",
+        "Planificar estrategias diversificadas que respondan a las diferencias individuales en el aprendizaje de todos los estudiantes."
+      ],
+      "answer": "D",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 7,
+      "q": "Según el Decreto N° 1300, ¿qué objetivo tiene la evaluación de ingreso de un niño con TEL realizada por el profesor especialista?",
+      "opts": [
+        "Definir el Plan Específico de Estudio.",
+        "Medir la expresión y comprensión del lenguaje.",
+        "Evaluar las dimensiones del lenguaje más afectadas por el TEL.",
+        "Establecer las Necesidades Educativas Especiales derivadas del TEL."
+      ],
+      "answer": "D",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 8,
+      "q": "¿Cuál de las siguientes características corresponde exclusivamente a un TEL de tipo mixto según los criterios diagnósticos del Decreto N° 1300?",
+      "opts": [
+        "Dificultad en la comprensión de órdenes e instrucciones.",
+        "Incapacidad para reproducir los sonidos del habla de acuerdo con su edad.",
+        "Presencia de errores en tiempos verbales y de concordancia entre género y número.",
+        "Dificultad para evocar oraciones de mayor complejidad de acuerdo con el rango etario."
+      ],
+      "answer": "A",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 9,
+      "q": "¿Cuál de las siguientes opciones presenta uno de los criterios que el Decreto N° 1300 considera para el diagnóstico de un TEL expresivo?",
+      "opts": [
+        "Las dificultades del lenguaje expresivo se asocian a problemas de articulación.",
+        "Las dificultades del lenguaje expresivo interfieren en el rendimiento académico.",
+        "Las dificultades del lenguaje expresivo se deben a un inicio tardío del lenguaje oral.",
+        "Las dificultades del lenguaje expresivo se manifiestan en una producción oral precipitada."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 10,
+      "q": "Según el Decreto N° 1300, ¿cuál de las siguientes opciones señala una de las funciones del profesor especialista en una escuela de lenguaje?",
+      "opts": [
+        "Planificar la atención pedagógica basándose en el Plan Específico.",
+        "Orientar a la familia a través de actividades que desarrollen el habla del niño.",
+        "Trabajar colaborativamente con el fonoaudiólogo en la implementación del Plan Específico.",
+        "Atender a los estudiantes individualmente o en pequeños grupos para trabajar lo consignado en el Plan Específico Individual."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 11,
+      "q": "Lea y observe el siguiente registro de TEPROSIF-R:\n\nNombre: Javiera.\nEdad: 5 años.\n\nTabla: Ítems | Registro | Estructura silábica | Asimilación | Sustitución\nAuto | Amto | | | 1\nIndio | Injo | 1 | | 1\nMicro | Miko | 1 | |\nHelicóptero | Helikortero | | 1 |\nCuaderno | Kudemnno | | 1 |\nPlátano | Patano | 1 | |\nPlancha | Pancha | 1 | |\nPantalón | Patalo | 2 | |\nÁrbol | Abol | 1 | |\nGuante | Gate | 1 | |\nCaperucita | Capelucita | | | 1\n\nSegún los resultados del registro de TEPROSIF-R, ¿qué dificultad fonológica se observa con mayor frecuencia en las emisiones de Javiera?",
+      "opts": [
+        "Asimilación vocálica.",
+        "Aspiración de fonema trabante.",
+        "Reducción de grupos consonánticos.",
+        "Sustitución de fonemas líquidos entre sí."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 12,
+      "q": "Lea los siguientes datos:\n\nNombre | Edad | Prueba | Resultado\nVicente | 4 años 7 meses | TEPROSIF-R | 33 pfs x:13; TECAL | 62,9 puntos x:62,9\nAntonio | 5 años 2 meses | TEPROSIF-R | 20 pfs x:8; TECAL | 70 puntos -2ds/x x:84,1\nCarolina | 5 años 8 meses | TEPROSIF-R | 18 pfs x:8; TECAL | 79 puntos -1ds/x x:84,1\nAlejandra | 3 años 10 meses | TEPROSIF-R | 26 pfs x:27; TECAL | 66,3 puntos +2ds/x x:52,3\n\n*ds: Desviación estándar.\n\nSegún los resultados observados, ¿qué estudiante presenta dificultades en la comprensión del lenguaje?",
+      "opts": [
+        "Vicente.",
+        "Antonio.",
+        "Carolina.",
+        "Alejandra."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 13,
+      "q": "Lea la siguiente situación: En una clase de ciencias, un estudiante logra comprender el concepto de cambios de la materia a partir de una actividad en la que experimentó con los distintos estados del agua. No obstante, al pedirle que entregue una definición sobre este concepto, no lo logra. Según la Teoría Evolutiva Psicogenética del Desarrollo de Jean Piaget, ¿en qué etapa del desarrollo se encuentra este estudiante?",
+      "opts": [
+        "Etapa sensoriomotriz.",
+        "Etapa preoperacional.",
+        "Etapa de operaciones concretas.",
+        "Etapa de operaciones formales."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 14,
+      "q": "¿Cuál de las siguientes opciones presenta una característica de la función cognitiva “atención”?",
+      "opts": [
+        "Involucra el tiempo de duración de un estímulo.",
+        "Se encarga de la recepción de un solo estímulo.",
+        "Actúa como filtro de los estímulos más relevantes.",
+        "Permite la organización de la información sensorial."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 15,
+      "q": "Lea la siguiente situación: Camila sufrió un accidente automovilístico. Junto a ella iba su bebé de 8 meses, quien sufrió una lesión en el hemisferio izquierdo del cerebro. Después de la etapa de holofrases, el niño comenzó a presentar problemas en su lenguaje. No obstante, el hemisferio derecho compensó la mayoría de las funciones lingüísticas comprometidas, permitiéndole producir palabras, comprender su significado, realizar asociaciones entre ellas, establecer contacto visual y hacer peticiones. Sin embargo, continuó con dificultad en la construcción de oraciones. ¿Qué área del lenguaje del niño se vio afectada por la lesión en el hemisferio izquierdo de su cerebro antes del año?",
+      "opts": [
+        "Fonológica.",
+        "Semántica.",
+        "Pragmática.",
+        "Morfosintáctica."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 16,
+      "q": "¿Cuál de las siguientes actividades que favorecen el desarrollo de las habilidades psicolingüísticas contribuye principalmente a la comprensión auditiva?",
+      "opts": [
+        "Reproducción de trabalenguas.",
+        "Seguimiento de instrucciones en un juego.",
+        "Nominación de objetos propios de una categoría.",
+        "Completación de palabras a partir de la primera sílaba."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 17,
+      "q": "¿Cuál de los siguientes enunciados presenta uno de los principales planteamientos teóricos de Lev Vygotsky?",
+      "opts": [
+        "El lenguaje es un resultado del desarrollo cognitivo derivado de la inteligencia.",
+        "El lenguaje obedece a un procesamiento lingüístico propio, del cual surgen reglas gramaticales universales.",
+        "El lenguaje se adquiere a partir de la interacción con los diversos estímulos externos existentes.",
+        "El lenguaje es el principal vehículo de interacción social que influye en el desarrollo del pensamiento."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 18,
+      "q": "Lea la siguiente situación: Una niña de cinco años se encuentra jugando con un adulto cuidador que le propone la siguiente actividad: “Arma este puzle, pero recuerda que debes observar muy bien las imágenes y juntar solo aquellas que se parecen en formas y colores, tal como en esta foto”. La niña observa la imagen principal y comienza a seleccionar las piezas, mientras comenta para sí misma: “¡Ah!, esta es la cabeza del dinosaurio, va con esta”. Luego toma otra pieza. “¡Ah, no! este es el río, no va con el dinosaurio”. Aplicando los postulados de Luria, ¿qué función cumple el lenguaje de la niña en la situación anterior?",
+      "opts": [
+        "Incita la actividad y desinhibe el comportamiento durante el juego.",
+        "Genera un estímulo independiente del contenido de las emisiones.",
+        "Permite que la acción predomine sobre el lenguaje propio o interno.",
+        "Permite la autorregulación de la conducta para concretar la actividad."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 19,
+      "q": "Lea la siguiente situación: Como parte de la clase de Ciencias Naturales los estudiantes de 1° Básico realizan una disertación sobre sus animales favoritos. En una de las presentaciones, Juan quiere saber más sobre el animal que expone su compañero y le hace preguntas. Según lo definido por Halliday, ¿qué función del lenguaje predomina en la intervención de Juan?",
+      "opts": [
+        "Función heurística.",
+        "Función reguladora.",
+        "Función personal.",
+        "Función interaccional."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 20,
+      "q": "Lea la siguiente situación: Carlos, de siete meses, se encuentra junto a su cuidadora cuando comienza a gritar insistentemente. Ella lo mira y le pregunta “¿Qué pasa, Carlitos?”. El bebé continua balbuceando “ahh” “eehhh” con gran persistencia, mientras abre y cierra su mano observando fijamente un juguete. Ella toma un osito de género de muchos colores, se lo entrega al bebé y le dice: “Ahhh... ¡qué lindo!, este le gusta a mi bebé...”. ¿Cuál de las funciones del lenguaje propuestas por Halliday queda manifiesta en la conducta del bebé?",
+      "opts": [
+        "Imaginativa.",
+        "Heurística.",
+        "Instrumental.",
+        "Interaccional."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 21,
+      "q": "Según lo que plantea Jacobson, ¿en qué se centra el mensaje en la función referencial del lenguaje?",
+      "opts": [
+        "En el emisor.",
+        "En el código.",
+        "En el contenido.",
+        "En el destinatario."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 22,
+      "q": "Una señora de Santiago llama telefónicamente a su hermano en el norte del país. Lea la conversación que mantienen: Señora: Hola, hermano, ¿cómo estás? Hermano: Bien, ¿y ustedes? Señora: ¡Muy mal! Con el agua hasta el cuello. Hermano: ¡Uf!, ¿está muy mal la situación económica por allá? Señora: No, está lloviendo muy fuerte. ¿Cuál de los siguientes componentes interfiere en el intento comunicativo de la situación anterior?",
+      "opts": [
+        "Canal.",
+        "Código.",
+        "Mensaje.",
+        "Contexto."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 23,
+      "q": "Lea el siguiente párrafo: Gracias al dominio de la lingüística generativa durante los años sesenta, se comprendió esta dimensión del lenguaje como la encargada de explicar los fenómenos organizativos y estructurales de las lenguas. Algunas de las unidades que corresponden a su estudio son el enunciado, la oración y frase (Acosta y Moreno, 1999). ¿Qué componente del lenguaje se define en el párrafo anterior?",
+      "opts": [
+        "Sintáctico.",
+        "Semántico.",
+        "Pragmático.",
+        "Morfológico."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 24,
+      "q": "Lea el siguiente diálogo entre una educadora y una estudiante: Educadora: María, ¿qué hiciste el fin de semana? María: Jubé pon el bato. Educadora: Ahhh, y ¿cómo se llama tu gato? María: Batito, poh. ¿Cuál es el punto articulatorio de los fonemas sustituidos por María?",
+      "opts": [
+        "Velar.",
+        "Dental.",
+        "Palatal.",
+        "Bilabial."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 25,
+      "q": "Lea la siguiente situación: Una profesora especialista del PIE y la profesora jefe del 1° Básico se encuentran planificando la clase de Lenguaje y Comunicación, en la que los estudiantes escribirán una carta de agradecimiento a Carabineros de la comuna por haberlos recibido el pasado día 27 de abril. Ambas docentes proponen las siguientes actividades para redactar la carta: Realizar una lluvia de ideas de todo lo que quieren decir los niños en la carta. Definir los componentes de la carta, realizando preguntas: ¿para quién es la carta?, ¿qué queremos decir?, ¿quiénes se despiden?, etcétera. Responder a la pregunta: ¿qué fue lo que nos ayudó a escribir la carta? ¿A cuál de las siguientes estrategias, para trabajar el proceso de escritura, recurrieron las docentes en su planificación?",
+      "opts": [
+        "Escritura espontánea.",
+        "Escritura guiada.",
+        "Escritura creativa.",
+        "Escritura consensuada."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 26,
+      "q": "Lea la siguiente situación: En la clase de Lenguaje y Comunicación, en un 4° Básico, un profesor propone el objetivo de aprendizaje “Escribir artículos informativos para comunicar información sobre un tema”. Para ello, los estudiantes escogen un tema de su interés y buscan, leen y registran información sobre este. El profesor le entrega a cada estudiante un organizador gráfico para que sinteticen en él las ideas principales de los textos revisados. ¿En qué fase de la escritura se enmarca la estrategia descrita en la situación anterior?",
+      "opts": [
+        "Edición.",
+        "Revisión.",
+        "Planificación.",
+        "Textualización."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 27,
+      "q": "En relación con las etapas de la producción de textos escritos, ¿cuál de las siguientes opciones presenta uno de los propósitos de la fase de textualización?",
+      "opts": [
+        "Organizar la estructura y contenido del texto.",
+        "Realizar evaluaciones respecto del contenido del texto.",
+        "Reparar en las normas de organización textual y de orden textual.",
+        "Activar mentalmente la información sobre aspectos retóricos y de contenido."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 28,
+      "q": "Lea la siguiente situación: Tras la lectura de la fábula “El flautista de Hamelín”, la profesora les pregunta a los estudiantes: “¿Les parece correcto lo que hizo el flautista al final del cuento? ¿Qué habrían hecho ustedes en su lugar?”. ¿Qué tipo de pregunta realizó la profesora a sus estudiantes?",
+      "opts": [
+        "Crítica.",
+        "Creativa.",
+        "Explícita.",
+        "Implícita."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 29,
+      "q": "¿Cuál de las siguientes actividades es pertinente para trabajar en el momento “después de la lectura”?",
+      "opts": [
+        "Realizar mapas conceptuales.",
+        "Interrogar ilustraciones del texto.",
+        "Responder preguntas que guían la lectura.",
+        "Realizar hipótesis en la lectura del texto."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 30,
+      "q": "¿Cuál de las siguientes actividades trabaja la adquisición de la lectura desde un modelo holístico?",
+      "opts": [
+        "Realizar juegos de palabras identificando su sonido inicial.",
+        "Ordenar palabras alfabéticamente a partir de material de su entorno.",
+        "Realizar la actividad “jugar a leer” con cuentos conocidos por los estudiantes.",
+        "Reconocer número de sílabas de palabras significativas para los estudiantes."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 31,
+      "q": "Lea la siguiente situación: Un profesor está iniciando un proceso de lectura en un 1 ° Básico, para lo cual diseña su planificación considerando las siguientes estrategias: Ofrecer un set de letreros a cada estudiante con palabras que contienen los grafemas M y P para que reconozcan su ubicación. Mostrar ilustraciones de diversos objetos que comienzan con los grafemas M y P para que sus estudiantes los identifiquen. ¿A qué modelo del aprendizaje de la lectura responden las estrategias utilizadas por el profesor?",
+      "opts": [
+        "Modelo holístico.",
+        "Modelo integrado.",
+        "Modelo de destrezas.",
+        "Modelo transaccional."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 32,
+      "q": "Lea la siguiente situación: Un estudiante de siete años sin dificultades cognitivas ni sensoriales presenta las siguientes características en su lenguaje: Variados procesos fonológicos de simplificación. Dificultades en la memoria verbal. Vocabulario descendido. Dificultades en la emisión de oraciones complejas. Comprensión de órdenes e instrucciones. ¿Cuál es el trastorno que mejor se asocia con las características presentadas anteriormente?",
+      "opts": [
+        "Trastorno del habla.",
+        "Trastorno de programación fonológica.",
+        "Trastorno generalizado del desarrollo.",
+        "Trastorno específico de lenguaje expresivo."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 33,
+      "q": "¿Cuál de las siguientes opciones define un trastorno del habla?",
+      "opts": [
+        "Dificultad en el desarrollo de las habilidades prosódicas, como tono y ritmo.",
+        "Dificultad en la producción de enunciados; se observan problemas de fluidez o en la articulación de fonemas.",
+        "Dificultad en la adquisición de una lengua a nivel fonológico; se observan procesos de simplificación y sustitución fonológica.",
+        "Dificultad en el uso de habilidades metalingüísticas, apreciable en problemas tales como errores en tiempos verbales y de concordancia de género y número."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 34,
+      "q": "¿Qué tipo de alteración presenta un estudiante con las siguientes características? -Tono laríngeo alterado. -Falta de aire para finalizar las frases. -Resonancia nasal",
+      "opts": [
+        "De la voz.",
+        "Del tono.",
+        "De la nasalidad.",
+        "De la respiración."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 35,
+      "q": "¿Cuál de las siguientes características define a una disartria?",
+      "opts": [
+        "Alteración de la voz producida por un trastorno funcional u orgánico de la laringe.",
+        "Articulación defectuosa de las palabras sin una causa sensorial ni motriz atribuible.",
+        "Habla lenta y perturbada producto de una lesión del sistema nervioso central o periférico.",
+        "Emisiones alteradas de fonemas debido a problemas en los órganos articulatorios periféricos."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 36,
+      "q": "Lea la siguiente situación: Margarita es una estudiante de 1° Básico que tiene una condición de paladar ojival. Ella presenta dificultades en la articulación de los fonemas vocálicos /u/ y /o/ y de los fonemas consonánticos /x/, /q/ y /k/. ¿Qué trastorno del habla es posible que presente Margarita?",
+      "opts": [
+        "Dislalia.",
+        "Disfasia.",
+        "Disglosia.",
+        "Disartria."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 37,
+      "q": "Lea la siguiente situación: Una docente de 2 ° Básico está preocupada por uno de sus estudiantes. Ella ha observado que el niño presenta algunas dificultades en la emisión de sus enunciados, ya que los realiza con rapidez, omitiendo fonemas o sílabas. Además, en ocasiones realiza repeticiones al hablar. No obstante, no presenta dificultades en el ámbito comprensivo del lenguaje. ¿Qué trastorno del habla podría mostrar el estudiante descrito anteriormente?",
+      "opts": [
+        "Farfulleo.",
+        "Taquilalia.",
+        "Bradilalia.",
+        "Espasmofemia."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 38,
+      "q": "Lea la siguiente situación: Marcos, a causa de una parálisis cerebral, desarrolló un trastorno del habla por la modificación del control de sus músculos articulatorios. Debido a esto, su habla se caracteriza por presentar una alteración en la intensidad y tono. A partir de lo descrito anteriormente, ¿qué tipo de trastorno del habla podría presentar Marcos?",
+      "opts": [
+        "Afasia.",
+        "Taquilalia.",
+        "Disartria.",
+        "Disglosia."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 39,
+      "q": "Lea la siguiente descripción: Los niños y niñas con TEL, por lo general, presentan dificultades en distintas áreas de lenguaje que van desde leves a severas y, en algunos casos, las dificultades son severas en la comprensión y producción morfológica. En este caso, los problemas se relacionan con morfemas gramaticales e inflexiones verbales. ¿Qué expresión ejemplifica de mejor forma el trastorno descrito?",
+      "opts": [
+        "Cuando se hizo la noche... me gusta la noche.",
+        "Cuando se hacieron la noche se sintió mucho fría.",
+        "Cando se hicieron la noche se sintió mucho flío.",
+        "Cuando se hició la noche se sintió mucho frío."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 40,
+      "q": "Lea la siguiente situación: Camila es una estudiante de 5 años que al comunicarse utiliza recurrentemente expresiones como las siguientes: -¡Los niñas están contentas! -¡Los niños están jugando en la jardín! ¿Qué elemento del componente morfosintáctico se encuentra alterado en el discurso de Camila?",
+      "opts": [
+        "Concordancia de género-número.",
+        "Cierre gramatical.",
+        "Conjugación del verbo.",
+        "Organización sintáctica."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 41,
+      "q": "Lea el siguiente diálogo entre una profesora y un estudiante de 1 ° Básico: Profesora: Joaquín, ¿sacaste tu colación? Joaquín: ¡Colación mía! Shí claro. Profesora: ¡Qué rico!, ¿te gustan esas galletas? Joaquín: No claro, toma para tú. A partir del diálogo anterior, ¿qué componente del lenguaje se observa principalmente afectado en Joaquín?",
+      "opts": [
+        "Semántico.",
+        "Fonológico.",
+        "Pragmático.",
+        "Morfosintáctico."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 42,
+      "q": "Lea la siguiente situación: Un profesor de 1º Básico propone la siguiente actividad: jugar a un dominó de figuras geométricas. Para ello, le entrega a cada estudiante tres fichas y explica el juego. El profesor coloca la primera ficha al centro y les pregunta: “¿qué figuras se observan en la ficha?” y “¿quién tiene la ficha que podría continuar el dominó?”. El estudiante que la tiene coloca la ficha a continuación de la que está en el centro, y luego continúan el juego, respetando los turnos de cada uno. ¿Qué componente del lenguaje se pretende promover con la actividad descrita en la situación anterior?",
+      "opts": [
+        "Sintáctico.",
+        "Semántico.",
+        "Morfológico.",
+        "Pragmático."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 43,
+      "q": "Lea la siguiente situación: Una profesora de 1º Básico expone a su curso una ruleta que tiene cuatro imágenes: una niña, un niño, un sol y la lluvia. Luego le entrega un set de 6 tarjetas a cada uno con prendas de vestir. Profesora: Gastón, pasa adelante a mover la ruleta. Gastón: Me salió el sol. Profesora: ¡Muy bien!, preguntemos a tus compañeros: ¿qué ropa uso cuando hace mucho calor? Florencia: Uso falda, yo uso falda. Profesora: Muy bien, Florencia, ahora pasa tú adelante a mover la ruleta. ¿Qué componente del lenguaje es posible favorecer con la experiencia didáctica descrita en la situación anterior?",
+      "opts": [
+        "Semántico.",
+        "Fonológico.",
+        "Pragmático.",
+        "Morfosintáctico."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 44,
+      "q": "¿Cuál de las siguientes actividades es la más pertinente para promover la estructuración oral de enunciados de un estudiante?",
+      "opts": [
+        "Numera las imágenes para formar la oración: La niña come manzana.",
+        "Coloca el número que corresponda para ordenar la secuencia.",
+        "Arma y repite la siguiente oración: Un niño sopla las velas de la torta de cumpleaños de su hermana.",
+        "Descubre los tres absurdos y coméntalos."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 45,
+      "q": "Lea la siguiente situación: Una profesora de 1° Básico está trabajando con sus estudiantes las palabras inversas o bifrontes. Para ello, reparte las siguientes imágenes a cuatro niños del curso: Profesora: Niños, miren su imagen y la de sus compañeros. Niños: Yaaaa... Profesora: Ahora ubíquese cada uno en una esquina distinta de la sala y, cuando contemos hasta tres, deben buscar al compañero que tiene la palabra inversa a la de ustedes. ¿Cuál de las siguientes habilidades fonológicas se encuentra trabajando la profesora con los estudiantes en la situación anterior?",
+      "opts": [
+        "Análisis fonémico.",
+        "Síntesis fonémica.",
+        "Identificación silábica.",
+        "Reconocimiento de rimas."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 46,
+      "q": "Lea la siguiente situación: Un profesor de 1 ° Básico le presenta a Martín, un niño de 6 años que tiene dificultades pragmáticas, una secuencia de actividades. Lea el diálogo que mantienen en el transcurso de las actividades: Profesor: (Sobre la mesa hay 5 sombreros distintos). Martín, por favor entrégame el sombrero. (Martín le entrega un sombrero). Profesor: ¿Cómo supiste cuál sombrero quería yo? Martín: (Levanta los hombros). No sé. Profesor: (Sobre la mesa hay 5 lápices de distinto color). Martín, por favor, entrégame el lápiz. Martín: ¿Cuál? ¿Cuál de las siguientes habilidades pragmáticas está trabajando el profesor con Martín en la situación anterior?",
+      "opts": [
+        "Manejo del tópico.",
+        "Fórmulas de cortesía.",
+        "Solicitudes de aclaración.",
+        "Descripciones declarativas."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 47,
+      "q": "Lea la siguiente situación: Una profesora invita a sus estudiantes a jugar a la “silla musical”. Les explica que cada vez que suene una canción deben caminar alrededor de las sillas, pueden bailar incluso, pero cuando la música se detiene deben ubicarse en el primer asiento que encuentren. El estudiante que se queda sin silla debe salir del juego. Esto se realiza sucesivamente hasta que queda un único niño. ¿Cuál de las siguientes habilidades fonológicas se encuentra ejercitando la profesora?",
+      "opts": [
+        "Atención auditiva general.",
+        "Discriminación auditiva selectiva.",
+        "Distinción de secuencias de sonidos.",
+        "Reconocimiento de fuente sonora."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 48,
+      "q": "Una docente de 3 ° Básico presenta a sus estudiantes la oración “Se rompió la ........ de este libro”, y les muestra las siguientes imágenes: Luego les pide que determinen cuál de las dos imágenes completa correctamente la frase. ¿Cuál de las siguientes relaciones semánticas se encuentra estimulando la profesora con la actividad descrita?",
+      "opts": [
+        "Polisemia.",
+        "Hiperonimia.",
+        "Sinonimia.",
+        "Homonimia."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 50,
+      "q": "Lea la siguiente situación: Una profesora realiza la siguiente actividad para trabajar la conciencia fonológica: Profesora: Yo les voy a decir una palabra y ustedes deben buscar palabras que comiencen con el sonido final de la palabra dada. La palabra es mesassssss. Valentina: Sapo. Profesora: Muy bien, mesasss termina con el sonido o fonema /s/ y ssssapo comienza con /s/. Tomás, dime, por favor, una palabra que comience con el sonido o fonema final de sapooo. Tomas: Ola. Profesora: Muy bien, ¿con qué sonido termina sapooo? Tomás: Con /o/. Profesora: ¿Y con qué sonido comienza ola? Valentina: Con /o/. Profesora: Si nuestra palabra ahora es olaaaaa, ¿podemos usar la palabra indio? Valentina: No, porque indio no empieza con /a/... ¿Cuál es la habilidad de la conciencia fonológica que más se favorece con la actividad presentada?",
+      "opts": [
+        "Identificación silábica.",
+        "Discriminación de pares mínimos.",
+        "Análisis fónico.",
+        "Memoria auditiva."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 51,
+      "q": "Lea el siguiente diálogo: Profesora: Vamos a formar la oración “Luis bebe agua”. Ahora vamos a segmentar la oración /Luis/-/bebe/-/agua/. ¿Cuántas palabras tiene la oración? Valentina: Tres. Profesora: Muy bien, yo dije “Luis bebe agua”. Esta oración tiene tres palabras, ¿cuáles son esas palabras? Víctor: Luis. Profesora: Muy bien, esa es una, ¿cuál otra? Valentina: Bebe. Profesora: ¿Y cuál es la última? Víctor: Agua. Profesora: Bien, ¿cuántas palabras tiene la oración “Luis bebe agua helada”? Nicolás: Cuatro. Profesora: Muy bien; ¿cuál es la diferencia entre Luis bebe agua y Luis bebe agua helada? ¿Cuál es la habilidad del componente morfosintáctico que se favorece con la actividad presentada?",
+      "opts": [
+        "Conciencia sintáctica.",
+        "Concordancia nominal.",
+        "Concordancia de preposiciones.",
+        "Cierre gramatical."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 52,
+      "q": "Lea la siguiente situación: Un profesor quiere que los estudiantes trabajen el componente pragmático a partir de la siguiente actividad: Su nombre es “Adivina quién soy”. Se divide el curso en dos grupos. Uno de ellos escoge un personaje oculto, cuidando de que no sea descubierto, mientras que el otro grupo tendrá que adivinar a qué personaje se hace referencia. ¿Cuál de las siguientes estrategias sería pertinente para el logro del objetivo que se propone el profesor?",
+      "opts": [
+        "Pedir la clasificación gramatical de las palabras que aparecen en los enunciados de los estudiantes.",
+        "Solicitar la construcción de oraciones completas al responder a las preguntas.",
+        "Intencionar la toma de turnos en las preguntas y respuestas que se realizan en el juego.",
+        "Trabajar el descubrimiento del significado de las palabras desconocidas que surgen en el juego."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 53,
+      "q": "Lea la siguiente situación: Carolina: Mira el conejo. Vicente: ¿Cuál? Carolina: El que te hace leso. Vicente: ¿Dónde? Carolina: Era broma, poh. Vicente: ¡Ah! ¿Cuál de las siguientes actividades permite desarrollar la habilidad que se observa disminuida en Vicente?",
+      "opts": [
+        "Actividades de identificación de absurdos visuales.",
+        "Actividades que favorezcan la adquisición de léxico.",
+        "Actividades de reconocimiento de intenciones de las personas.",
+        "Actividades de reconocimiento de expresiones faciales y gestos."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 54,
+      "q": "Lea la siguiente situación: Jorge, de 6 años, presenta TEL. Mientras participaba en el juego de ponerle la cola al burro con sus compañeros, se le escuchaba dar instrucciones: “Alelante... ahora atás”. La profesora observó errores en la producción de palabras de Jorge. ¿Cuál de las siguientes acciones resultaría más pertinente que el estudiante realizara para abordar su desafío?",
+      "opts": [
+        "Tareas de estructuración de instrucciones.",
+        "Ejercicios de praxias articulatorias.",
+        "Actividades de contraste de fonemas.",
+        "Relaciones léxicas de conceptos de ubicación espacial."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 55,
+      "q": "Lea el siguiente ejemplo: Profesora: ¡Qué lindos tus zapatos nuevos! Cristóbal: Mi zapatos. Profesora: Sí, son tuyos los zapatos. Cristóbal: Son rápido. Profesora: Son unos zapatos muy rápidos. ¿Qué estrategia de facilitación utiliza la profesora para favorecer el desarrollo morfosintáctico de Cristóbal?",
+      "opts": [
+        "Contracción.",
+        "Inducción.",
+        "Expansión.",
+        "Énfasis prosódico."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 56,
+      "q": "Lea la siguiente situación: Un curso de 1º Básico se encuentra terminando una actividad cuando suena el timbre. Profesor: Niños, pueden salir a recreo. Sofía: Tío, voy saliendo para adentro. Profesor: ¿Vas a hacer qué? Sofía: Voy saliendo al patio. ¿Cuál de los siguientes procedimientos utiliza el profesor para corregir a Sofía?",
+      "opts": [
+        "Pedir a la niña que repita su enunciado.",
+        "Pedir a la niña que clarifique su enunciado.",
+        "Enfatizar lo que dijo la niña, pero correctamente.",
+        "Solicitar a la niña que estructure correctamente la oración."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 57,
+      "q": "Lea el siguiente diálogo entre una profesora y sus estudiantes: Profesora: ¿Quién sabe lo que es esto? Julio: Una pelota. Profesora: ¡Muy bien! ¿Qué tipo de pelota es? Manuel: Una pelota de fúbol... Profesora: ¿Y cómo sabes que es de fútbol? Manuel: Mi papá tiene una que se parece harto. Profesora: ¿Qué características tienen las pelotas de fútbol? Julio: Son blancas con negro... ¿Por qué la práctica pedagógica anterior es apropiada para promover el desarrollo del lenguaje?",
+      "opts": [
+        "Modifica las características de la espontaneidad en función del hilo conductor del diálogo.",
+        "Fomenta la actividad conjunta, incorporando contenidos funcionales al lenguaje del niño.",
+        "Mantiene un habla formal inteligible que permite a los niños/as integrarse a la conversación.",
+        "Provee un contexto socialmente significativo para la interacción académica formal docente-niño."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 58,
+      "q": "¿Cuál de los siguientes recursos materiales permite trabajar el componente semántico en estudiantes que presentan TEL?",
+      "opts": [
+        "Tablero que facilite la comunicación.",
+        "Fichas que trabajen categorías léxicas.",
+        "Tarjetas que trabajen la memoria visual.",
+        "Juego que incentive la segmentación silábica."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    }
+  ]
+}

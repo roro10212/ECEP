@@ -1,0 +1,575 @@
+{
+  "año": 2018,
+  "cuadernillo": "10.EE-TEL(18).pdf",
+  "total_cuadernillo": 58,
+  "clave_oficial": "1 C 2 C 3 A 4 B 5 D 6 D 7 D 8 A 9 D 10 B 11 C 12 A 13 B 14 A 15 D 16 C 17 D 18 C 19 A 20 B 21 D 22 B 23 C 24 C 25 C 26 A 27 D 28 C 29 A 30 B 31 C 32 D 33 D 34 C 35 C 36 D 37 C 38 A 39 B 40 C 41 D 42 A 43 A 44 A 45 D 46 C 47 C 48 C 49 C 50 B 51 D 52 D 53 C 54 A 55 B 56 B 57 A 58 D",
+  "pendientes": [],
+  "compartidas": {
+    "13": "2017-4",
+    "15": "2017-6",
+    "21": "2017-7",
+    "27": "2017-18",
+    "28": "2017-20",
+    "30": "2017-16",
+    "41": "2017-42",
+    "42": "2017-43",
+    "43": "2017-45",
+    "46": "2017-50",
+    "49": "2017-53",
+    "50": "2017-56"
+  },
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "En relación con la forma en que se adquiere el conocimiento, ¿en qué se diferencian las teorías de aprendizaje conductista y sociocultural?",
+      "opts": [
+        "El conductismo establece que el niño construye los saberes a través de ensayo-error, mientras que la teoría sociocultural, por medio de interacciones.",
+        "El conductismo propone que se adquieren conceptos a través de la modificabilidad cognitiva, mientras que en la teoría sociocultural, por medio del proceso de equilibración.",
+        "El conductismo plantea que los conocimientos se alcanzan a través del refuerzo, mientras que la teoría sociocultural, a través de la mediación del entorno.",
+        "El conductismo postula que la comprensión del mundo se logra a través de procesos cognitivos, mientras que la teoría sociocultural, a través del modelamiento."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 2,
+      "q": "¿Cuál de las siguientes opciones sintetiza el concepto de aprendizaje planteado por Piaget?",
+      "opts": [
+        "Es un proceso de desarrollo de habilidades y competencias.",
+        "Es el resultado de la vinculación entre los conocimientos previos y los nuevos.",
+        "Es una adaptación e implica un cierto equilibrio entre asimilación y acomodación.",
+        "Es una acumulación de experiencias que permite que los conocimientos surjan de manera espontánea."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 3,
+      "q": "¿Cuál es el aporte central de la teoría del aprendizaje propuesta por Vygotsky?",
+      "opts": [
+        "Destacar la importancia de la interacción social en el desarrollo cognitivo.",
+        "Proponer la motivación como generador del proceso de aprendizaje.",
+        "Describir el desarrollo cognitivo en etapas, caracterizadas por la estructuración de los esquemas mentales.",
+        "Describir el aprendizaje como un proceso de interacción entre la nueva información y la existente."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 4,
+      "q": "Según los postulados de la teoría sociocultural de Vygotsky, ¿cuál de los siguientes enunciados hace alusión al rol que desempeña el docente al interior del aula?",
+      "opts": [
+        "Planifica y organiza experiencias que permiten a los estudiantes estimular sus competencias cognitivas y desarrollar habilidades estratégicas.",
+        "Desarrolla actividades conjuntas en las que actúa como mediador esencial entre el saber de los estudiantes y los procesos de apropiación que estos tienen.",
+        "Transmite a sus estudiantes los conocimientos planificados y desarrolla sus prácticas en torno a una serie de reforzamientos y control de estímulos.",
+        "Organiza previamente tareas sistemáticas y secuenciadas que le permiten incidir sobre los procesos cognitivos de los estudiantes y su modificabilidad."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 5,
+      "q": "¿Cuál es el principal beneficio que tiene el cambio de paradigma impulsado por el modelo biopsicosocial para un estudiante con discapacidad?",
+      "opts": [
+        "Participar en propuestas educativas que respondan a las barreras de aprendizaje derivadas de la discapacidad.",
+        "Participar de un sistema educativo que focalice su atención en el funcionamiento de la persona con discapacidad.",
+        "Tener la posibilidad de desarrollar aprendizajes acordes con la edad mental, las habilidades sociales y el grado de discapacidad.",
+        "Tener la posibilidad de participar en contextos educativos facilitadores que promuevan su calidad de vida de acuerdo con su funcionamiento."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 6,
+      "q": "¿Cuál de las siguientes opciones corresponde a una característica de la Educación Inclusiva?",
+      "opts": [
+        "Se centra en igualar los desempeños de la diversidad de estudiantes.",
+        "Se preocupa por facilitar el acceso a la educación de los estudiantes con discapacidad.",
+        "Se preocupa por la participación de los estudiantes con mayores dificultades.",
+        "Se enfoca en la interacción entre los estudiantes y las características del contexto educativo."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 7,
+      "q": "Lea la siguiente situación: Marcela, profesora diferencial, impartió una clase de Matemática en un 4 ° Básico de una escuela con PIE. En el curso hay dos estudiantes con NEE. El objetivo de su clase fue “Resolver problemas matemáticos”. La clase se desarrolló de la siguiente manera: en el inicio, la profesora escribió el objetivo en la pizarra y lo leyó. Luego, preguntó si habían dudas respecto del objetivo y presentó un ejemplo incluyendo variadas maneras de exponer el contenido. En el desarrollo, solicitó a los estudiantes que realizaran una guía de trabajo con una serie de problemas y ejercicios con ámbitos numéricos diversos e incluyó recursos didácticos concretos. A ratos, la profesora fue preguntándoles si necesitaban apoyo. Finalmente, en el cierre de la clase, pidió la opinión a todos los estudiantes respecto de la actividad realizada, intencionando la participación de los que presentan NEE. ¿Cuál de las acciones realizadas por la profesora en la clase refleja una de las características esenciales de una práctica pedagógica inclusiva?",
+      "opts": [
+        "El uso de recursos didácticos concretos en el trabajo grupal.",
+        "La entrega de apoyo mientras los estudiantes desarrollan la guía.",
+        "El pedir a los estudiantes con NEE su opinión acerca de la actividad.",
+        "Las múltiples formas de presentación de la información que se realizan en el inicio de la clase."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 8,
+      "q": "Lea la siguiente situación: El equipo de aula de un 1 ° Básico ha decidido incorporar en todas las asignaturas el uso de distintas formas de comunicación, tales como gestos, utilización de objetos, señas, lenguaje oral, láminas con pictogramas, entre otros. El objetivo del equipo de aula es que las formas incorporadas sean comprensibles para todos los estudiantes, de modo que aumente la comunicación entre ellos. Considerando los lineamientos actuales de la educación especial, ¿qué concepto se ve reflejado en la decisión del equipo de aula?",
+      "opts": [
+        "Estrategia de diversificación.",
+        "Adecuación curricular de acceso.",
+        "Estrategia de adaptación significativa.",
+        "Adecuación curricular de Objetivos de Aprendizaje."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 9,
+      "q": "¿Cuál de los siguientes decretos de la política educacional chilena estableció los criterios específicos para asignar la subvención de educación especial vigente a estudiantes identificados con NEE?",
+      "opts": [
+        "Decreto Supremo N° 332/2011.",
+        "Decreto N° 01/1998.",
+        "Decreto Exento N° 83/2015.",
+        "Decreto Supremo N° 170/2009."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 10,
+      "q": "Lea la siguiente situación: Juan es un estudiante de ocho años que presenta una condición médico-funcional por la que recibe atención escolar en un aula hospitalaria. ¿Cuál de las siguientes normativas respalda el derecho de Juan a recibir educación más allá de las necesidades derivadas de su condición de salud?",
+      "opts": [
+        "Ley N° 20 845/2015.",
+        "Ley N°20.422/2010.",
+        "Ley N° 20 370/2009.",
+        "Decreto Exento N° 83/2015."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 11,
+      "q": "¿Cuál de las siguientes normativas tiene como propósito promover un sistema escolar que respete los distintos proyectos educativos institucionales, las diferentes culturas y religiones de las familias?",
+      "opts": [
+        "Decreto Exento N° 83/2015.",
+        "Ley N° 20 370/2009.",
+        "Ley N° 20 845/2015.",
+        "Ley N°20.422/2010."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 12,
+      "q": "Según el Decreto N° 170, ¿con cuál de los siguientes procedimientos se comienza el ingreso de un estudiante con NEE al PIE?",
+      "opts": [
+        "Firma de autorización.",
+        "Entrevista de anamnesis.",
+        "Evaluación diagnóstica.",
+        "Aplicación de pruebas estandarizadas."
+      ],
+      "answer": "A",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 14,
+      "q": "¿Cuál es el aporte del Decreto N° 83 a la gestión curricular?",
+      "opts": [
+        "Propone criterios y orientaciones para la diversificación de la enseñanza.",
+        "Determina los procedimientos y requisitos para el desarrollo de Programas de Integración Escolar.",
+        "Establece normas y orientaciones para el diagnóstico de las diferentes necesidades educativas especiales.",
+        "Entrega normas técnico pedagógicas para atender a estudiantes con NEE asociadas a discapacidad."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 16,
+      "q": "Lea la siguiente descripción: La Ley N°20.422 menciona entre sus principios el Diseño Universal, el cual se define como: “La actividad por la que se conciben o proyectan, desde el origen, entornos, procesos, bienes, productos, servicios, objetos, instrumentos, dispositivos o herramientas, de forma que puedan ser utilizados por todas las personas o en su mayor extensión posible”. ¿Cuál de las siguientes opciones representa una aplicación en el proceso educativo del principio descrito anteriormente?",
+      "opts": [
+        "Proponer planes específicos acordes con las diversas posibilidades de aprendizaje de los estudiantes.",
+        "Generar adecuaciones curriculares para responder a las necesidades educativas especiales.",
+        "Proponer estrategias que consideren variadas formas de presentación, ejecución y compromiso.",
+        "Otorgar recursos especializados a los estudiantes de acuerdo con sus requerimientos de apoyo."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 17,
+      "q": "Según el Decreto N° 83, ¿cuál es el principal aporte de las Bases Curriculares para la elaboración de un PACI?",
+      "opts": [
+        "Establecer estrategias dirigidas a la atención a la diversidad de estudiantes en el aula.",
+        "Detallar los contenidos mínimos obligatorios que todo estudiante debe alcanzar.",
+        "Delimitar las orientaciones para la realización de adecuaciones curriculares para estudiantes con NEE.",
+        "Determinar los aprendizajes básicos imprescindibles que deben adquirir los estudiantes."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 18,
+      "q": "Lea la siguiente situación: El equipo de aula del 3 ° Básico de una escuela se ha reunido para determinar adecuaciones curriculares de Objetivos de Aprendizaje (OA) para dos estudiantes. En la asignatura de Lenguaje y Comunicación, el OA: “Leen en voz alta con propósitos claros y definidos una variedad de textos literarios y no literarios“ se adecúa a: “Leen en voz alta con propósitos claros y definidos una variedad de oraciones“. A partir de lo planteado en el Decreto N° 83, ¿cuál de los siguientes criterios se refleja en la adecuación curricular realizada por el equipo de aula?",
+      "opts": [
+        "Temporalización.",
+        "Enriquecimiento del currículum.",
+        "Graduación del nivel de complejidad.",
+        "Priorización de objetivos de aprendizaje y contenidos."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 19,
+      "q": "Observe el siguiente fragmento de una planificación en la que se han realizado adecuaciones curriculares a un OA de la asignatura de Lenguaje y Comunicación:\n\nPLANIFICACIÓN DIVERSIFICADA\nCARACTERIZACIÓN DEL CURSO\nEl curso 1° Básico cuenta con 25 estudiantes. Sus formas de comunicación van desde la comunicación verbal funcional hasta la comunicación de emociones y necesidades básicas por medio de gestos rudimentarios. Son niños muy curiosos, disfrutan de las actividades lúdicas, de los relatos y de trabajar con el computador.\nOA 14 LENGUAJE Y COMUNICACIÓN\nEscribir oraciones completas para transmitir mensajes.\nADECUACIÓN CURRICULAR\nTransmitir mensajes gráficos empleando múltiples formas: dibujos, fotografías en teléfonos móviles, pictogramas, mensajes de WhatsApp con figuritas, tarjetas con texto de escritura libre o guiada.\n\n¿Qué criterio de adecuación curricular de Objetivo de Aprendizaje se realizó en la planificación anterior?",
+      "opts": [
+        "Graduación del nivel de complejidad del contenido.",
+        "Priorización de objetivos de aprendizaje y contenidos.",
+        "Enriquecimiento en la incorporación de objetivos no previstos en las Bases Curriculares.",
+        "Eliminación de objetivos de aprendizaje del currículum."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 20,
+      "q": "Lea la siguiente situación: A un 1 ° Básico se incorpora Lucas, un estudiante que requiere apoyo para comunicarse oralmente. El equipo de aula, para abordar el eje de Comunicación oral, decide implementar una adecuación para Lucas, que consiste en el aprendizaje de un sistema alternativo de comunicación, con el fin de que alcance los aprendizajes propuestos para el nivel. ¿Cuál de los siguientes criterios se consideró para realizar la adecuación curricular descrita anteriormente?",
+      "opts": [
+        "Presentación de la información.",
+        "Enriquecimiento del currículum.",
+        "Graduación del nivel de complejidad.",
+        "Priorización de objetivos de aprendizaje y contenidos."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 22,
+      "q": "Según el Manual diagnóstico y estadístico de los trastornos mentales DSM V, ¿cuál de las siguientes manifestaciones se relaciona con los criterios asociados a un TEL?",
+      "opts": [
+        "Alteraciones a nivel de la pronunciación de algunos fonemas, tanto de forma aislada como dentro de las palabras.",
+        "Alteraciones a nivel de estructuras morfosintácticas, vocabulario reducido y alteraciones significativas en el uso del discurso.",
+        "Alteraciones en la producción de algunos segmentos silábicos y de carácter fonético, alteraciones significativas a nivel práxico.",
+        "Alteraciones en la producción del sonido del habla que impiden los mensajes de la comunicación verbal."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 23,
+      "q": "Lea la siguiente situación: La fonoaudióloga de un Programa de Integración Escolar (PIE) evalúa a dos estudiantes de 1 ° Básico, que presentan procesos de simplificación significativos, con el propósito de saber qué procesos específicos manifiestan y realizar el plan de trabajo semestral en conjunto con la profesora diferencial. Atendiendo a la situación planteada, ¿cuál de las siguientes pruebas fonoaudiológicas debe aplicar la especialista para conocer los procesos de simplificación que presentan los estudiantes?",
+      "opts": [
+        "TECAL.",
+        "IDTEL.",
+        "TEPROSIF – R.",
+        "Screening Test Of Spanish Grammar."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 24,
+      "q": "Lea la siguiente situación: El equipo de aula de un 2 ° Básico de una escuela con PIE necesita recoger información significativa acerca de Clara, una estudiante que presenta TEL, con el fin de determinar los apoyos pertinentes de acuerdo a sus potencialidades y debilidades, ya que no ha logrado avanzar en el desarrollo de sus competencias curriculares en las asignaturas de Lenguaje y Comunicación y Matemática. ¿Cuál de los siguientes procedimientos de evaluación es pertinente aplicar para recoger la información necesaria y construir un Plan de Apoyo Individual para Clara?",
+      "opts": [
+        "Realizar un registro psicológico.",
+        "Entrevistar a la familia de la estudiante.",
+        "Aplicar un estudio de caso a la estudiante.",
+        "Realizar una observación fonoaudiológica."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 25,
+      "q": "Lea la siguiente situación: Para un 3 ° Básico de una escuela con PIE, compuesto por treinta estudiantes de los cuales tres presentan TEL, el equipo de aula analiza qué instrumento de evaluación debe aplicar para identificar la frecuencia con la cual estos estudiantes realizan actividades o tareas que le permiten desarrollar habilidades básicas para su desempeño académico, tales como seguimiento de instrucciones, respetar turnos de habla, uso de material durante la clase, administración del tiempo de trabajo, trabajo colaborativo, entre otras. ¿Cuál de los siguientes tipos de instrumentos de evaluación puede permitir al equipo de aula recoger la información que requiere para apoyar a los estudiantes con TEL?",
+      "opts": [
+        "Rúbrica.",
+        "Lista de cotejo.",
+        "Escala de apreciación.",
+        "Registro de observación."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 26,
+      "q": "Lea la siguiente situación: Como parte de la clase de Ciencias Naturales los estudiantes de 1 ° Básico realizan una exposición sobre sus animales favoritos. En una de las presentaciones, Julia quiere saber más sobre el animal que expone su compañero y le hace preguntas. Según lo definido por Halliday, ¿qué función del lenguaje predomina en la intervención de Julia?",
+      "opts": [
+        "Heurística.",
+        "Reguladora.",
+        "Personal.",
+        "Interaccional."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 29,
+      "q": "Lea el siguiente texto, en el que se describe el postulado de un autor respecto del funcionamiento del lenguaje: Entre las distintas teorías científicas que explican el funcionamiento del lenguaje humano se encuentra la gramática generativa [...], también conocida en la actualidad como biolingüística. Esta teoría postula la existencia de una estructura mental innata que permite la producción y comprensión de cualquier enunciado en cualquier idioma natural, posibilitando además que el proceso de adquisición y dominio del lenguaje hablado requiera muy poco input lingüístico para su correcto funcionamiento y se desarrolle de manera prácticamente automática. ¿A cuál de los siguientes autores pertenece el postulado descrito anteriormente?",
+      "opts": [
+        "Chomsky.",
+        "Skinner.",
+        "Piaget.",
+        "Vygotsky."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 31,
+      "q": "Lea la siguiente situación: En la clase de Lenguaje y Comunicación, una profesora de 1 ° Básico de una escuela con PIE está trabajando rimas. Durante el inicio de la actividad, lee algunas para que los estudiantes las repitan. Luego, les da solo el inicio para que ellos completen el final. Profesora: Al pantalón, le falta un... Estudiante 1: (Levanta la mano) cierre. Profesora: Pensemos bien. Al pantalón le falta un... Estudiante 2: Botón, al pantalón le falta un botón. Profesora: Muy bien, ahora otra. A la gata se le ha roto la... ¿Cuál de las siguientes habilidades psicolingüísticas está trabajando la profesora en la actividad anterior?",
+      "opts": [
+        "Memoria verbal.",
+        "Atención sostenida.",
+        "Integración gramatical.",
+        "Denominación de palabras frecuentes."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 32,
+      "q": "Lea la siguiente situación: En un 4 ° Básico de una escuela con PIE, la profesora se encuentra trabajando el siguiente objetivo en la asignatura de Lenguaje y Comunicación: “Comprender la función de los verbos en textos orales y escritos”. Para ello, al iniciar la clase, realizó una exposición sobre los verbos y sus funciones durante unos quince minutos. Luego, invitó a los estudiantes a que, en grupos, crearan oraciones utilizando correctamente los verbos. Finalmente, sintetizaron lo aprendido en un mapa conceptual. El curso está compuesto por treinta y cinco estudiantes, de los cuales una presenta TEL, Josefina. El equipo de aula ha observado que el principal requerimiento de apoyo de Josefina se refiere a la comprensión oral. En relación con la estrategia metodológica utilizada por la profesora, ¿cuál de las actividades realizadas representa una barrera de aprendizaje para Josefina, considerando su requerimiento de apoyo?",
+      "opts": [
+        "El trabajo en grupos.",
+        "La realización del mapa conceptual.",
+        "La creación de oraciones utilizando verbos.",
+        "La exposición sobre los verbos y sus funciones."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 33,
+      "q": "Lea la siguiente situación: El equipo de aula de un 2 ° Básico de una escuela con PIE se ha reunido para conversar acerca de Cristóbal, un estudiante del curso que presenta TEL. El estudiante vive con su madre y su abuela. La profesora jefe menciona que en el último tiempo durante los recreos el estudiante intenta incorporarse a los juegos de sus compañeros, sin embargo se amurra constantemente porque solo quiere jugar a su manera. Además, se apropia de algunos juguetes de uso común y se niega a compartirlos cuando se los solicitan sus compañeros. Por otra parte, el fonoaudiólogo señala que, al trabajar en el aula de recursos, se frustra con facilidad si algo no le resulta y se niega a terminar la actividad que estaba realizando. Considerando el contexto anterior, ¿en cuál de los siguientes ámbitos el equipo de aula debe centrar en una primera instancia los apoyos para Cristóbal?",
+      "opts": [
+        "Social.",
+        "Familiar.",
+        "Comunicativo.",
+        "Emocional."
+      ],
+      "answer": "D",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 34,
+      "q": "Lea la siguiente situación: Claudia es una estudiante con TEL que asiste a un 1 ° Básico de una escuela con PIE. El equipo de aula ha observado que requiere apoyo en la atención y comprensión de instrucciones, pues no logra seguir adecuadamente las rutinas de aula. ¿Cuál de las siguientes estrategias ayudaría a Claudia en el seguimiento autónomo de las rutinas de aula?",
+      "opts": [
+        "Pedir a Claudia que parafrasee las instrucciones.",
+        "Asignar a un compañero como tutor de Claudia.",
+        "Utilizar con Claudia un panel de actividades con pictogramas.",
+        "Asignar a Claudia el rol de encargada de la revisión del horario de clases."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 35,
+      "q": "Lea la siguiente situación: El 4 ° Básico de una escuela con PIE está formado por treinta estudiantes, de los cuales dos presentan TEL. Su profesora jefe se encuentra planificando una actividad grupal para la asignatura de Lenguaje y Comunicación que aborde el siguiente objetivo: “Expresarse de manera coherente y articulada sobre temas de su interés”. Esta consiste en que cada grupo recibe un texto expositivo sobre un tema que permite una conversación desde diversos puntos de vista, por ejemplo: animales en extinción, el uso del agua, la realización de grafitis en lugares públicos, entre otros; y preguntas críticas asociadas al tema. Los estudiantes leen el texto y luego eligen a un integrante como moderador, que vaya haciendo las preguntas y dando la palabra a sus compañeros. ¿Cuál de las siguientes opciones presenta una estrategia diversificada que puede ser utilizada en el cierre de la actividad descrita anteriormente?",
+      "opts": [
+        "Los estudiantes exponen lo conversado en su grupo a través de frases polémicas que escogieron del texto leído.",
+        "Los estudiantes exponen lo conversado en su grupo a través de un esquema que sintetiza las ideas principales.",
+        "Los estudiantes presentan las principales ideas conversadas en su grupo, a través de un recurso visual, digital, oral u otro.",
+        "Los estudiantes presentan el tema a través de palabras clave que sinteticen las ideas conversadas en sus grupos, contando por qué las eligieron."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 36,
+      "q": "Lea la siguiente situación: El equipo de aula de un 2 ° Básico, compuesto por treinta y dos estudiantes de los cuales tres presentan TEL, ha decidido incorporar acciones para apoyar el desarrollo del componente semántico de los estudiantes, en las diversas asignaturas. En Ciencias Naturales, para ampliar el vocabulario de los estudiantes, al trabajar la clasificación de los animales vertebrados en mamíferos, aves, reptiles, anfibios y peces, el equipo de aula propone estrategias diversificadas y divide al curso en cinco grupos. ¿En cuál de las siguientes opciones se presenta una estrategia diversificada que permite ampliar el vocabulario de los estudiantes?",
+      "opts": [
+        "Cada grupo es designado con una categoría de clasificación. Los estudiantes deben escoger un animal que corresponde a esa categoría y escribir un cuento considerando ese animal como personaje principal.",
+        "Cada grupo recibe un conjunto de imágenes de animales vertebrados y cartulinas de cinco colores. Cada color representa una categoría, los estudiantes deben pegar las imágenes de los animales en la cartulina que corresponde.",
+        "Cada grupo recibe un conjunto de materiales reciclados. Los estudiantes confeccionan diversos animales con estos materiales, para luego clasificarlos en cinco rincones que representarán cada una de las categorías trabajadas.",
+        "Cada grupo es designado con una categoría de clasificación. Los estudiantes investigan sobre las características de ese conjunto de animales y luego las exponen al curso eligiendo algún tipo de recurso para su exposición, como disfraces, ilustraciones, textos."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 37,
+      "q": "Lea la siguiente situación: A un 2 ° Básico de una escuela con PIE asisten treinta y cinco estudiantes, dos de los cuales presentan TEL. En la asignatura de Historia, Geografía y Ciencias Sociales, los estudiantes trabajan el desarrollo del pensamiento temporal. El equipo de aula ha observado que los estudiantes con TEL requieren apoyo para ordenar temporalmente hechos, por lo que decide incorporar estrategias diversificadas. ¿Cuál de las siguientes opciones presenta una estrategia diversificada que permite trabajar el desarrollo del pensamiento temporal de todos los estudiantes?",
+      "opts": [
+        "Los estudiantes en grupos reciben una línea de tiempo con fotografías de las actividades realizadas durante el semestre. A partir de ella, completan una guía seleccionando y comentando las actividades que han sido más importantes para ellos.",
+        "Los estudiantes en grupos reciben una serie de imágenes que representan las actividades realizadas durante el semestre en la escuela. Luego, la docente les solicita que elaboren una línea de tiempo y que ubiquen las imágenes en ella.",
+        "Los estudiantes observan fotos y vídeos de actividades realizadas durante el semestre y en conjunto mencionan a qué hechos corresponden y sus fechas. Luego, en parejas comentan sobre las actividades que para ellos fueron más importantes. Finalmente, entre todos junto con la docente elaboran una línea de tiempo ubicando los hechos que fueron más relevantes.",
+        "Los estudiantes conversan con la docente sobre las actividades que recuerdan haber realizado durante el semestre. Luego, las escriben en una tarjeta y ordenan temporalmente en su cuaderno según las indicaciones de la docente. Finalmente, elaboran todos juntos una línea de tiempo en la pizarra a partir de las tarjetas realizadas."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 38,
+      "q": "Lea la siguiente situación: A un 1 ° Básico de una escuela con PIE asisten treinta estudiantes, de los cuales cuatro presentan TEL. En la unidad del mes del mar, el equipo de aula ha planificado diversas actividades, entre las que se encuentra la elaboración de un mapa conceptual con las características de animales marinos. Debido a que el curso cuenta con estudiantes que están en un proceso inicial de adquisición de la escritura, el equipo de aula decide implementar una adecuación curricular para ellos, que consistirá en que los estudiantes desarrollen los conceptos a través de representaciones gráficas, en lugar de escritas. Según el Decreto N° 83, ¿qué criterio de adecuación curricular consideró el equipo de aula en la situación descrita anteriormente?",
+      "opts": [
+        "Formas de respuesta.",
+        "Presentación de la información.",
+        "Graduación del nivel de complejidad.",
+        "Priorización de objetivos de aprendizaje y contenidos."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 39,
+      "q": "Lea la siguiente situación: El equipo de aula de un 1 ° Básico de una escuela con PIE espera que, al finalizar el primer semestre, todos los estudiantes hayan adquirido la lectura y la escritura de palabras compuestas por la combinación de las vocales y las consonantes que no contienen variantes, tales como l, s, m, p, t, f, d y n. Luego de aplicar las evaluaciones en la asignatura de Lenguaje y Comunicación, el equipo de aula detectó que Pedro, un estudiante del curso que presenta TEL, aún no realiza asociaciones entre fonemas y grafemas, por lo que deciden implementar una adecuación curricular para el segundo semestre. ¿Cuál de las siguientes adecuaciones curriculares es pertinente para que Pedro logre el aprendizaje esperado para todos los estudiantes el primer semestre?",
+      "opts": [
+        "Ofrecer posibilidades de expresión a través de múltiples medios de comunicación.",
+        "Priorizar los objetivos de aprendizaje referidos a la conciencia fonológica.",
+        "Flexibilizar los tiempos establecidos para el logro del objetivo propuesto.",
+        "Implementar actividades que presenten la información de diversas formas."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 40,
+      "q": "Lea la siguiente situación: En una escuela con PIE, los estudiantes de 1 ° Básico se encuentran en el proceso de adquisición de la lectura y escritura. Para ello, el equipo de aula aborda el Objetivo de Aprendizaje (OA): “Identificar los sonidos que componen las palabras [...], reconociendo, separando y combinando sus fonemas y sílabas”, a través de una serie de actividades diversificadas con componentes lúdicos. Luego de aplicar la evaluación del OA, el equipo de aula observó que este fue logrado por todos los estudiantes excepto por Luisa, que presenta TEL, quien logró identificar los fonemas y las sílabas que componen las palabras, pero no combinarlos para la formación de nuevas palabras. Según el Decreto N° 83, ¿cuál de las siguientes adecuaciones curriculares es adecuada para apoyar a Luisa en el logro del Objetivo de Aprendizaje?",
+      "opts": [
+        "Adecuar las formas de respuesta.",
+        "Priorizar otros objetivos de aprendizaje.",
+        "Graduar el nivel de complejidad del objetivo.",
+        "Adecuar las formas de presentación de la información."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 44,
+      "q": "Lea la siguiente situación: El 1 ° Básico de una escuela con PIE está compuesto por veinte estudiantes, dos de ellos con TEL, que requieren apoyo en el área fonológica. Para ello, el equipo de aula idea el siguiente juego con todo el curso: el profesor reparte a cada estudiante un cartón tipo lotería con varias imágenes; posteriormente, muestra una serie de láminas que coinciden con las imágenes de los cartones. Luego de nominar las imágenes, las ingresa a una bolsa y las revuelve. El profesor va sacando de a una las imágenes y dice cada fonema de la palabra sin mostrar la imagen. Finalmente, verifica con los estudiantes si la palabra deletreada coincide con la imagen que ellos habían marcado en sus cartones. ¿Cuál de los siguientes objetivos se encuentra trabajando el docente con los estudiantes a través de esta actividad?",
+      "opts": [
+        "Realizar síntesis fonémicas de palabras.",
+        "Reconocer y aislar fonemas de palabras.",
+        "Asociar los fonemas con sus respectivos grafemas.",
+        "Descomponer palabras en sus respectivos fonemas."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 45,
+      "q": "Lea la siguiente situación: Javiera e Ignacio son dos estudiantes con TEL que cursan 1 ° Básico en una escuela con PIE. La profesora diferencial se encuentra en la sala de recursos trabajando con ellos en una actividad que consiste en adivinar palabras. La docente les muestra una bandeja en la que ha colocado diferentes objetos, como un teléfono, una llave, un borrador y un calcetín. Luego, les dice que ella escogerá una palabra, dirá uno a uno sus fonemas y ellos deben adivinar cuál es. Comienza diciendo: /c/-/a/-/l/-/c/-/e/-/t/-/í/-/n/. Cuando ellos lo descubren deben tomar el objeto y escribir su nombre en una pizarra. ¿Por qué la actividad anterior favorece el desarrollo del componente fonológico del lenguaje en los estudiantes?",
+      "opts": [
+        "Porque trabaja la producción fonológica.",
+        "Porque trabaja la discriminación fonológica.",
+        "Porque trabaja la conciencia fonológica de la sílaba.",
+        "Porque trabaja la conciencia fonológica del fonema."
+      ],
+      "answer": "D",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 47,
+      "q": "Un profesor de 1 ° Básico le presenta a Martín, un estudiante de seis años, una secuencia de actividades. Lea el diálogo que mantienen en el transcurso de las actividades: Profesor: (Sobre la mesa hay cinco sombreros distintos). Martín, por favor entrégame el sombrero. (Martín le entrega un sombrero). Profesor: ¿Cómo supiste cuál sombrero quería yo? Martín: (Levanta los hombros). No sé. Profesor: (Sobre la mesa hay cinco lápices de distinto color). Martín, por favor, entrégame el lápiz. Martín: ¿Cuál? ¿Cuál de las siguientes habilidades pragmáticas está trabajando el profesor con Martín en la situación anterior?",
+      "opts": [
+        "Manejo del tópico.",
+        "Fórmulas de cortesía.",
+        "Solicitudes de aclaración.",
+        "Descripciones declarativas."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 48,
+      "q": "Lea la siguiente situación: Un profesor quiere que los estudiantes trabajen el componente pragmático a partir de una actividad llamada “Adivina quién soy”. Se divide al curso en dos grupos. Uno grupo escoge un personaje oculto, cuidando que no sea descubierto, mientras que el otro tendrá que adivinar a qué personaje se hace referencia. ¿Cuál de las siguientes estrategias sería pertinente para el logro del objetivo que se propone el profesor?",
+      "opts": [
+        "Pedir la clasificación gramatical de las palabras que aparecen en los enunciados de los estudiantes.",
+        "Solicitar la construcción de oraciones completas al responder a las preguntas.",
+        "Intencionar la toma de turnos en las preguntas y respuestas que se realizan en el juego.",
+        "Trabajar el descubrimiento del significado de las palabras desconocidas que surgen en el juego."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 51,
+      "q": "Lea la siguiente situación: El equipo de aula de un 4 ° Básico de una escuela con PIE, compuesto por 32 estudiantes de los cuales dos presentan TEL, se encuentra planificando actividades para trabajar las flexiones verbales de tiempo, con el fin de que puedan aplicar este saber en la producción de narraciones, en la asignatura de Lenguaje y Comunicación. ¿Cuál de las siguientes actividades es pertinente incorporar en la planificación del equipo de aula, según la situación descrita?",
+      "opts": [
+        "Mostrar a los estudiantes imágenes con situaciones cotidianas, tales como: un niño comiendo, una mamá comprando y un papá cocinando. Luego, solicitarles que narren oralmente lo que observan en cada imagen y mencionen la palabra que representa la acción.",
+        "Presentar a los estudiantes un vídeo en el que aparecen situaciones anecdóticas, tales como: una niña va comiendo un pan y un perro le da un mordisco, un señor que está leyendo el diario en una plaza y se le vuelan las hojas, entre otras. A partir de estas situaciones, les solicita hacer oraciones en las que el final sea distinto al presentado.",
+        "Solicitar a los estudiantes que se formen en parejas y conversen sobre sus gustos. Luego, cada estudiante escribe oraciones en las que describe a su compañero utilizando distintos verbos, tales como usar, leer, estudiar, escuchar, gustar. Luego, se intercambian sus descripciones y revisan si su compañero utilizó correctamente los verbos.",
+        "Entregar a los estudiantes un panel en el que están escritos los días de la semana; pictogramas que grafican un estado de tiempo meteorológico, por ejemplo: un sol, lluvia, nubes. Y oraciones en las que se presenta solo el sujeto, tal como “El lunes ”. Luego, pedirles que para cada uno de los días completen las oraciones sitúandose en el día miércoles como presente."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 52,
+      "q": "Lea la siguiente situación: En la asignatura de Lenguaje y Comunicación, el equipo de aula de un 3 ° Básico de una escuela con PIE, compuesto por treinta y dos estudiantes de los cuales dos presentan TEL, se encuentra trabajando con los estudiantes el objetivo de clase: “Escribir creativamente narraciones que contengan conectores adecuados”. Para ello, deciden comenzar con la comprensión de la información que entregan los conectores temporales. Una de las actividades realizadas consistió en entregar a los estudiantes un cuento breve sin los conectores temporales y fragmentado según los acontecimientos. Luego, se les pidió que ordenaran sus partes siguiendo un orden cronológico y las pegaran en una cartulina. A continuación, se les entregó el mismo cuento fragmentado, pero con los conectores temporales, para que lo volvieran a ordenar cronológicamente y lo pegaran en otra cartulina. Finalmente, se les pidió a los estudiantes que compararan ambas versiones ordenadas del cuento y respondieran las siguientes preguntas: ¿Cómo ordenaron la primera vez el cuento?, ¿cómo ordenaron la segunda vez el cuento?, ¿en cuál de las dos ocasiones tuvieron mayor dificultad?, ¿por qué?. ¿Por qué la actividad descrita anteriormente apoya la comprensión del uso de conectores temporales?",
+      "opts": [
+        "Porque permite que los estudiantes utilicen los conectores en relatos auténticos.",
+        "Porque permite que los estudiantes sistematicen la información que entregan los conectores en una narración.",
+        "Porque permite que los estudiantes identifiquen la estructura de un texto, tomando acuerdos a través de un trabajo colaborativo.",
+        "Porque permite que los estudiantes comprendan inductivamente el rol de los conectores en la construcción lógica de un cuento."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 53,
+      "q": "Lea el siguiente diálogo entre una profesora y un estudiante: Profesora: ¡Qué lindos tus zapatos nuevos! Cristóbal: Mi zapatos. Profesora: Sí, son tuyos los zapatos. Cristóbal: Son rápido. Profesora: Son unos zapatos muy rápidos. ¿Qué estrategia de facilitación utiliza la profesora para favorecer el desarrollo morfosintáctico de Cristóbal?",
+      "opts": [
+        "Contracción.",
+        "Inducción.",
+        "Expansión.",
+        "Énfasis prosódico."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 54,
+      "q": "Lea la siguiente situación: A un 2 ° Básico de una escuela con PIE asisten treinta y cinco estudiantes, de los cuales tres presentan TEL. En la asignatura de Ciencias Naturales, el equipo de aula se propone trabajar con los estudiantes el objetivo de clase: “Clasificar los vertebrados en mamíferos, aves, reptiles, anfibios y peces”. Entre las actividades planificadas está: distribuir a los estudiantes en grupos, entregarles imágenes de varios animales y pedirles que en una cartulina los clasifiquen en mamíferos, aves, reptiles, anfibios y peces. En la experiencia de aprendizaje anterior, ¿cuál de las siguientes actividades puede incorporar el equipo de aula para favorecer el desarrollo del componente semántico?",
+      "opts": [
+        "Completar un mapa conceptual con la información recogida.",
+        "Presentar oralmente la clasificación realizada en la cartulina.",
+        "Escribir en fichas los animales que pertenecen a cada categoría.",
+        "Completar palabras que faltan en oraciones referidas a los animales trabajados."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 55,
+      "q": "Lea la siguiente situación: Para la asignatura de Lenguaje y Comunicación, en un 3 ° Básico de una escuela con PIE, compuesto por treinta y cuatro estudiantes, de los cuales dos presentan TEL, el equipo de aula se encuentra planificando una actividad para ampliar el vocabulario en los estudiantes, que consiste en crear un campo semántico. ¿Cuál de las siguientes actividades responde al propósito del equipo de aula?",
+      "opts": [
+        "Glosario de palabras: la profesora les entrega una serie de palabras desconocidas a los estudiantes para que busquen su significado en el diccionario y armen un catálogo ordenando alfabéticamente las nuevas palabras.",
+        "Colección de palabras: la profesora entrega a los estudiantes una serie de palabras relacionadas para que las peguen en una cartulina y escriban al centro, como título, una palabra que agrupe a todas las otras.",
+        "Jardín de sinónimos: la profesora dibuja una flor en la pizarra y escribe una palabra al centro como si fuera polen, luego les pide a los estudiantes que digan sinónimos de esa palabra y las escriban en cada pétalo de la flor.",
+        "Colgador de palabras: la profesora les solicita a los estudiantes que realicen un listado de palabras a partir de una palabra raíz y las escriban en tarjetas para colgarlas en un tendedero."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 56,
+      "q": "Lea la siguiente situación: El equipo de aula de un 3 ° Básico de una escuela con PIE se ha propuesto como objetivo ampliar el vocabulario de los estudiantes a partir de la comprensión del concepto de raíces y afijos (prefijos y sufijos). Para ello, diseñan una actividad lúdica que consiste en entregar a un grupo de estudiantes una serie de carteles con distintas raíces y a otro grupo, carteles con sufijos o prefijos, dándoles instrucciones de “revolverse” de cuando en cuando para formar nuevas palabras en pares o incluso en tríos. Por ejemplo, cuando el estudiante con el cartel “pan” se junta con la estudiante con el cartel “ero” se forma una palabra diferente a la que resulta cuando se junta con el estudiante con el cartel “adero”. ¿Por qué la actividad descrita favorece el aumento de vocabulario en los estudiantes?",
+      "opts": [
+        "Porque desarrolla la conciencia fonológica, al incorporar sonidos o fonemas que permiten la comprensión de las relaciones fonológicas entre distintas palabras.",
+        "Porque desarrolla la conciencia morfológica, al predecir el significado de nuevas palabras y las relaciones entre los componentes que las forman.",
+        "Porque desarrolla la conciencia sintáctica, al posibilitar la formación de palabras y sus relaciones en la estructuración de oraciones.",
+        "Porque desarrolla la conciencia pragmática, al permitir el uso de nuevas palabras en diversos contextos y situaciones de comunicación."
+      ],
+      "answer": "B",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 57,
+      "q": "Lea la siguiente situación: En un 1 ° Básico de una escuela con PIE, compuesto por treinta estudiantes de los cuales tres presentan TEL, el equipo de aula se ha propuesto apoyar la adquisición de la escritura a través de un software. Para ello, ingresa a la página del Ministerio de Educación y selecciona uno que permita el trabajo con las letras del abecedario. ¿Cuál de los siguientes softwares educativos disponibles en la página del Ministerio de Educación responde al propósito del equipo de aula?",
+      "opts": [
+        "SEBRAN´S ABC.",
+        "SUEÑALETRAS.",
+        "CANTALETRAS.",
+        "DESCUBRIR."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 58,
+      "q": "Lea la siguiente situación: En un 4 ° Básico de una escuela con PIE, durante una clase de Educación Tecnológica, la profesora ha solicitado a los estudiantes que realicen en grupos una maqueta simple de una casa. Para ello, les entrega las instrucciones escritas y los materiales que deben utilizar. ¿Cuál de las siguientes actividades puede realizar la docente para favorecer el proceso de metacognición de los estudiantes durante la clase?",
+      "opts": [
+        "Solicitar a los estudiantes que realicen un bosquejo de la maqueta que construirán y distribuyan los roles que cada uno cumplirá.",
+        "Solicitar a los estudiantes que muestren sus maquetas a otro grupo y describan la distribución de la casa realizada.",
+        "Pedir a los estudiantes que observen vídeos que guíen la confección de la maqueta y entreguen nuevas técnicas para realizarla.",
+        "Pedir a los estudiantes que enumeren los pasos que siguieron para hacer la maqueta y destaquen los que les resultaron más difíciles y justifiquen por qué."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    }
+  ]
+}

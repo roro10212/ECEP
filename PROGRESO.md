@@ -12,7 +12,7 @@ Estados: `pendiente` · `en curso` · `listo` · `falta descargar` · `parcial` 
 |---|---|---|---|---|---|
 | Dificultades Específicas del Aprendizaje (DEA) | dea | listo (formato propio en `src/App.jsx`) | 2017–2024 | 350 | No migrar. Claves 2020 en revisión con Rodrigo. |
 | Discapacidad Intelectual | especial-di | parcial | 2017–2022, 2024 | 387 | 5 pendientes con figura/imagen: 2017 #37, 2018 #24 y #41, 2021 #36, 2024 #23. 2023 es idéntico a 2022 (misma prueba y claves): se usó solo 2022. |
-| Trastorno Específico del Lenguaje | especial-tel | pendiente | | | |
+| Trastorno Específico del Lenguaje | especial-tel | parcial | 2017–2022, 2024 | 290 | 5 pendientes con figura/imagen: 2017 #49, 2019 #36, 2020 #35 y #47, 2022 #32. 2023 es idéntico a 2022 (misma prueba y claves): se usó solo 2022. |
 | Trastorno del Espectro Autista | especial-tea | pendiente | | | |
 | Discapacidad Auditiva | especial-da | pendiente | | | |
 | Discapacidad Visual | especial-dv | pendiente | | | |

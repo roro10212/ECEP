@@ -1,0 +1,270 @@
+{
+  "año": 2020,
+  "cuadernillo": "10.EE-TEL(20).pdf",
+  "total_cuadernillo": 60,
+  "clave_oficial": "1 D 2 A 3 C 4 C 5 C 6 C 7 B 8 B 9 B 10 D 11 A 12 A 13 C 14 A 15 C 16 A 17 A 18 C 19 A 20 D 21 A 22 C 23 D 24 B 25 B 26 B 27 A 28 C 29 B 30 C 31 D 32 C 33 B 34 B 35 C 36 A 37 D 38 C 39 C 40 A 41 D 42 D 43 D 44 C 45 A 46 A 47 C 48 A 49 C 50 B 51 C 52 A 53 B 54 A 55 B 56 B 57 C 58 A 59 B 60 D",
+  "pendientes": [
+    35,
+    47
+  ],
+  "compartidas": {
+    "19": "2019-31",
+    "20": "2019-10",
+    "21": "2019-23",
+    "22": "2019-24",
+    "23": "2019-22",
+    "24": "2019-25",
+    "25": "2019-18",
+    "26": "2019-26",
+    "27": "2019-28",
+    "28": "2019-29",
+    "29": "2019-30",
+    "30": "2017-11",
+    "31": "2019-19",
+    "32": "2019-33",
+    "33": "2019-34",
+    "34": "2019-35",
+    "36": "2017-40",
+    "37": "2019-37",
+    "38": "2019-38",
+    "39": "2019-39",
+    "40": "2019-40",
+    "41": "2019-41",
+    "42": "2019-44",
+    "43": "2019-45",
+    "44": "2017-44",
+    "45": "2017-47",
+    "46": "2017-48",
+    "48": "2017-51",
+    "49": "2017-54",
+    "50": "2019-46",
+    "51": "2019-48",
+    "52": "2019-49",
+    "53": "2019-50",
+    "54": "2019-51",
+    "55": "2019-52",
+    "56": "2019-54",
+    "57": "2019-55",
+    "58": "2019-56",
+    "59": "2019-57",
+    "60": "2019-58"
+  },
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Cuál de las siguientes opciones corresponde a la definición de ”Discapacidad” desde el Enfoque Biopsicosocial?",
+      "opts": [
+        "Es una situación que presenta múltiples desventajas para una persona determinada, como consecuencia de que tiene una o más deficiencias o discapacidades, las cuales restringen u obstaculizan el desempeño de un rol que debería ser normal para su contexto; considerando su edad, sexo y los factores sociales y/o culturales que coexisten.",
+        "Es la condición en que se encuentra una persona y que es producida por una enfermedad, trauma o una condición de salud determinada; necesita cuidados médicos y/o tratamientos individuales realizados por profesionales. Este tratamiento tiene como propósito conseguir la cura de esta condición o bien, que la persona tenga un cambio en su conducta y se adapte mejor.",
+        "Es un fenómeno que principalmente tiene un origen social y que se enfoca en la integración plena de todas las personas en la sociedad, de esta forma no se considera como un atributo propio de una persona, sino que se percibe como una compleja agrupación de circunstancias que son fundamentalmente generadas por el contexto social en el que se desenvuelve la persona.",
+        "Es un fenómeno multidimensional, en el cual existe una interacción multidireccional entre una persona y el contexto socioambiental en el que se desenvuelve. Esto quiere decir que hay una interrelación entre la salud de la persona, las actividades que puede realizar y su verdadera participación en estas con los factores medioambientales que podrían actuar como barreras o ayudas."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 2,
+      "q": "¿Cuál de las siguientes acciones es necesaria para la implementación del Enfoque Ecológico Funcional en el proceso de elaboración del PACI de un o una estudiante?",
+      "opts": [
+        "Fortalecer el trabajo de aprendizajes básicos según el impacto que tienen en el proyecto de vida del o la estudiante.",
+        "Priorizar el trabajo con objetivos de aprendizajes transversales que potencien el desarrollo de habilidades sociales.",
+        "Establecer el trabajo de habilidades de la vida diaria basándose en las expectativas de la familia frente al desarrollo del o la estudiante.",
+        "Eliminar los objetivos de aprendizaje que abordan las habilidades lingúísticas más complejas según las evaluaciones de los distintos profesionales."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 3,
+      "q": "¿Cuál de los siguientes enunciados corresponde a uno de los principios que sustentan los modelos basados en la diversidad y la inclusión?",
+      "opts": [
+        "El desarrollo de métodos de evaluación de las discapacidades permite caracterizarlas de forma más completa.",
+        "La calidad y cantidad de aprendizaje depende directamente de las características de desarrollo que presente el estudiante.",
+        "Los factores ambientales y la respuesta educativa se consideran fundamentales en el proceso de aprendizaje de un estudiante.",
+        "Conocer la etiología de los requerimientos de apoyo que presenta un estudiante permite establecer dispositivos de apoyo adecuados."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 4,
+      "q": "El esfuerzo del Estado chileno por incorporar principios inclusivos en las escuelas se alinea con otras leyes basadas en un enfoque de derecho. ¿Cuál de las siguientes medidas responde al Enfoque de derecho?",
+      "opts": [
+        "La incorporación de la subvención especial diferencial.",
+        "La creación de grupos diferenciales en escuelas regulares.",
+        "El establecimiento de medidas contra la discriminación arbitraria.",
+        "El desarrollo de un currículum predeterminado para estudiantes con NEE."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 5,
+      "q": "¿Cuál de las siguientes opciones explica por qué la educación inclusiva asume un “modelo social” para atender la diversidad?",
+      "opts": [
+        "Porque la inserción de las personas con discapacidad crea una sociedad más justa.",
+        "Porque las personas con discapacidad han sido las más marginadas en la sociedad.",
+        "Porque el sistema educativo desprovee de apoyos para la inserción de todas las personas.",
+        "Porque la sociedad excluye a las personas con discapacidad de las escuelas regulares."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 6,
+      "q": "Lea la siguiente afirmación: “Aunque el cerebro no deje de aprender durante toda la vida, es en la primera infancia que, a nivel neurológico, se establecen las bases o estructuras para todo aprendizaje posterior”. Considerando la teoría de la neuroplasticidad cerebral, ¿cuál de las siguientes premisas explica esta afirmación?",
+      "opts": [
+        "Se genera el crecimiento de las estructuras cerebrales y craneales.",
+        "Se desarrollan procesos de migración neuronal de especialización de neuronas.",
+        "Se produce un crecimiento de las dendritas y el aumento de las conexiones entre las neuronas.",
+        "Se origina la sinaptogénesis o poda neuronal en zonas cerebrales necesarias para el desarrollo y crecimiento."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 7,
+      "q": "En el marco de un Enfoque inclusivo, ¿cuál es el principal aporte del Decreto N°67/2018 a los procesos de evaluación?",
+      "opts": [
+        "Asegurar el monitoreo constante y sistemático de los aprendizajes de los y las estudiantes con NEE, mediante la implementación de diversas formas de retroalimentación.",
+        "Procurar que se utilicen diversas formas de evaluación que consideren las distintas características, ritmos, formas de aprender, necesidades e intereses de los y las estudiantes.",
+        "Promover la participación activa de los y las estudiantes en los procesos de evaluación, creando instancias para que puedan involucrarse de forma más directa en sus evaluaciones.",
+        "Permitir la eximición de estudiantes de alguna asignatura del plan de estudio solo si sus dificultades persisten, pese a la implementación de estrategias diversificadas y adecuaciones curriculares."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 8,
+      "q": "¿Cuál de las siguientes normativas establece medidas para la igualdad de oportunidades e inclusión social de las personas con discapacidad que implican que el Estado establezca exigencias de accesibilidad, vele por la realización de ajustes necesarios y prevenga conductas discriminatorias?",
+      "opts": [
+        "Ley N°20.845/15.",
+        "Ley N°20.422/10.",
+        "Decreto Exento N°83/15.",
+        "Decreto Supremo N°170/09."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 9,
+      "q": "Según las orientaciones del Decreto N°170/2009, ¿qué acción debe desarrollar una o un profesor de educación regular en las tres horas asignadas semanalmente para trabajar en el PIE?",
+      "opts": [
+        "Participar de capacitaciones relacionadas con las NEET que presentan los y las estudiantes de su clase.",
+        "Planificar adecuaciones curriculares pertinentes a los requerimientos de los y las estudiantes con NEET.",
+        "Gestionar la adquisición de recursos de apoyo pertinentes a las necesidades de los y las estudiantes con NEET.",
+        "Realizar reuniones con los y las apoderados para tratar temas socioconductuales que presentan los y las estudiantes con NEET."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 10,
+      "q": "De acuerdo con las orientaciones del Decreto N°170/2009, ¿cuál de los siguientes procedimientos está contemplado en el proceso de detección y derivación de un o una estudiante para su ingreso aun PIE?",
+      "opts": [
+        "Evaluación fonoaudiológica en la que se apliquen pruebas formales validadas a nivel nacional.",
+        "Evaluación psicopedagógica que determine las necesidades educativas especiales y los apoyos.",
+        "Examen de salud en el cual se descarten problemas de audición, visión u otra condición de salud.",
+        "Observación directa del comportamiento y funcionamiento social del o la estudiante, en el aula y fuera de ella."
+      ],
+      "answer": "D",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 11,
+      "q": "Considerando lo señalado en el Decreto N°170/2009, ¿qué condiciones debe cumplir el instrumento psicopedagógico utilizado por el equipo de aula para determinar el acceso de un estudiante al PIE de un establecimiento?",
+      "opts": [
+        "Validado y pertinente con la cultura del estudiante.",
+        "Integrado y pertinente con los intereses del estudiante.",
+        "Adaptado y pertinente con los aprendizajes previos del estudiante.",
+        "Individualizado y pertinente con el estilo de aprendizaje del estudiante."
+      ],
+      "answer": "A",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 12,
+      "q": "De acuerdo con las orientaciones del Decreto N°170/2009, ¿cuál de los siguientes documentos se elabora en el proceso de reevaluación de un o una estudiante?",
+      "opts": [
+        "Informe de familia.",
+        "Informe de ingreso.",
+        "Informe fonoaudiológico.",
+        "Informe psicopedagógico."
+      ],
+      "answer": "A",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 13,
+      "q": "En el marco de una educación inclusiva, ¿cuál de las siguientes situaciones expresa con mayor precisión el cumplimiento del Enfoque de Derechos, a partir de los fundamentos de las Bases Curriculares de Educación Parvularia?",
+      "opts": [
+        "Los padres de Catalina, estudiante que presenta una condición de Síndrome de Down, fueron notificados recientemente por el establecimiento al cual postularon a su hija de que el PIE del colegio dispone de cupos para su atención, por lo que podrán matricularla en NT1 el próximo año.",
+        "El equipo de aula de Sofía, estudiante de NT2 que presenta una condición de DI, decide reducir la jornada escolar de la niña, pues durante las actividades realizadas en el último periodo de la mañana, su disposición al aprendizaje disminuye significativamente, lo que afecta su participación.",
+        "Julián, estudiante de NT1, ingresó al establecimiento recién en el mes de septiembre, pues sus padres refieren que su condición de salud le impidió ingresar antes. Sus educadores notan que presenta de- safíos en varias áreas, por lo que el equipo de aula decide brindar apoyos para dar respuesta a sus necesidades.",
+        "El Centro de Padres y Apoderados de un establecimiento con PIE gestiona, a través de sus redes de apoyo, sesiones con un terapeuta ocupacional externo para atender las necesidades educativas de Pedro, estudiante de NT2 con diagnóstico de DI, quien presenta dificultades asociadas a un trastorno de integración sensorial."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 14,
+      "q": "Lea la siguiente situación:: Un equipo de aula de 3° Básico diseña una clase de Matemática en la que evaluará formativamente el desempeño de los y las estudiantes con respecto a la multiplicación. Para esto, diseñan una experiencia de aprendizaje que atienda a las características y necesidades de apoyo de todo el curso, ofreciendo los recursos necesarios para promover su participación. ¿Cuál de las siguientes experiencias refleja con mayor precisión la aplicación de los principios de accesibilidad y diseño universal de aprendizaje?",
+      "opts": [
+        "Organizan estaciones rotativas para el trabajo de cada habilidad matemática en función de las multiplicaciones, en la que los estudiantes deberán resolver actividades individuales y en equipo utilizando material concreto, pictórico y/o simbólico.",
+        "Solicitan el desarrollo de una guía de trabajo contextualizada según los intereses de los estudiantes sobre resolución de problemas multiplicativos, poniendo a disposición de ellos apoyos gráficos y modelando la resolución con ejemplos al comienzo de la actividad.",
+        "Desarrollan una clase en la que proyectan una situación problemática que involucra la multiplicación, en que los estudiantes deberán explicar la manera en que encontraron la solución. Utilizan la estrategia del “palito preguntón” para asegurar la participación de todos los estudiantes.",
+        "Diseñan una actividad en que se presenten situaciones de compraventa en que deban utilizar la multiplicación. Para asegurar la participación autónoma, la graduación de dificultad será acorde al desempeño del estudiante que presente mayores desafíos en la asignatura."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 15,
+      "q": "Lea la siguiente situación:: Sebastián tiene ocho años y estudia en una escuela especial en 1° Básico. Presenta una baja visión moderada de origen cortical y parálisis cerebral espástica. Se comunica a través de señas naturales y sistema de señalización de una alternativa utilizando su dedo. Sus habilidades comunicativas son adecuadas, ya que está conectado con los diversos contextos y se relaciona con sonrisas y gestos en las actividades con sus compañeros y educadoras. Considerando lo anterior y el Decreto N°83/2015, si Sebastián ingresara a una escuela regular, ¿qué principio para realizar adecuaciones curriculares es el más adecuado para que el estudiante pueda desarrollar las diversas actividades?",
+      "opts": [
+        "Igualdad de oportunidades.",
+        "Calidad educativa con equidad.",
+        "Flexibilidad en la respuesta educativa.",
+        "Inclusión educativa y valoración de la diversidad."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 16,
+      "q": "Lea la siguiente situación:: Solange es una estudiante que cursa 7° Básico en un colegio con PIE, presenta un diagnóstico de TDA y otro de epilepsia. Por este último, recibe un tratamiento con corticoides que le ha generado una leve rigidez motora, la cual se evidencia en su escritura, principalmente en la legibilidad, realiza grafemas de gran tamaño y ejerce una fuerte presión al escribir. Frente a esto, el equipo de aula determinó la implementación de una adecuación curricular de acceso que facilite su aprendizaje y participación en el currículum escolar. A partir de lo anterior y de las orientaciones del Decreto N°83, ¿qué criterios se deben considerar para generar una adecuación curricular de acceso según los requerimientos de la estudiante?",
+      "opts": [
+        "La forma de respuesta debe permitir a la estudiante realizar actividades, tareas y evaluaciones a través de diferentes formas y con la utilización de diversos dispositivos o ayudas técnicas y tecnológicas.",
+        "Los aspectos comunicativos y funcionales del lenguaje, como la comunicación oral o gestual, la lectura y escritura deben considerarse aprendizajes básicos y fundamentales en el desarrollo de la estudiante.",
+        "La organización del entorno debe permitir a la estudiante el acceso autónomo, mediante adecuaciones en los espacios, ubicación y las condiciones en las que se desarrolla la tarea, actividad o evaluación.",
+        "El grado de complejidad de un contenido debe variar, cuando esté por sobre o por debajo de las posibilidades reales de adquisición o cuando dificulte el abordaje de los aspectos esenciales de un objetivo de aprendizaje."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 17,
+      "q": "Según el Decreto N°83/2015, ¿qué criterio se debe considerar al implementar una adecuación curricular de OA mediante la graduación del nivel de complejidad de estos?",
+      "opts": [
+        "Plantear objetivos que sean alcanzables y desafiantes al mismo tiempo, basados en los objetivos de aprendizajes del currículum nacional.",
+        "Incorporar objetivos no previstos en las Bases Curriculares y que se consideran de primera impor- tancia para el desempeño académico y social.",
+        "Seleccionar objetivos de aprendizaje que se consideran básicos, imprescindibles para su desarrollo y la adquisición de aprendizajes posteriores.",
+        "Destinar un período más prolongado o fraccionado para la consecución y consolidación de ciertos aprendizajes sin que se altere la secuencia de estos."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 18,
+      "q": "Lea la siguiente situación:: El profesor de Educación Física y Salud de un 2° Básico trabajó durante el primer semestre el OA: “Practicar juegos o actividades motrices para aprender a trabajar en equipo, asumiendo diferentes roles (respetar al otro, recoger los materiales solicitados o liderar si se le asigna ese rol)”. Para abordar el objetivo, solicitó el apoyo del equipo PIE, ya que un estudiante con TEL presenta desafíos tales como: No colabora en actividades de orden de materiales. No sigue las instrucciones de los juegos, no asume roles. Presenta desafíos en destrezas motoras gruesas como: saltar a pie junto o alternando pies, correr con implementos, entre otros. Considerando la situación presentada, ¿qué criterio es el más apropiado para realizar adecuaciones curriculares de OA que respondan a los requerimientos del estudiante?",
+      "opts": [
+        "Prescindir de todos los elementos del OA que el estudiante ha demostrado que no logra.",
+        "Sustituir temporalmente el OA planificado, reemplazándolo por otro de carácter más simple.",
+        "Secuenciar, con mayor precisión, los niveles de logro con el fin de identificar el nivel de aprendizaje adecuado.",
+        "Eliminar aspectos del OA planeado que no son considerados aprendizajes de base para los nuevos contenidos."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    }
+  ]
+}

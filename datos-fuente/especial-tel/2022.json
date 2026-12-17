@@ -1,0 +1,441 @@
+{
+  "año": 2022,
+  "cuadernillo": "EE-TEL(22).pdf",
+  "total_cuadernillo": 44,
+  "clave_oficial": "1 B 2 A 3 C 4 B 5 B 6 B 7 D 8 C 9 C 10 A 11 A 12 D 13 B 14 C 15 A 16 C 17 B 18 C 19 B 20 B 21 B 22 D 23 A 24 A 25 B 26 D 27 B 28 B 29 A 30 D 31 D 32 B 33 D 34 A 35 C 36 D 37 A 38 D 39 D 40 A 41 B 42 D 43 C 44 B",
+  "pendientes": [
+    32
+  ],
+  "compartidas": {
+    "4": "2020-7",
+    "6": "2020-9",
+    "10": "2020-16",
+    "19": "2021-28",
+    "23": "2021-33",
+    "33": "2021-45",
+    "37": "2021-53",
+    "44": "2021-60"
+  },
+  "preguntas": [
+    {
+      "n": 1,
+      "q": "¿Cuál de las siguientes opciones corresponde a un aporte del Informe Warnock (Comisión de Educación británica, 1978), en relación con la forma de entender y abordar la diversidad?",
+      "opts": [
+        "Promueve el acceso a la educación para personas con discapacidad y en la creación de escuelas especiales.",
+        "Consolida el concepto de NEE y señala que los fines de la educación son los mismos para todos los y las estudiantes.",
+        "Considera a la diversidad como un patrimonio común de la humanidad y que la educación especial debe velar por su protección.",
+        "Refuerza la idea de educación inclusiva y se centra en la inclusión de los y las estudiantes que han sido segregados del sistema regular."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 2,
+      "q": "En el marco de la Educación Especial, ¿cuál de los siguientes criterios evaluativos se asocia al enfoque ecológico y funcional?",
+      "opts": [
+        "Identificar las necesidades actuales, futuras y las potencialidades de un o una estudiante, considerando su contexto familiar, social y cultural.",
+        "Identificar las necesidades de un o una estudiante, priorizando factores de orden emocional como punto de partida para un proceso evaluativo.",
+        "Identificar las necesidades educativas especiales de un o una estudiante mediante la aplicación de un instrumento estandarizado, adaptado a su cultura y ritmo de aprendizaje.",
+        "Identificar las necesidades de apoyo de un o una estudiante, a través de una lista de cotejo que contenga diversas barreras curriculares que influyan en el aprendizaje y la participación."
+      ],
+      "answer": "A",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 3,
+      "q": "Lea la siguiente descripción: Se trata de un marco normativo que invita a las comunidades educativas a pensarse a sí mismas, a mirar qué, quién y cómo se aprende; a reconocer qué tipo de relaciones predominan en su quehacer cotidiano, y a trabajar en forma conjunta por transformar esos modos de interacción, basándose en una ética colectiva, la cual es construida entre todos y todas, en función de los cuidados colectivos. ¿Cuál es el marco normativo al que refiere la descripción anterior?",
+      "opts": [
+        "Ley de Inclusión Escolar.",
+        "Plan de Formación Ciudadana.",
+        "Política Nacional de Convivencia Escolar.",
+        "Orientaciones Técnicas para Programas de Integración Escolar."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 5,
+      "q": "Lea la siguiente situación: En una conversación sostenida entre los miembros del equipo de aula de un 3° Medio científico humanista, los diversos profesionales concuerdan en que los y las estudiantes no son conscientes de que van a salir de la enseñanza media y tendrán que decidir qué harán con su futuro académico y laboral. A partir de lo anterior, deciden realizar ajustes a las clases, incorporando a cada actividad estrategias para destacar el cumplimiento de metas y objetivos, promover expectativas y creencias que optimicen la motivación y para favorecer la elección individual y la autonomía. Considerando la situación expuesta, ¿cuál de los siguientes conceptos engloba las medidas tomadas por el equipo de aula?",
+      "opts": [
+        "Enriquecimiento del currículum.",
+        "Múltiples formas de implicación.",
+        "Diversificación de las formas de expresión.",
+        "Adecuaciones de acceso a los Objetivos de Aprendizaje."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 7,
+      "q": "De acuerdo con lo declarado en el Decreto N°170/2009, ¿en cuál de los siguientes diagnósticos puede participar un psicopedagogo o psicopedagoga?",
+      "opts": [
+        "Discapacidad Intelectual Leve (DIL).",
+        "Trastorno Específico del Lenguaje (TEL).",
+        "Funcionamiento Intelectual Limítrofe (FIL).",
+        "Trastorno de Déficit Atencional con Hiperactividad (TDAH)."
+      ],
+      "answer": "D",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 8,
+      "q": "A partir de las orientaciones ministeriales del Decreto N°170/2009, ¿cuál de las siguientes opciones corresponde a una de las tareas que deben realizar los equipos de aula en el contexto de los Programas de Integración Escolar?",
+      "opts": [
+        "Planificar instancias de comunicación y participación de la comunidad educativa centrada en la reflexión y toma de decisiones respecto de todos los estudiantes.",
+        "Gestionar el buen uso del tiempo, de los espacios y los materiales comprometidos en la planificación, instalando una cultura de colaboración en los establecimientos.",
+        "Diseñar la respuesta educativa y de acceso al currículo, para la diversidad de estudiantes, de modo de conseguir que todos participen, aprendan y se sientan valorados.",
+        "Crear un clima que facilite la colaboración como estrategia de trabajo primordial para la adecuada implementación curricular en respuesta a la diversidad de los estudiantes."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 9,
+      "q": "Lea la siguiente descripción: Proporcionar “... instrucciones explícitas para cada paso en un proceso secuencial, modelos que guían la exploración y la ejecución, múltiples puntos de entrada y vías opcionales para abordar la tarea, entrega de la información en elementos más pequeños, liberación progresiva de la información destacando la secuencia” (Mineduc, 2009, p. 42). Mineduc (2009). Criterios y orientaciones de flexibilización del currículum. Unidad de Educación Especial. ¿A cuál de las siguientes estrategias de apoyo que favorecen la comprensión corresponde la descripción anterior?",
+      "opts": [
+        "Estrategias alternativas para activar conocimientos previos.",
+        "Estrategias alternativas para apoyar la memoria y la transferencia.",
+        "Estrategias alternativas para guiar el procesamiento de la información.",
+        "Estrategias que destaquen los conceptos esenciales, las grandes ideas, y las relaciones."
+      ],
+      "answer": "C",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 11,
+      "q": "Según el Decreto N°83/2015, ¿qué criterio se debe considerar al implementar una adecuación curricular de OA mediante la graduación del nivel de complejidad de estos?",
+      "opts": [
+        "Plantear objetivos que sean alcanzables y desafiantes al mismo tiempo, basados en los objetivos de aprendizajes del currículum nacional.",
+        "Incorporar objetivos no previstos en las Bases Curriculares y que se consideren de primera importancia para el desempeño académico y social.",
+        "Seleccionar objetivos de aprendizaje que se consideren básicos imprescindibles para su desarrollo y la adquisición de aprendizajes posteriores.",
+        "Destinar un período más prolongado o fraccionado para la consecución y consolidación de ciertos aprendizajes sin que se altere la secuencia de estos."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 12,
+      "q": "Lea la siguiente situación: Rolando asiste a 6° Básico, tiene diagnóstico para una NEEP y cardiopatía congénita, lo que provoca sus reiteradas y prolongadas inasistencias al colegio. El equipo de aula toma la decisión de implementar adecuaciones curriculares a los OA de la asignatura de Matemática para apoyarlo. Considerando los lineamientos del Decreto Exento N°83/2015, ¿qué criterio de adecuación curricular para el OA se debe implementar en beneficio del aprendizaje de Rolando?",
+      "opts": [
+        "Temporalización.",
+        "Graduación del nivel de complejidad.",
+        "Eliminación de Objetivos de Aprendizaje.",
+        "Priorización de Objetivos de Aprendizaje y contenidos."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 13,
+      "q": "Lea la siguiente situación: Emilio es un estudiante de 2° Básico que presenta TEL mixto. Debido a sus dificultades con léxico poco frecuente y lenguaje figurado, se le asignó un compañero tutor para apoyarlo y aclararle las explicaciones orales que no logra comprender. Con su ayuda, Emilio logra realizar las actividades y responder dentro del tiempo determinado, pese a ser habitualmente, el que más demora en finalizar. Considerando el cambio en el rendimiento del estudiante, ¿cuál era la barrera que limitaba la participación y aprendizaje de Emilio?",
+      "opts": [
+        "Usar una única forma de entregar las instrucciones al estudiante.",
+        "Utilizar un lenguaje de alta complejidad en la presentación de las tareas.",
+        "Determinar un tiempo específico para la resolución de la tarea planeada.",
+        "Proporcionar al estudiante una sola forma de dar cuenta de lo aprendido."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 14,
+      "q": "Lea la siguiente situación: El equipo de aula del 3° Básico en una escuela con PIE organiza una lluvia de ideas con el fin de que los y las estudiantes propongan formas de evaluar la unidad “El Sistema Solar”. Estos determinan evaluar con una presentación en la feria científica comunal, eligiendo múltiples modalidades de presentación de la información. Además, el curso define dos semanas de preparación, previas a la fecha de la convocatoria. En la clase siguiente a la exposición, el equipo de aula presenta y entrega a sus estudiantes la siguiente pauta para evaluar la actividad: 1 punto Pauta de evaluación MEM Utiliza modelo o material de apoyo. Menciona el elemento elegido del sistema solar. Explica y describe al menos tres características del elemento del sistema solar. ME o Contesta preguntas sobre el elemento. A partir de lo anterior, ¿cuál es la barrera de acceso que se evidencia al presentar la pauta de evaluación?",
+      "opts": [
+        "Social.",
+        "Actitudinal.",
+        "Metodológica.",
+        "Organizacional."
+      ],
+      "answer": "C",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 15,
+      "q": "Lea la siguiente situación: Un profesor de 2° Básico de una escuela con PIE propone a sus estudiantes observar, a través de la ventana, el paisaje natural y los elementos propios de este. Durante la actividad se produce el siguiente diálogo: Nicolás: ¿por qué se caen las hojas? Profesor: porque estamos en otoño. Oscar: ¿por qué las hojas tienen distintos colores? A partir de la propuesta de Michael Halliday (1975), ¿qué función del lenguaje utilizan los estudiantes en el diálogo?",
+      "opts": [
+        "Heurística.",
+        "Reguladora.",
+        "Imaginativa.",
+        "Instrumental."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 16,
+      "q": "Lea la siguiente situación: Amalia es una estudiante de cuatro años, con diagnóstico de TEL expresivo, que asiste a NT1 en una escuela de lenguaje. Su educador destaca su interés por participar en clases, sin embargo, en el desarrollo de su lenguaje se observa que no logra adaptarse a las necesidades del interlocutor ni respetar turnos en la conversación. Además, cuando habla omite el fonema /r/ al interior de la palabra, no menciona categorías semánticas y aún no articula oraciones pasivas y condicionales. Considerando la edad de Amalia, ¿en qué dimensión del lenguaje se aprecia su requerimiento de apoyo?",
+      "opts": [
+        "Semántica.",
+        "Fonológica.",
+        "Pragmática.",
+        "Morfosintáctica."
+      ],
+      "answer": "C",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 17,
+      "q": "Lea la siguiente situación: Un educador de NT2 en una escuela de lenguaje observa que algunos de sus estudiantes requieren apoyo en tareas lingúísticamente demandantes, tales como: describir la posición de un objeto respecto de otro y entregar información que indique una direccionalidad. Por ello, decide realizar una evaluación psicoeducativa. Considerando la situación descrita, ¿cuál de los siguientes procedimientos de evaluación permite obtener información acerca de las necesidades de apoyo de los y las estudiantes?",
+      "opts": [
+        "Aplicar un test para medir la comprensión de conceptos temporales.",
+        "Realizar una prueba para evaluar la comprensión y expresión del agente locativo.",
+        "Emplear una pauta de observación para evaluar la estructura básica del discurso.",
+        "Implementar una pauta de cotejo para evaluar el uso del complemento directo en oraciones."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 18,
+      "q": "Lea la siguiente situación: Los estudiantes de NT2 en una escuela de lenguaje realizan una salida pedagógica a una exposición del sistema solar. Al finalizar el recorrido se produce el siguiente diálogo: Profesor: miren qué lindo es este sistema solar, ¿cuál es Saturno? Fernanda: ahí están Satuno. (Señalando el planeta). Profesor: así es, Saturno tiene un anillo. ¿Cuál de los siguientes instrumentos de evaluación fonoaudiológica entrega información respecto del requerimiento de apoyo observado en la estudiante?",
+      "opts": [
+        "Pauta pragmática.",
+        "Test para la comprensión auditiva del lenguaje (TECAL).",
+        "Test exploratorio de gramática española de A. Toronto-Expresivo.",
+        "Test para evaluar procesos de simplificación fonológica (TEPROSIF R)."
+      ],
+      "answer": "C",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 20,
+      "q": "Lea la siguiente situación: Gabriela es una estudiante de 3° Básico en una escuela con PIE, que presenta TEL mixto. El equipo de aula ha observado que en conversaciones grupales sus intervenciones son poco atingentes al tema y cuando su interlocutor le solicita una aclaración abandona la conversación sin reparar el quiebre. Por ello, se solicita una evaluación al equipo PIE. ¿Cuál de los siguientes procedimientos de evaluación permite levantar información referida a las necesidades de la estudiante?",
+      "opts": [
+        "Consignar en una rúbrica la comprensión del lenguaje figurado en la interacción social.",
+        "Aplicar un protocolo pragmático de destrezas o habilidades usadas en una conversación.",
+        "Registrar en una escala de apreciación el comportamiento manifestado en una interacción.",
+        "Implementar una pauta de observación del uso de oraciones compuestas en el lenguaje espontáneo."
+      ],
+      "answer": "B",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 21,
+      "q": "Lea la siguiente situación: La familia de Amanda, estudiante de tres años, se acerca a una escuela de lenguaje solicitando una evaluación para su ingreso, para lo cual hace entrega de un informe del jardín al que asiste, del certificado de nacimiento, de la autorización de evaluación y de un certificado de derivación, emitido por su pediatra, en el cual se señala que la niña presenta un “trastorno generalizado del desarrollo”. Según Decreto N°1300/2002, ¿con qué criterio de ingreso a la escuela de lenguaje cumple la estudiante?",
+      "opts": [
+        "Antecedentes escolares previos.",
+        "Edad de ingreso dentro del rango.",
+        "Derivación de profesional de salud.",
+        "Trastorno generalizado del desarrollo."
+      ],
+      "answer": "B",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 22,
+      "q": "Según las orientaciones del Decreto N°1300/2002, ¿qué información debe entregar el informe pedagógico de egreso de estudiantes con TEL?",
+      "opts": [
+        "Las estrategias fonoaudiológicas implementadas durante el período de un año y su impacto en el O la estudiante.",
+        "El resumen de los registros de lenguaje, transcripciones o grabaciones de los discursos emitidos por el o la estudiante.",
+        "Los puntajes obtenidos por el o la estudiante en la aplicación de pruebas estandarizadas con normas de referencia nacional.",
+        "El rendimiento escolar del o la estudiante y un resumen de las intervenciones realizadas, durante el período de un año."
+      ],
+      "answer": "D",
+      "area": "Evaluación e instrumentos"
+    },
+    {
+      "n": 24,
+      "q": "Lea la siguiente situación: Al realizar la evaluación de una estudiante de cuatro años y diez meses, la fonoaudióloga del establecimiento observa ausencia del fonema /rr/ en sus emisiones y una desviación de -2 DE en vocabulario, en la prueba TECAL. Además, la profesora diferencial señala que sus oraciones no presentan estructura, pero que aun así sus producciones son inteligibles. Por ello, el equipo de aula se reúne para definir en qué área iniciarán los apoyos a la estudiante. A partir de lo anterior, ¿en qué área se deben iniciar los apoyos para favorecer el desarrollo del lenguaje de la estudiante?",
+      "opts": [
+        "Evocación léxica.",
+        "Conciencia fonológica.",
+        "Articulación de fonemas.",
+        "Estructuración de oraciones."
+      ],
+      "answer": "A",
+      "area": "Desarrollo y trastornos del lenguaje"
+    },
+    {
+      "n": 25,
+      "q": "Lea la siguiente situación: Aurora es una estudiante de cinco años que cursa Kinder en una escuela de lenguaje. El equipo de aula ha observado que su lenguaje resulta ininteligible, debido a la presencia de múltiples procesos de simplificación fonológica (PSF), de tipo estructura silábica, caracterizados por la eliminación de sílabas iniciales. Por ejemplo, en sus enunciados se observan PSF del tipo /posa/ por /mariposa/, /tuche/ por / estuche/ o /kol/ por /karakol/. De acuerdo con lo anterior, ¿cuál de las siguientes actividades aborda las necesidades fonológicas de la estudiante?",
+      "opts": [
+        "Identificar el sonido final de las palabras en situaciones lúdicas.",
+        "Segmentar palabras en juego de saltos sobre círculos de colores.",
+        "Seleccionar palabras que comienzan con el mismo sonido inicial.",
+        "Articular palabras trisílabas imitando al adulto en juegos lingúísticos."
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 26,
+      "q": "Lea la siguiente situación: Daniel es un estudiante de NT1, con diagnóstico de TEL mixto, que asiste a una escuela de lenguaje. Su educadora ha observado que requiere apoyo para usar artículos definidos en el sintagma nominal, pues comete errores de concordancia. Esta situación repercute en sus interacciones con pares y adultos, pues le resulta difícil darse a entender. De acuerdo con lo anterior, ¿qué actividad permite abordar las necesidades de apoyo que presenta el estudiante?",
+      "opts": [
+        "Observar y describir fotografías, señalando qué acción realiza el sujeto de la imagen.",
+        "Escuchar y seguir instrucciones simples, entregadas en juegos grupales motrices.",
+        "Reconocer y nominar las acciones que realizan los distintos participantes en una actividad de mímica.",
+        "Asociar y unir el determinante al sustantivo singular o plural en las oraciones entregadas, según corresponda."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 27,
+      "q": "¿Cuál de las siguientes actividades favorece la conciencia sintáctica en estudiantes con TEL?",
+      "opts": [
+        "Ubicar las palabras en el espacio correspondiente para formar una oración. fa EL NIÑO COME PAN Pl COME",
+        "Ordenar las imágenes para formar una oración. y pasta se lava La niña los dientes con cepillo = > o l Ñ Ñ",
+        "Encerrar en un círculo el verbo de la oración. N ay” a 5 e »w ¿A A, ha ¡8 EL NIÑO PASEA. LA NIÑA SALTA.",
+        "Unir la palabra con su artículo correspondiente. E) E a noc"
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 28,
+      "q": "En el marco de una visita al museo, ¿cuál de las siguientes actividades favorece el desarrollo de la función personal del lenguaje en estudiantes con TEL?",
+      "opts": [
+        "Organizar una feria expositiva en la que los y las estudiantes presenten la obra y vida de un artista conocido durante la visita.",
+        "Planificar el juego “mi obra preferida” en el que los y las estudiantes elijan una obra observada y expresen las emociones que les provoca.",
+        "Planear el juego “viaje imaginario” en el que los y las estudiantes ingresen ficticiamente al interior de una obra y luego describan su trayecto.",
+        "Diseñar espacios de diálogo en los que los y las estudiantes formulen preguntas a la guía del museo, tales como: ¿quién es el artista?, ¿qué técnica usó en su obra?"
+      ],
+      "answer": "B",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 29,
+      "q": "Lea la siguiente situación: En el 1° Básico de una escuela con PIE algunos de sus estudiantes efectúan escritura en carro. Debido a ello, el profesor realiza una actividad en la que, luego de leerles oraciones de distinta extensión, les solicita la identificación del número de palabras que contiene cada una de ellas. A partir de lo anterior, ¿cuál es la razón para incorporar el tipo de actividad descrita?",
+      "opts": [
+        "Desarrollar la conciencia léxica con oraciones.",
+        "Comprender la estructura de las oraciones escritas.",
+        "Incrementar la comprensión lectora de las oraciones.",
+        "Asimilar las funciones de las partículas morfológicas en la oración."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 30,
+      "q": "¿Cuál de las siguientes actividades favorece la metacognición en estudiantes con TEL al momento de realizar el ejercicio democrático: la elección del encargado de los materiales del aula?",
+      "opts": [
+        "Llevar a cabo una charla acerca de un buen liderazgo donde los y las estudiantes respondan preguntas como: ¿Qué líderes conoces?",
+        "Organizar una entrevista en la que los y las estudiantes realicen preguntas al compañero o compañera ganadora elegida, tales como: ¿cuándo comenzará tu labor?",
+        "Efectuar una asamblea con el consejo escolar en la cual los y las estudiantes den cuenta de la votación y respondan preguntas como: ¿cuántos estudiantes votaron?",
+        "Realizar un coloquio acerca de las votaciones en el cual los y las estudiantes debatan preguntas como: ¿quién ganó?, ¿para qué sirve votar?, ¿por qué es importante?"
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 31,
+      "q": "En el marco de una actividad de construcción de un ladrillo ecológico, ¿cuál de las siguientes actividades favorece la metacognición en los estudiantes posterior a su construcción?",
+      "opts": [
+        "Intercambiar ideas sobre los usos que se le puede dar a un ladrillo ecológico.",
+        "Crear una secuencia fotográfica del proceso de construcción del ladrillo ecológico.",
+        "Grabar un video sobre el uso que se puede dar al ladrillo ecológico una vez terminado.",
+        "Compartir la experiencia vivida en la elaboración de un ladrillo ecológico, relatando los desafíos y aprendizajes."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 34,
+      "q": "¿Cuál de las siguientes actividades promueve el desarrollo de los procesos de asimilación de fonemas en estudiantes con TEL?",
+      "opts": [
+        "Palabras encadenadas: la profesora o profesor pide a sus estudiantes que emparejen el final de una palabra con el inicio de la siguiente, por ejemplo: silla-llave.",
+        "Apalabrados: la profesora o profesor pide a sus estudiantes que a partir de una palabra dada digan una nueva añadiendo algo al final, por ejemplo: cabeza-cabezazo.",
+        "Veo-veo: la profesora o profesor pide a sus estudiantes que miren a su alrededor y busquen objetos que tengan nombres de larga extensión, por ejemplo: papelero.",
+        "Busca-palabras: la profesora o profesor menciona dos palabras y pide a sus estudiantes que levanten la mano derecha cuando escuchen la primera de ellas y la mano izquierda cuando oigan la segunda, por ejemplo: luna-cuna."
+      ],
+      "answer": "A",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 35,
+      "q": "Lea la siguiente situación: La educadora de un NMM de una escuela especial de lenguaje comienza una actividad proponiendo a sus estudiantes ir al patio a observar animales y plantas para abordar el siguiente objetivo: “Manifestar interés y asombro por diversos elementos, situaciones y fenómenos del entorno natural, explorando, observando, preguntando, describiendo, entre otros.” De regreso en la sala, les pregunta: ¿qué observaron?, ¿qué fue lo que más les gusto?, ¿cómo se sintieron? Por último, expresan sus sensaciones por medio del baile y realizan un dibujo relacionado con la experiencia vivida. Según las orientaciones de las Bases Curriculares, ¿qué principio de la Educación Parvularia se trabaja en la situación presentada?",
+      "opts": [
+        "Relación, porque se enfoca en potenciar la dimensión social.",
+        "Significado, porque enfatiza el vínculo con los conocimientos previos.",
+        "Unidad, porque entiende a los y las estudiantes de una forma integral.",
+        "Singularidad, porque considera las distintas características de sus estudiantes."
+      ],
+      "answer": "C",
+      "area": "Enfoque inclusivo y normativa"
+    },
+    {
+      "n": 36,
+      "q": "Lea la siguiente situación: Claudio, estudiante con diagnóstico de TEL, asiste a 3° Básico en una escuela con PIE. Su equipo de aula señala que presenta importantes avances en el área de lectura, en especial en la decodificación. Pese a ello, aún requiere ayudas para comprender textos escritos, pues no logra extraer información relevante, por ejemplo, en las evaluaciones no consigue comprender las instrucciones escritas. Si bien el equipo ha implementado diversas estrategias diversificadas, considera necesario efectuar adecuaciones curriculares al realizar pruebas escritas. A partir de lo anterior, ¿cuál de las siguientes adecuaciones curriculares es pertinente realizar con el estudiante?",
+      "opts": [
+        "Organizar espacios de distensión durante las lecturas.",
+        "Ajustar el medio de respuesta del estudiante a forma oral.",
+        "Otorgar más tiempo a lo largo de las evaluaciones escritas.",
+        "Destacar conceptos claves en la presentación de la evaluación."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 38,
+      "q": "Si un equipo docente planea favorecer la comprensión e identificación de la información relevante de textos informativos en estudiantes de 3° Básico que presenta TEL, ¿qué actividad contribuye al logro del objetivo planteado?",
+      "opts": [
+        "Realizar lectura compartida de los textos informativos trabajados en clases.",
+        "Complementar la lectura con un video que transmita información adicional.",
+        "Adjuntar a la lectura un glosario de términos esenciales del texto informativo.",
+        "Incorporar subtítulos que sinteticen y destaquen los diversos subtemas del texto."
+      ],
+      "answer": "D",
+      "area": "Estrategias didácticas y apoyos"
+    },
+    {
+      "n": 39,
+      "q": "Lea la siguiente situación: Un profesor de 1° Básico ha planificado una actividad expositiva en la cual los y las estudiantes deben realizar una breve descripción de la ubicación y función de los sentidos. En el curso hay dos estudiantes con diagnóstico TEL que presentan una producción limitada de estructuras sintácticas simples, con combinaciones de dos o tres palabras. ¿Cuál de las siguientes adecuaciones curriculares es apropiada para dar respuesta a las necesidades de apoyo de estos estudiantes?",
+      "opts": [
+        "Eliminar de la exposición la descripción de las funciones de los sentidos.",
+        "Flexibilizar el tiempo asignado para la presentación de la información de los sentidos.",
+        "Incorporar en la exposición la temática de medidas de cuidado de los órganos de los sentidos.",
+        "Priorizar en la exposición la nominación de los sentidos y su ubicación, postergando la descripción de funciones."
+      ],
+      "answer": "D",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 40,
+      "q": "Lea la siguiente situación: Al 1° Básico de una escuela con PIE asisten dos estudiantes con TEL expresivo. Ambos presentan necesidades de apoyo en su expresión, Fernando requiere apoyo en el acceso al léxico y Sergio, en su discurso, genera circunloquios. En la asignatura de Ciencias Naturales deben exponer oralmente sobre un animal, mencionando características como: tamaño, cubierta corporal, estructuras de desplazamiento y hábitat. ¿Cuál de las siguientes adecuaciones curriculares es apropiada para dar respuesta a las necesidades de apoyo de los estudiantes en la actividad de exposición oral?",
+      "opts": [
+        "Mediar la exposición de los estudiantes con preguntas claves.",
+        "Solicitar un trabajo escrito que aborde el contenido a evaluar.",
+        "Proporcionar la opción de usar gestos como apoyo al lenguaje oral.",
+        "Otorgar un procesador de voz que escriba la narración simultáneamente."
+      ],
+      "answer": "A",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 41,
+      "q": "Lea la siguiente situación: Felipe es un estudiante de 3° Básico que presenta TEL expresivo. En las evaluaciones escritas obtiene resultados que no reflejan sus aprendizajes, pues su escritura es lenta y no alcanza a responder en el tiempo asignado. Por ello, el equipo de aula realiza una adecuación curricular, definiendo que el estudiante responda sus evaluaciones de forma oral. A partir de lo anterior, ¿cuál es el criterio utilizado por el equipo de aula para la implementación de la adecuación curricular de acceso?",
+      "opts": [
+        "Ajuste del tiempo.",
+        "Forma de respuesta.",
+        "Organización del entorno.",
+        "Presentación de la información."
+      ],
+      "answer": "B",
+      "area": "Planificación y adecuaciones curriculares"
+    },
+    {
+      "n": 42,
+      "q": "De acuerdo con las orientaciones del Decreto Supremo N°170/2009, ¿cuál de las siguientes acciones promueve la participación activa de la familia en el Plan de Apoyo Individual de un o una estudiante con TEL?",
+      "opts": [
+        "Coordinar reuniones con la familia para evaluar en conjunto los objetivos de trabajo propuestos por los profesionales especialistas.",
+        "Compartir con la familia los resultados de la evaluación diagnóstica del o de la estudiante para que tomen conocimiento de su desempeño.",
+        "Revisar con la familia los antecedentes previos e informes de progreso de la o el estudiante para comunicarles sus requerimientos y avances.",
+        "Realizar jornadas de trabajo colaborativo con la familia para definir, en conjunto, las estrategias que se implementarán con la o el estudiante."
+      ],
+      "answer": "D",
+      "area": "Familia y comunidad"
+    },
+    {
+      "n": 43,
+      "q": "Lea la siguiente situación: Diego es un estudiante con diagnóstico de TEL que se incorpora al PIE de su escuela. Por ello, el equipo multiprofesional elabora el Plan de Apoyo Individual (PAI) que determina apoyos para responder a sus NEE, buscando aumentar el léxico del estudiante y favorecer la expresión de sus enunciados en contextos escolares y en el hogar. A partir de lo anterior, ¿qué estrategia promueve la participación activa e informada de la familia en el proceso de elaboración del Plan de Apoyo Individual (PAI)?",
+      "opts": [
+        "Comunicar el diagnóstico del estudiante y entregar una pauta de estimulación de desarrollo léxico, presente en el PAI, para ser implementada en el hogar.",
+        "Dar a conocer a la familia los apoyos que se entregarán al estudiante en el PAI y solicitar su colaboración para elaborar los recursos materiales que se usarán.",
+        "Informar a la familia los requerimientos del estudiante y confeccionar, en conjunto, un plan de comunicación aumentativa que se incorporara en el PAI del estudiante.",
+        "Presentar a la familia el informe clínico del estudiante y enseñarles estrategias de reformulación de lenguaje, que forman parte del PAl y pueden ser usadas en el hogar."
+      ],
+      "answer": "C",
+      "area": "Familia y comunidad"
+    }
+  ]
+}
