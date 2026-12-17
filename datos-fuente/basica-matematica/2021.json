@@ -1,0 +1,491 @@
+{
+ "año": 2021,
+ "cuadernillo": "66.SC-M(21) / SC-M",
+ "total_cuadernillo": 50,
+ "clave_oficial": "1 D 2 D 3 A 4 B 5 D 6 D 7 C 8 C 9 C 10 C 11 D 12 A 13 B 14 B 15 A 16 B 17 C 18 B 19 B 20 A 21 A 22 B 23 B 24 B 25 A 26 A 27 B 28 B 29 B 30 B 31 D 32 B 33 C 34 B 35 B 36 C 37 C 38 A 39 B 40 C 41 D 42 D 43 B 44 D 45 B 46 C 47 A 48 A 49 C 50 A",
+ "pendientes": [
+  7,
+  24,
+  25,
+  29,
+  33,
+  35,
+  36,
+  39,
+  41,
+  42
+ ],
+ "compartidas": {
+  "22": "2017-16"
+ },
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Didáctica",
+   "q": "Una profesora está trabajando en un 8° Básico el siguiente objetivo: “Comprender el principio combinatorio multiplicativo”, y diseñará una actividad para comenzar su clase.\n\n¿Cuál de las siguientes actividades de inicio permitiría que los estudiantes deduzcan este principio?",
+   "opts": [
+    "Determinar las combinaciones totales en el lanzamiento de dos monedas.",
+    "Determinar la probabilidad de un evento que involucre el lanzamiento de una moneda y un dado.",
+    "Determinar el espacio muestral que se obtiene al lanzar dos monedas, utilizando pares ordenados.",
+    "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 2,
+   "area": "Didáctica",
+   "q": "Una profesora se encuentra planificando una clase de 7° Básico para abordar la multiplicación de fracciones propias positivas. Durante la clase presentará el siguiente ejemplo numérico:\n\n1/5 · 2/3 = (1 · 2)/(5 · 3) = 2/15\n\nLuego, con el fin de facilitar la comprensión del contenido, mostrará la representación pictórica de este producto, de manera que los estudiantes verifiquen el resultado obtenido simbólicamente.\n\nConsiderando este propósito pedagógico, ¿qué estrategia es la más adecuada para representar esta operación?",
+   "opts": [
+    "Representar el producto de los denominadores de ambas fracciones en una retícula con 15 unidades. Luego, representar el producto de los numeradores coloreando 2 de estas unidades, las que, respecto de la retícula completa, corresponden al producto.",
+    "Representar cada fracción en dos circunferencias dibujadas en papel translúcido, usando diferentes diámetros para distinguirlas. Al superponerlas se obtienen 15 segmentos circulares, representando el producto como el área de la intersección de los colores respecto del área del entero.",
+    "Representar la primera fracción considerando como entero una hoja de papel, dividirla en 5 partes iguales y recortar solo 1. Luego, representar la segunda fracción, dividiendo este trozo en 3 partes iguales y recortando 2, las que, respecto de la hoja original, corresponden al producto.",
+    "Representar cada fracción con distinto color en dos cuadrados translúcidos de igual tamaño, usando barras horizontales en uno y verticales en otro. Al superponerlos se obtienen 15 partes iguales, representando el producto como la intersección de ambos colores respecto del entero."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 3,
+   "area": "Didáctica",
+   "q": "Un profesor de 6° Básico está planificando una clase del eje temático de Medición. En la clase anterior trabajó el concepto de área de cuerpos geométricos, y en esta clase comenzará a trabajar el siguiente objetivo de aprendizaje: “Calcular el área de cubos, expresando el resultado en cm² y m²”. Durante el inicio de la clase les recordará la fórmula del área de un cuadrado para que, con esta información, puedan desarrollar una guía de trabajo grupal coherente con el objetivo descrito.\n\nConsiderando este propósito pedagógico, ¿cuál de las siguientes secuencias de actividades es la más apropiada para esta guía de trabajo?",
+   "opts": [
+    "1) Deducen la fórmula del área de un cubo abriendo su red.\n2) Identifican cuerpos cúbicos en la sala de clases y calculan su área.\n3) Resuelven ejercicios con áreas de cubos, entregando sus respuestas en cm² o m², según corresponda.",
+    "1) Buscan la fórmula del área del cubo en internet y explican sus elementos.\n2) Resuelven ejercicios con áreas de cubos, entregando sus respuestas en cm² o m², según corresponda.\n3) Transforman medidas de área de cm² a m², y viceversa.",
+    "1) Identifican cuerpos cúbicos en la sala de clases y dibujan su red.\n2) Calculan el área de estos cuerpos con una fórmula dada por el profesor.\n3) Resuelven ejercicios con áreas de cubos, entregando sus respuestas en cm² o m², según corresponda.",
+    "1) Discuten una lista de fórmulas dadas por el profesor para reconocer cuál corresponde a la del área de un cubo.\n2) Identifican cuerpos cúbicos en la sala de clases y calculan su área.\n3) Transforman medidas de área de cm² a m², y viceversa."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 4,
+   "area": "Didáctica",
+   "q": "Un profesor de 5° Básico está trabajando con sus estudiantes ejercicios con sumas de fracciones con distinto denominador y observa que varios alumnos cometen el siguiente error:\n\n2/3 + 1/2 = (2 · 2 + 3 · 1)/(3 + 2) = (4 + 3)/5 = 7/5\n\nConsiderando la situación anterior, ¿cuál de las siguientes estrategias permitiría que los estudiantes comprendan y apliquen correctamente un método simbólico de suma de fracciones con distinto denominador?",
+   "opts": [
+    "Ubicar ambos números en la recta numérica para determinar su distancia al cero y, a partir de la suma de esas distancias, obtener la ubicación del resultado en la recta. Luego, identificar la fracción correspondiente y resolver el ejercicio.",
+    "Relacionar la operación con un ejemplo concreto para evidenciar el error. Luego, trabajar su desarrollo simbólico amplificando cada uno de los sumandos del ejercicio para vincularlo al concepto de fracción equivalente y resolverlo con un denominador común.",
+    "Explicar nuevamente el método de suma de fracciones de distinto denominador, utilizando ejemplos con otros valores, para que los estudiantes comprendan mediante la práctica el procedimiento. Luego, solicitarles que retomen el ejercicio.",
+    "Plantear un problema contextualizado en el que se utilicen los sumandos presentes en el ejercicio, de manera que los estudiantes comprendan la adición desde la composición aditiva en situaciones concretas. Luego, solicitar que expresen el resultado numéricamente."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 5,
+   "area": "Didáctica",
+   "q": "En una clase de Matemática de un 5° Básico, los estudiantes están trabajando una guía de multiplicación y división de números naturales. Durante la clase, un estudiante pregunta: “Profesora, ¿se puede dividir un número por 0?”.\n\n¿De qué manera podría la docente explicar por qué la división por cero no es posible, considerando que su respuesta debe ser precisa y, a la vez, comprensible para estudiantes de 5° Básico?",
+   "opts": [
+    "Señalando a los estudiantes que la división por cero no se puede definir ni determinar, porque el resultado que obtendrían al resolver esa operación sería un número tan grande, que no podrían representarlo con cifras.",
+    "Señalando a los estudiantes que no se puede dividir por cero, porque la división representa una repartición y esta solo puede realizarse en cantidades mayores o iguales a 1. Luego, ejemplificar lo anterior a través de una situación contextualizada.",
+    "Solicitando a los estudiantes que utilicen sus calculadoras para hacer distintas divisiones por cero, por ejemplo, 1 : 0, 2 : 0, 17 : 0, etc. Luego, preguntarles qué es lo que aparece en la pantalla de la calculadora, elaborando hipótesis al respecto.",
+    "Solicitando a los estudiantes que supongan que sí pueden dividir por cero; por ejemplo, que supongan que 7 : 0 da como resultado un valor. Luego, pedirles que verifiquen esta división con una multiplicación por 0 y que evalúen si existe un valor que cumpla con ello."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 6,
+   "area": "Didáctica",
+   "q": "Un docente de 7° Básico está trabajando con sus estudiantes el concepto de media aritmética y su cálculo. Durante la clase, desarrolla el siguiente ejercicio a modo de ejemplo:\n\n¿Cuál es la media aritmética del conjunto de datos conformado por 2, 2, 3 y 5?\n\nx̄ = (2 + 2 + 3 + 5)/4 = 12/4 = 3\n\nAunque la mayoría de los estudiantes están familiarizados con el cálculo del promedio, hay algunos que no comprenden el desarrollo anterior.\n\n¿Cuál de las siguientes maneras de abordar el ejercicio facilita la comprensión del procedimiento que permite determinar la media aritmética?",
+   "opts": [
+    "Entregando la fórmula de media de los datos de la forma x̄ = (x₁ + x₂ + x₃ + … + xₙ)/n y definiendo xᵢ como cada dato y n como la cantidad de datos.",
+    "Desarrollando la operación a través de una adición de frecuencias relativas representadas como fracciones de igual denominador: x̄ = 2/4 + 2/4 + 3/4 + 5/4",
+    "Utilizando calculadora para determinar promedios, con el fin de evitar que errores de cálculo obstaculicen la aplicación de esta medida de tendencia central.",
+    "Representando el promedio como una repartición equitativa: “Se tienen cuatro bolsas con distinta cantidad de fichas: 2, 2, 3 y 5. ¿Cuántas fichas habría que repartir en cada bolsa para que tengan igual cantidad de fichas?”."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 8,
+   "area": "Didáctica",
+   "q": "Un docente está trabajando con un 5° Básico una clase cuyo objetivo es el siguiente: “Medir longitudes con unidades estandarizadas y determinar reglas de transformación entre estas unidades de medida”.\n\nPara esto, ordenó a los estudiantes en grupos y les indicó realizar la siguiente actividad:\n\n1) Usar una huincha de medir, que indique tanto metros como centímetros, para medir la longitud de distintos objetos de la sala de clase.\n2) Registrar las medidas de estos objetos en ambas unidades de medida.\n3) Formular una regla para transformar los centímetros a metros.\n\nLa primera y segunda parte de la actividad funcionó bien. Sin embargo, en la tercera parte varios grupos llegaron a la conclusión de que para transformar una medida de centímetros a metros, es necesario multiplicar por 100, pues un metro tiene 100 centímetros.\n\nTomando en cuenta la conclusión de los estudiantes, ¿cuál de las siguientes intervenciones del docente sería la más adecuada para orientarlos en su aprendizaje?",
+   "opts": [
+    "Pedirles que formulen nuevamente una regla para transformar de centímetros a metros, revisando los registros de sus mediciones y realizando con mayor cuidado sus procedimientos.",
+    "Señalarles que la regla encontrada transforma una medida de metros a centímetros y no al revés. Luego, solicitar que corrijan su respuesta escribiendo la operación inversa a la hallada anteriormente.",
+    "Pedirles que usen la regla formulada para transformar los centímetros de longitud de los objetos medidos a metros y que comparen este resultado con su registro anterior, ajustando la regla según lo observado.",
+    "Señalarles que su conclusión es incorrecta, pues para transformar de centímetros a metros una medida, esta debe dividirse por 100. Luego, mostrarles que esto se cumple aplicándolo en las mediciones antes realizadas."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 9,
+   "area": "Didáctica",
+   "q": "Una profesora de 8° Básico está trabajando con sus estudiantes la unidad de Álgebra, y en sus próximas clases abordará el objetivo “Representar inecuaciones de manera concreta, pictórica o simbólica”. Para esto, la primera actividad se enfocará en activar los conocimientos previos indispensables para desarrollar este objetivo.\n\n¿Cuáles son los conocimientos previos que necesariamente debe activar la profesora en la primera actividad?",
+   "opts": [
+    "1) Traducción de lenguaje natural a lenguaje algebraico.\n2) Reducción de términos semejantes.",
+    "1) Operatoria básica con números enteros.\n2) Resolución de ecuaciones lineales mediante diversas representaciones.",
+    "1) Comprensión del significado de los signos >, <, ≥ y ≤.\n2) Interpretación de una desigualdad, usando una balanza en desequilibrio.",
+    "1) Representación gráfica de una inecuación.\n2) Interpretación de las soluciones de una inecuación."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 10,
+   "area": "Didáctica",
+   "q": "Una docente de 8° Básico está planificando las clases de la unidad de Geometría; en particular, la clase cuyo objetivo es “Aplicar el teorema de Pitágoras en la obtención de medidas incógnitas de lados de triángulos rectángulos, justificando procedimientos”.\n\n¿Cuáles son los conocimientos previos que necesariamente deben manejar los estudiantes para enfrentar exitosamente este objetivo?",
+   "opts": [
+    "1) Determinar áreas de triángulos.\n2) Determinar áreas de cuadrados.\n3) Resolver ecuaciones lineales.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de triángulos.\n3) Determinar áreas de cuadrados.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de cuadrados.\n3) Resolver ecuaciones lineales.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de triángulos.\n3) Resolver ecuaciones lineales."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 11,
+   "area": "Didáctica",
+   "q": "En 5° Básico la profesora está desarrollando el siguiente objetivo de aprendizaje: “Descubrir una regla que explique una sucesión dada y que permita hacer predicciones.”\n\n¿Cuál de los siguientes indicadores de evaluación permitirá verificar si el objetivo anterior está logrado?",
+   "opts": [
+    "Formulan predicciones a partir de un patrón dado.",
+    "Describen los términos de una sucesión para encontrar una regularidad entre ellos.",
+    "Construyen una sucesión a partir de un patrón dado y verifican la validez de la construcción.",
+    "Extienden una sucesión y explican cómo se obtiene un término a partir del anterior."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 12,
+   "area": "Didáctica",
+   "q": "Una profesora de 8° Básico ha trabajado en clases con sus estudiantes el objetivo “Comprender el concepto de variación porcentual”.\n\n¿Cuál de los siguientes indicadores le permite a la docente obtener información acerca del logro del objetivo?",
+   "opts": [
+    "Identificar aumentos o reducciones porcentuales en situaciones contextualizadas y registrarlos simbólicamente.",
+    "Resolver problemas que involucran calcular aumentos o reducciones porcentuales en situaciones reales.",
+    "Comparar aumentos o reducciones porcentuales en situaciones contextualizadas para orientar la toma de decisiones.",
+    "Reconocer los datos que permiten resolver problemas que involucran calcular aumentos o reducciones porcentuales."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 13,
+   "area": "Didáctica",
+   "q": "Una profesora de 6° Básico está trabajando con sus estudiantes la resolución de ecuaciones de primer grado con una incógnita, utilizando diferentes estrategias. Durante una clase, la docente aborda la estrategia de descomposición y correspondencia 1 a 1 entre los términos en cada lado de la ecuación.\n\n¿Cuál de los siguientes desempeños da cuenta de que los estudiantes aprendieron a utilizar esta estrategia en la resolución de ecuaciones?",
+   "opts": [
+    "1) Representar la ecuación 14 = 6 + x de manera concreta; por ejemplo, mediante una balanza en desequilibrio, con 14 cubos a un lado y 6 al otro.\n2) Identificar la cantidad de cubos que permiten equilibrar la balanza anterior.\n3) Expresar la solución en lenguaje algebraico: x = 8",
+    "1) Traducir la ecuación 14 = 6 + x a lenguaje natural mediante frases como “¿Qué número sumado a 6 da como resultado 14?”.\n2) Hallar el número mediante la estrategia 6 + 8 = 6 + x\n3) Expresar la solución en lenguaje algebraico: x = 8",
+    "1) Modelar el problema “¿Qué número sumado a 6 da como resultado 14?”, mediante la ecuación 14 = 6 + x?\n2) Resolver la ecuación planteada, obteniendo x = 8\n3) Responder el problema.",
+    "1) Modelar el problema “Si me regalaron 6 lápices y ahora tengo 14, ¿cuántos lápices tenía inicialmente?”, mediante la ecuación 14 = 6 + x\n2) Resolver la ecuación planteada, obteniendo x = 8\n3) Responder el problema."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 14,
+   "area": "Números",
+   "q": "Se tiene una división de dos números naturales cuyo cociente no es exacto. Si el dividendo se disminuye en una unidad y el divisor se mantiene, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
+   "opts": [
+    "El cociente disminuye en una unidad y el resto se mantiene.",
+    "El resto disminuye en una unidad y el cociente se mantiene.",
+    "Tanto el resto como el cociente aumentan en una unidad.",
+    "Tanto el resto como el cociente disminuyen en una unidad."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 15,
+   "area": "Números",
+   "q": "Observe los siguientes números:\n\n33,3̄     33,3̄0̄     33,2̄3̄\n\n¿En cuál de las siguientes opciones los números están ordenados de menor a mayor?",
+   "opts": [
+    "33,2̄3̄ < 33,3̄0̄ < 33,3̄",
+    "33,3̄ < 33,2̄3̄ < 33,3̄0̄",
+    "33,2̄3̄ < 33,3̄ < 33,3̄0̄",
+    "33,3̄ < 33,3̄0̄ < 33,2̄3̄"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 16,
+   "area": "Números",
+   "q": "¿Cuál de las siguientes situaciones describe a dos variables que siempre son directamente proporcionales?",
+   "opts": [
+    "La cantidad de tomates y el volumen del cajón que los contiene.",
+    "El perímetro de un cuadrado y la longitud de uno de sus lados.",
+    "El área de un cuadrado y la longitud de uno de sus lados.",
+    "Las horas de estudio y el rendimiento de un alumno."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 17,
+   "area": "Números",
+   "q": "En un centro de información turística, a cada persona se le entrega un mapa con los lugares turísticos de la zona que está visitando. El mapa utiliza una escala que tiene una relación tal que 6 cm corresponden a 600 m de la realidad.\n\nSi x es la distancia entre dos puntos del mapa e y es la distancia real entre estos dos lugares, con ambas magnitudes medidas en centímetros, ¿cuál de las siguientes expresiones algebraicas representa la relación entre estas dos variables?",
+   "opts": [
+    "y/x = 100",
+    "y/x = 1/100",
+    "y/x = 10 000",
+    "y/x = 1 000"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 18,
+   "area": "Números",
+   "q": "100 g de naranja aportan cerca de 87 g de agua al cuerpo. Si n es la cantidad de gramos de naranja consumidos en una semana, ¿cuánta agua aporta al cuerpo el consumo semanal de naranja?",
+   "opts": [
+    "(87 · 100)/(7n)",
+    "(n · 87)/100",
+    "(7n · 87)/100",
+    "(87 · 100)/n"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "En tres cines A, B y C de un multicine se exhibe una película durante una semana, registrando una asistencia de público en la razón 3 : 4 : 6, respectivamente.\n\nSi en la sala A hubo 2 100 espectadores, ¿cuántas personas asistieron, en total, a los cines B y C?",
+   "opts": [
+    "4 200",
+    "7 000",
+    "7 200",
+    "9 100"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 20,
+   "area": "Números",
+   "q": "¿Cuántos centímetros mide la arista de un cubo cuyo volumen es 27 · 10³⁶ cm³?",
+   "opts": [
+    "3 · 10¹²",
+    "3 · 10³⁶",
+    "9 · 10¹²",
+    "9 · 10³⁶"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 21,
+   "area": "Números",
+   "q": "La distancia entre los planetas del sistema solar y el Sol varía de acuerdo a las órbitas de los planetas. En la siguiente tabla se muestran estas distancias:\n\nPlaneta | Distancia al Sol (en km)\nMercurio | 57 910 000\nVenus | 108 200 000\nTierra | 146 600 000\nMarte | 227 940 000\nJúpiter | 778 330 000\nSaturno | 1 429 400 000\nUrano | 2 870 990 000\nNeptuno | 4 504 300 000\n\n¿Cuál de las siguientes opciones, expresadas en notación científica, representa aproximadamente cuántos kilómetros más hay de distancia entre Urano y el Sol con respecto a Venus y el Sol?",
+   "opts": [
+    "2,76 · 10⁹",
+    "2,97 · 10⁹",
+    "2,76 · 10¹⁰",
+    "1,79 · 10⁹"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 23,
+   "area": "Números",
+   "q": "Si x = 8 e y = 2, ¿cuál es el valor de la expresión 2√(xy³)?",
+   "opts": [
+    "8",
+    "16",
+    "64",
+    "128"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 26,
+   "area": "Álgebra",
+   "q": "¿Cuál de los siguientes problemas se puede resolver al desarrollar la ecuación 40 + x = 3(6 + x)?",
+   "opts": [
+    "Un padre tiene 40 años y su hijo 6. ¿En cuántos años más el padre tendrá el triple de la edad de su hijo?",
+    "La suma de un número y 40 es equivalente a la suma entre el triple de 6 y el mismo número. ¿Cuál es el número?",
+    "Agregar 40 unidades a un número es equivalente a agregar al triple de ese mismo número, 6 unidades. ¿Cuál es el número?",
+    "Juan tiene el triple de autitos que Felipe. Si se agregan 6 autitos a los que tiene Juan, tendrá 40 más que Felipe. ¿Cuántos autitos tiene Felipe?"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 27,
+   "area": "Álgebra",
+   "q": "La edad de una madre es el triple de la edad de su hija. Si hoy la hija tiene 12 años, ¿en cuántos años más ella tendrá la mitad de la edad de su madre?",
+   "opts": [
+    "6",
+    "12",
+    "24",
+    "36"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 28,
+   "area": "Álgebra",
+   "q": "José puso sobre la balanza de su cocina un frasco vacío de 1 L de capacidad, y la balanza marcó 500 g. Él fue llenando el frasco con un líquido, observando que cada 100 mL de líquido, la balanza aumentaba 200 g.\n\nSi x corresponde a los mL de líquido que hay en el frasco y f(x) a los gramos que marca la balanza para esa cantidad de líquido, ¿cuál es el dominio de esta función?",
+   "opts": [
+    "Dom f = [1, 1,5]",
+    "Dom f = [0, 1 000]",
+    "Dom f = [0, 2 500]",
+    "Dom f = [500, 2 500]"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 30,
+   "area": "Álgebra",
+   "q": "La cantidad de dinero que Sara ha ahorrado durante un año, se modela con la siguiente función:\n\nf(x) = 20 000 · x + 7 000\n\nSi en la función anterior, x corresponde a la cantidad de meses que han transcurrido desde que Sara comenzó a ahorrar y f(x) al monto de dinero al finalizar dicho mes, ¿en cuánto aumentará el monto de dinero ahorrado cuando hayan transcurrido 3 meses?",
+   "opts": [
+    "En $ 40 000",
+    "En $ 60 000",
+    "En $ 67 000",
+    "En $ 81 000"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 31,
+   "area": "Geometría",
+   "q": "La siguiente serie de pasos corresponde a la construcción de un elemento secundario de un triángulo, considerando una distancia entre la punta fija del compás y la móvil mayor a m(AB)/2:\n\n• Posicionar el compás en el punto A y trazar un arco de circunferencia.\n• Con la misma abertura, posicionar el compás en el punto B y trazar un arco de circunferencia.\n• Unir los puntos donde se intersectan ambos arcos de circunferencia.\n• Verificar que la recta trazada en el paso anterior es perpendicular a la base del triángulo.\n\nSi se construyera el mismo elemento correspondiente a los tres lados del triángulo, ¿cuál sería el punto de intersección de estos tres elementos?",
+   "opts": [
+    "Incentro.",
+    "Baricentro.",
+    "Ortocentro.",
+    "Circuncentro."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 32,
+   "area": "Geometría",
+   "q": "En un triángulo ABC, los ángulos asociados a los vértices A y B se denominan ∠α y ∠β, respectivamente.\n\nSi m(∠α) > m(∠β), ¿qué desigualdad se cumple siempre en relación con la medida de los lados del triángulo?",
+   "opts": [
+    "m(AC) > m(BC)",
+    "m(BC) > m(AC)",
+    "m(AB) + m(BC) < m(AC)",
+    "m(AB) − m(AC) > m(BC)"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 34,
+   "area": "Geometría",
+   "q": "Si sobre los catetos de un triángulo rectángulo se construyen dos cuadrados de áreas 1 cm² y 2 cm², respectivamente, ¿cuánto mide la hipotenusa de dicho triángulo?",
+   "opts": [
+    "√1 cm",
+    "√3 cm",
+    "√4 cm",
+    "√5 cm"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 37,
+   "area": "Geometría",
+   "q": "Una pareja desea alfombrar el living y el dormitorio de su casa. Las medidas de las habitaciones son las siguientes:\n\nPieza | Largo (en m) | Ancho (en m)\nLiving | 6,0 | 3,5\nDormitorio | 4,0 | 3,5\n\nPara esto, miran precios en dos fábricas:\n• Fábrica 1: $ 2 550 el metro cuadrado, cortado a la medida.\n• Fábrica 2: $ 9 750 el metro lineal, con un ancho de 3,5 metros.\n\n¿Cuánto ahorran al optar por la oferta más económica, aproximando la diferencia a la unidad de mil más cercana?",
+   "opts": [
+    "$ 5 000",
+    "$ 7 000",
+    "$ 8 000",
+    "$ 11 000"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 38,
+   "area": "Geometría",
+   "q": "Un líquido se encuentra en un recipiente cuya forma es un prisma recto rectangular de base 4 cm por 3 cm. Al vaciarse a otro recipiente que tiene la misma forma y cuya base es 1 cm menos por lado, ¿cuál será la altura del líquido en el segundo recipiente?",
+   "opts": [
+    "El doble de la altura en el primer recipiente.",
+    "6 cm más que la altura en el primer recipiente.",
+    "9 cm más que la altura en el primer recipiente.",
+    "La mitad de la altura en el primer recipiente."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 40,
+   "area": "Geometría",
+   "q": "Si a una figura plana se le aplica una composición de dos transformaciones isométricas idénticas, ¿cuál de los siguientes movimientos permite que la figura original siempre vuelva a la misma posición?",
+   "opts": [
+    "Una rotación respecto del centro de simetría.",
+    "Una reflexión respecto de dos rectas paralelas.",
+    "Una reflexión respecto del mismo eje de simetría.",
+    "Una rotación respecto del mismo centro y ángulo de giro."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 43,
+   "area": "Datos y probabilidades",
+   "q": "¿Qué significa que en una localidad el promedio de hijos por familia sea 2,2?",
+   "opts": [
+    "Que la mayoría de las familias tiene entre 2 y 3 hijos.",
+    "Que por cada 1 000 familias hay aproximadamente 2 200 hijos.",
+    "Que hay más familias con 2 hijos que con 3 hijos.",
+    "Que si se selecciona al azar 220 familias, hay aproximadamente 100 hijos."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 44,
+   "area": "Datos y probabilidades",
+   "q": "En una librería se organizará un club de lectura y para esto se solicitó a los interesados algunos datos personales. A continuación se muestran las edades de estas personas:\n\nEdad, en años, de los interesados en el club de lectura\n30 | 25 | 61 | 23 | 34 | 23\n20 | 28 | 60 | 18 | 38 | 24\n26 | 73 | 76 | 29 | 20 | 25\n20 | 73 | 40 | 24 | 22 | 49\n\nSi el encargado de la librería organizará dos grupos por edad, con una cantidad similar de miembros, ¿qué indicador estadístico le sería útil para determinar la edad límite entre ambos grupos?",
+   "opts": [
+    "Moda.",
+    "Media.",
+    "Rango.",
+    "Mediana."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 45,
+   "area": "Datos y probabilidades",
+   "q": "Un canal de televisión comenzó a transmitir cinco de sus programas en su señal online. Estos programas se transmiten una vez a la semana y, al cabo de un mes, ya hay cuatro emisiones de cada uno de ellos. Para analizar la audiencia en este medio se está registrando la cantidad de espectadores que sintoniza cada emisión, en una tabla como la que se muestra a continuación:\n\nPrograma | Semana 1 | Semana 2 | Semana 3 | Semana 4\nA | | | | \nB | | | | \nC | | | | \nD | | | | \nE | | | | \n\nCon la información anterior, ¿qué procedimiento estadístico permite identificar qué programa es el que tiene mayor audiencia semanal?",
+   "opts": [
+    "Determinar el programa que durante más semanas haya sido la moda.",
+    "Determinar el programa cuya cantidad promedio de espectadores por emisión sea la más alta.",
+    "Comparar la audiencia de las 20 emisiones, determinando el programa cuya emisión sea la moda.",
+    "Comparar la audiencia por emisión de cada programa, determinando el programa cuyo rango sea el más alto."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 46,
+   "area": "Datos y probabilidades",
+   "q": "En un liceo, los profesores quieren conocer la cantidad de horas que los estudiantes de 4 Medio dedican al descanso. Para ello, elaboran una encuesta y seleccionan algunos de los estudiantes para contestarla.\n\nEn la siguiente tabla se definen algunos grupos de estudiantes:\n\nGrupo | Descripción | Cantidad\nI | Todos los estudiantes del liceo | 1 400\nII | Todos los estudiantes de 4 Medio del liceo | 120\nIII | Estudiantes que contestan la encuesta | 80\n\n¿Cuál de las siguientes afirmaciones es verdadera con respecto a los grupos de estudiantes definidos?",
+   "opts": [
+    "El grupo I es población y el grupo II es muestra.",
+    "El grupo I es población y el grupo III es muestra.",
+    "El grupo II es población y el grupo III es muestra.",
+    "Tanto el grupo I como el grupo II son poblaciones."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 47,
+   "area": "Datos y probabilidades",
+   "q": "En una empresa hay 800 trabajadores, donde la razón entre hombres y mujeres es 3 : 5. Del total de empleados, el 70% pertenece al departamento A y el resto, al departamento B. Para decidir si realizar un convenio con un instituto de idiomas, se diseñó un cuestionario para conocer el nivel de inglés que manejan los trabajadores.\n\nEl cuestionario se aplicó a 112 trabajadores del departamento A y a 48 del departamento B, quienes se ofrecieron voluntariamente, habiendo una distribución similar entre hombres y mujeres.\n\n¿Cuál es la principal limitación del muestreo realizado respecto de su representatividad de la población?",
+   "opts": [
+    "Escoge la muestra a través de voluntarios, pudiendo haber sesgo de autoselección.",
+    "Define un tamaño muestral que corresponde solo al 20% del tamaño de la población.",
+    "Omite la distribución de género de la población para mantener esa misma proporción en la muestra.",
+    "Considera una cantidad distinta de trabajadores de cada departamento, representándolos de manera desigual."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 48,
+   "area": "Datos y probabilidades",
+   "q": "En la siguiente tabla se muestra la cantidad de películas y series disponibles en una plataforma, organizadas según categorías:\n\nCategoría | Películas | Series\nAcción | 5 | 12\nTerror | 3 | 20\nCiencia ficción | 6 | 15\nRomance | 10 | 11\n\nSi se seleccionan al azar dos programas diferentes para ver en esta plataforma, ¿qué pares de eventos tienen la misma probabilidad de ser escogidos?",
+   "opts": [
+    "• Evento 1: Ver una película de acción y una serie de acción.\n• Evento 2: Ver una película de terror y una serie de terror.",
+    "• Evento 1: Ver dos películas de romance.\n• Evento 2: Ver una película de acción y una serie de ciencia ficción.",
+    "• Evento 1: Ver dos películas de ciencia ficción.\n• Evento 2: Ver una película de terror y una serie de acción.",
+    "• Evento 1: Ver una película de ciencia ficción y una serie de ciencia ficción.\n• Evento 2: Ver una película de romance y una serie de romance."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 49,
+   "area": "Datos y probabilidades",
+   "q": "En la siguiente tabla se muestra la frecuencia relativa del color rojo, obtenida al girar una ruleta con distintos colores:\n\nCantidad de giros | Frecuencia relativa del color rojo\n100 | 0,3100\n500 | 0,3490\n1 000 | 0,3270\n5 000 | 0,3362\n\nSi se gira 100 veces más esta ruleta, ¿cuál de los siguientes valores es el que más se aproxima a la probabilidad de obtener el color rojo?",
+   "opts": [
+    "0,3100",
+    "0,3270",
+    "0,3362",
+    "0,3490"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 50,
+   "area": "Datos y probabilidades",
+   "q": "En una reserva de protección de roedores chilenos hay solo vizcachas, chinchillas y degús. Se sabe que por cada degú hay 4 vizcachas y que el 40% de los roedores de la reserva son chinchillas.\n\nSi se elige alguno de estos tres roedores al azar, ¿cuál es la probabilidad de que sea un degú?",
+   "opts": [
+    "0,12",
+    "0,15",
+    "0,20",
+    "0,25"
+   ],
+   "answer": "A"
+  }
+ ]
+}

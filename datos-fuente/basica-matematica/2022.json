@@ -1,0 +1,423 @@
+{
+ "año": 2022,
+ "cuadernillo": "SC-M(22) / EB-M(23) / PC-M(23)",
+ "total_cuadernillo": 48,
+ "clave_oficial": "1 D 2 D 3 B 4 B 5 D 6 A 7 C 8 C 9 A 10 A 11 C 12 C 13 A 14 D 15 B 16 C 17 A 18 A 19 D 20 B 21 B 22 B 23 C 24 B 25 B 26 B 27 A 28 A 29 B 30 C 31 B 32 C 33 B 34 C 35 D 36 C 37 A 38 D 39 C 40 C 41 D 42 B 43 C 44 B 45 C 46 C 47 C 48 D",
+ "pendientes": [
+  4,
+  22,
+  27,
+  32,
+  33,
+  34,
+  35,
+  38,
+  40
+ ],
+ "compartidas": {
+  "13": "2021-15",
+  "18": "2021-20",
+  "25": "2021-28",
+  "31": "2021-32",
+  "41": "2021-44",
+  "46": "2021-49"
+ },
+ "preguntas": [
+  {
+   "n": 1,
+   "area": "Didáctica",
+   "q": "Una profesora está trabajando el siguiente objetivo: “Comprender el principio combinatorio multiplicativo”, y diseñará una actividad para comenzar su clase.\n\n¿Cuál de las siguientes tareas de inicio puede realizar la docente para favorecer que los estudiantes deduzcan este principio?",
+   "opts": [
+    "Determinar las combinaciones totales en el lanzamiento de dos monedas.",
+    "Determinar la probabilidad de un evento que involucre el lanzamiento de una moneda y un dado.",
+    "Determinar el espacio muestral que se obtiene al lanzar dos monedas, utilizando pares ordenados.",
+    "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 2,
+   "area": "Didáctica",
+   "q": "Un profesor está planificando las clases en las que abordará el siguiente objetivo: “Comprender y aplicar características y propiedades asociadas al círculo”. Dado que los estudiantes están en una etapa inicial del aprendizaje de este objetivo, el docente decide comenzar con una clase en la que estimen de manera intuitiva el valor de π.\n\n¿Cuál de las siguientes actividades a realizar por los estudiantes permite abordar el objetivo, considerando el propósito pedagógico descrito?",
+   "opts": [
+    "Buscan información sobre el número π y su relación con círculos y circunferencias.",
+    "Resuelven problemas introductorios que involucran el cálculo de perímetro y área de un círculo.",
+    "Calculan perímetro y área de círculos de diferentes radios, utilizando valores aproximados del número π.",
+    "Miden el perímetro de círculos de diferente radio y determinan la relación entre perímetro y radio correspondientes."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 3,
+   "area": "Didáctica",
+   "q": "Un profesor de 6° Básico está planificando una clase en la cual trabajará el siguiente objetivo de aprendizaje: “Conjeturar acerca de la tendencia de resultados obtenidos en repeticiones de un mismo experimento con dados, monedas u otros, de manera manual y/o usando un software educativo”. Para esto, dividirá al curso en grupos de 3 integrantes y los hará realizar una actividad utilizando dados.\n\nConsiderando que los alumnos se encuentran en la etapa inicial del aprendizaje de este contenido, ¿cuál de las siguientes actividades permite abordar el objetivo propuesto?",
+   "opts": [
+    "Cada grupo debe lanzar 12 veces un dado y anotar los puntos obtenidos en cada lanzamiento. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
+    "Cada grupo debe lanzar 120 veces un dado y anotar los puntos obtenidos en cada lanzamiento. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
+    "Cada grupo debe lanzar simultáneamente dos dados y anotar la suma de los puntos obtenidos, realizando este experimento 24 veces. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
+    "Cada grupo debe lanzar simultáneamente dos dados y anotar la suma de los puntos obtenidos, realizando este experimento 120 veces. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 5,
+   "area": "Didáctica",
+   "q": "Una profesora de 6° Básico está resolviendo junto con los estudiantes una guía de ejercicios sobre razones. En clases anteriores trabajó con ellos diferentes formas de representarlas. Durante la clase, observa que si bien la mayoría de los estudiantes aplican correctamente el concepto de razón en ejercicios numéricos, no comprenden la diferencia entre a : b y b : a (o entre 1 : 2 y 2 : 1, por ejemplo).\n\n¿De qué manera podría la docente explicar la distinción entre ambas razones, de modo que los estudiantes puedan aclarar su confusión y replicar lo aprendido en futuros ejercicios?",
+   "opts": [
+    "Expresando ambas razones como fracciones.",
+    "Representando ambas razones a través de cuadrículas.",
+    "Ubicando en la recta numérica el valor de la razón de ambas razones.",
+    "Ejemplificando a través de una situación real la aplicación de ambas razones."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 6,
+   "area": "Didáctica",
+   "q": "Una profesora está trabajando con los estudiantes la multiplicación de racionales positivos. Para esto, planifica una clase en la que se abordará el producto entre un número natural y una fracción positiva. Según su experiencia, uno de los errores más frecuentes de los alumnos respecto de este contenido es confundir el producto de un número natural por una fracción con la amplificación de esta. Por ejemplo, un ejercicio como 10 · 3/4 lo resolverían como (10 · 3)/(10 · 4). Debido a esto, la docente decide iniciar la clase abordando esta confusión.\n\n¿Cuál de las siguientes acciones a realizar por la docente permite que los estudiantes comprendan la diferencia entre ambos procedimientos?",
+   "opts": [
+    "Representar pictóricamente 10 veces la fracción 3/4 y luego la fracción 30/40, comparando estas representaciones para determinar si son o no equivalentes.",
+    "Modelar un problema sencillo planteado por la docente a través de la operación (10 · 3)/(10 · 4) y otro a través de la operación 10 · 3/4, desarrollando ambas y comparando sus resultados.",
+    "Explicar por qué la amplificación de fracciones no es equivalente a la multiplicación entre naturales y fracciones, planteando distintos ejemplos que den cuenta de esta diferencia.",
+    "Transformar el producto de un natural por una fracción en una fracción en que este multiplica solo al numerador, para distinguirlo de la amplificación de fracciones en ejercicios dados."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 7,
+   "area": "Didáctica",
+   "q": "Una profesora, al inicio de la unidad de Álgebra, durante una clase cuyo objetivo es: “Interpretar la propiedad distributiva de la multiplicación”, define esta propiedad y luego explica que cada término del primer paréntesis debe multiplicar a los dos del segundo paréntesis, por medio de la siguiente expresión:\n\n(a + b) · (c + d) = a · c + a · d + b · c + b · d\n\nLa docente observa que hay un grupo de alumnos que presenta dificultades en el desarrollo de operaciones algebraicas, resolviendo (a + b) · (c + d) como a · c + b · d, por lo que decide demostrar esta propiedad a través de su representación pictórica.\n\n¿Cuál de las siguientes intervenciones de la docente permite complementar su explicación, favoreciendo de manera directa la comprensión de la propiedad distributiva en estos estudiantes?",
+   "opts": [
+    "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: a y b, y cuyo ancho corresponda a c. Luego, mediante el cálculo de áreas de este rectángulo, comprobar la propiedad distributiva.",
+    "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: 3 y 4, y cuyo ancho esté compuesto de otros dos segmentos: 1 y 2. Luego, calcular las áreas de los rectángulos determinados por dichos segmentos.",
+    "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: a y b, y cuyo ancho esté compuesto de otros dos segmentos: c y d. Luego, mediante el cálculo de áreas de este rectángulo, comprobar la propiedad distributiva.",
+    "Utilizar un rectángulo de área 21, cuyo largo y ancho están compuestos de dos segmentos: 3 y 4, y x y 2, respectivamente. Luego, mediante el cálculo de áreas de este rectángulo, determinar el valor de x y comprobar la propiedad distributiva."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 8,
+   "area": "Didáctica",
+   "q": "Una docente está planificando las clases de la unidad de Geometría; en particular, la clase cuyo objetivo es: “Aplicar el teorema de Pitágoras en la obtención de medidas incógnitas de lados de triángulos rectángulos, justificando procedimientos”.\n\n¿Cuáles son los conocimientos previos que necesariamente deben manejar los estudiantes para enfrentar exitosamente este objetivo?",
+   "opts": [
+    "1) Determinar áreas de triángulos.\n2) Determinar áreas de cuadrados.\n3) Resolver ecuaciones lineales.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de triángulos.\n3) Determinar áreas de cuadrados.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de cuadrados.\n3) Resolver ecuaciones lineales.",
+    "1) Determinar raíces cuadradas de números naturales.\n2) Determinar áreas de triángulos.\n3) Resolver ecuaciones lineales."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 9,
+   "area": "Didáctica",
+   "q": "Una profesora está trabajando con los estudiantes la operatoria de números racionales, específicamente la multiplicación y división de fracciones, mediante la resolución de una colección de ejercicios. Al monitorear su trabajo observó que una alumna realizó el siguiente desarrollo:\n\n(1) 28/30 · 18/49 = (7 · 2 · 2)/(5 · 2 · 3) · (3 · 3 · 2)/(7 · 7) = 12/35\n(2) 10/21 : 33/35 = (2 · 5)/(7 · 3) : (3 · 11)/(7 · 5) = 2/7 : 11/7 = 2/7 · 7/11 = 2/11\n(3) 14/9 · 18/25 : 6/7 = (7 · 2)/(3 · 3) · (3 · 3 · 2)/(5 · 5) : (3 · 2)/7 = (2 · 2)/(1 · 5 · 5) : (3 · 2)/1 = (2 · 2)/(1 · 5 · 5) · 1/(3 · 2) = 2/75\n\nA partir de la respuesta de la estudiante, ¿qué se puede inferir con respecto a la dificultad que ocasionó su error?",
+   "opts": [
+    "Extendió la simplificación de fracciones de la multiplicación a la división.",
+    "Omitió la jerarquía de las operaciones al resolver ejercicios de operatoria combinada.",
+    "Omitió la noción de equivalencia asociada a la simplificación, realizando de manera incompleta este proceso.",
+    "Confundió la división con la multiplicación de fracciones, resolviendo ambas operaciones como si fuesen un producto."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 10,
+   "area": "Didáctica",
+   "q": "Una profesora ha trabajado en clases con los estudiantes el objetivo: “Comprender el concepto de variación porcentual”.\n\n¿Cuál de los siguientes indicadores debe considerar la docente al evaluar el aprendizaje trabajado, en tanto revela que se está logrando el objetivo?",
+   "opts": [
+    "Identificar aumentos o reducciones porcentuales en situaciones contextualizadas y registrarlos simbólicamente.",
+    "Resolver problemas que involucran calcular aumentos o reducciones porcentuales en situaciones reales.",
+    "Comparar aumentos o reducciones porcentuales en situaciones contextualizadas para orientar la toma de decisiones.",
+    "Reconocer los datos que permiten resolver problemas que involucran calcular aumentos o reducciones porcentuales."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 11,
+   "area": "Didáctica",
+   "q": "Un profesor de 6° Básico está planificando una clase cuyo objetivo es: “Interpretar gráficos de barras dobles y circulares”. En el momento de cierre, aplicará una evaluación formativa para constatar lo aprendido por los estudiantes en la clase.\n\n¿Cuál de las siguientes secuencias de tareas, a realizar por los alumnos, es la que permite obtener una evidencia más completa respecto del aprendizaje del objetivo a evaluar?",
+   "opts": [
+    "1) Comparar información de dos poblaciones representadas en dos gráficos de barras simples y construir con esta información un gráfico de barras dobles.\n2) Comparar la categoría más elegida con la menos elegida en una encuesta, a partir de información representada en un gráfico circular.",
+    "1) Determinar el total de personas que participaron de un estudio, a partir de información representada en un gráfico de barras dobles.\n2) Reconocer las categorías estudiadas en una población, a partir de la información representada en un gráfico circular.",
+    "1) Determinar el total de personas que participaron de un estudio, a partir de información representada en un gráfico de barras dobles.\n2) Comparar la categoría más elegida con la menos elegida en una encuesta, a partir de información representada en un gráfico circular.",
+    "1) Determinar el total de personas que respondieron una encuesta, a partir de información de un gráfico circular y de la cantidad de personas que eligieron una de sus categorías.\n2) Comparar información de dos poblaciones representadas en dos gráficos de barras simples y construir con esta información un gráfico de barras dobles."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 12,
+   "area": "Didáctica",
+   "q": "Una docente de 6° Básico está planificando una clase en la que trabajará la conversión entre los registros lenguaje natural y lenguaje algebraico. Al finalizar la clase realizará una evaluación formativa conformada por 4 ejercicios, donde los estudiantes deberán aplicar lo aprendido.\n\n¿Qué actividad permite obtener una evidencia más completa del aprendizaje abordado en la clase?",
+   "opts": [
+    "Escribe en lenguaje algebraico las siguientes expresiones:\n1) 7 unidades por x más 3 unidades.\n2) 1/5 de unidad por y menos 2 unidades.\nEscribe en lenguaje cotidiano las siguientes expresiones algebraicas:\n3) 2x − 4\n4) y/3 + 1",
+    "Escribe en lenguaje algebraico las siguientes expresiones:\n1) El triple de x.\n2) La mitad de y.\nEscribe en lenguaje cotidiano las siguientes expresiones algebraicas:\n3) 4 + a\n4) z − 2",
+    "Escribe en lenguaje algebraico las siguientes expresiones:\n1) La mitad de un número aumentado en siete unidades.\n2) Una unidad disminuida en el quíntuple de un número.\nEscribe en lenguaje cotidiano las siguientes expresiones algebraicas:\n3) 4x + 6\n4) y/3 − 2",
+    "Escribe en lenguaje algebraico las siguientes expresiones:\n1) El doble de un número aumentado en una unidad.\n2) Un número aumentado en dos unidades.\nEscribe en lenguaje cotidiano las siguientes expresiones algebraicas:\n3) 1 + x\n4) 3x + 5"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 14,
+   "area": "Números",
+   "q": "Para evaluar la relevancia de edificar en altura en una comuna, se requiere conocer su densidad poblacional. Según las estadísticas de la zona, en esta comuna hay 97 625 habitantes y tiene 9,7 km² de superficie.\n\n¿Cuál es la mejor estimación de la densidad poblacional (habitantes/km²) de la comuna, minimizando la diferencia entre el valor exacto y aproximado?",
+   "opts": [
+    "Es un poco menor que 1 000.",
+    "Es un poco mayor que 1 000.",
+    "Es un poco menor que 10 000.",
+    "Es un poco mayor que 10 000."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 15,
+   "area": "Números",
+   "q": "¿En cuál de las siguientes opciones se presentan dos variables que siempre son directamente proporcionales?",
+   "opts": [
+    "La cantidad de tomates y el volumen del cajón que los contiene.",
+    "El perímetro de un cuadrado y la longitud de uno de sus lados.",
+    "El área de un cuadrado y la longitud de uno de sus lados.",
+    "Las horas de estudio y el rendimiento de un alumno."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 16,
+   "area": "Números",
+   "q": "Con el fin de orientar la mejora de la atención a sus clientes, en un banco se realizó un estudio que reveló, entre otros resultados, que en las sucursales donde hay tres cajas funcionando, el tiempo de espera de los clientes es de 15 minutos.\n\nSuponiendo que las variables cantidad de cajas funcionando y tiempo de espera de los clientes son proporcionales, ¿cuál de las siguientes tablas representa la relación entre ellas?",
+   "opts": [
+    "Cantidad de cajas: 1 | 2 | 3 | 4 | 5\nTiempo de espera (min): 5,00 | 10,00 | 15,00 | 20,00 | 25,00",
+    "Cantidad de cajas: 1 | 2 | 3 | 4 | 5\nTiempo de espera (min): 25,00 | 20,00 | 15,00 | 10,00 | 5,00",
+    "Cantidad de cajas: 1 | 2 | 3 | 4 | 5\nTiempo de espera (min): 45,00 | 22,50 | 15,00 | 11,25 | 9,00",
+    "Cantidad de cajas: 1 | 2 | 3 | 4 | 5\nTiempo de espera (min): 9,00 | 12,00 | 15,00 | 18,00 | 21,00"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 17,
+   "area": "Números",
+   "q": "En un bidón hay 16 litros de una mezcla de agua y cloro.\n\nSi 7 litros son de cloro, ¿cuántos litros de agua deben agregarse a la mezcla para que la cantidad de cloro y el total de la mezcla estén en la razón 1 : 3?",
+   "opts": [
+    "5",
+    "11",
+    "18",
+    "21"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 19,
+   "area": "Números",
+   "q": "Si el peso de un átomo de carbono es de aproximadamente 2 · 10⁻²³ g, ¿cómo se puede interpretar el valor de 10²⁵/2?",
+   "opts": [
+    "El peso total en gramos de 10 átomos de carbono.",
+    "El peso total en gramos de 100 átomos de carbono.",
+    "El número total de átomos de carbono que hay en 10 g de carbono.",
+    "El número total de átomos de carbono que hay en 100 g de carbono."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 20,
+   "area": "Números",
+   "q": "¿Cuál de las siguientes potencias es equivalente a ((3/5)⁵)⁶ · (0,6)⁻¹⁵ / (((7/2)³)⁵)?",
+   "opts": [
+    "(6/35)⁴",
+    "(6/35)¹⁵",
+    "(29/10)⁴",
+    "(29/10)¹⁵"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 21,
+   "area": "Álgebra",
+   "q": "En una sucesión, a₁ es el primer término y aₙ = 2n(n + 3)/3 es el término general.\n\n¿Cuál es la diferencia entre el séptimo término y el quinto término?",
+   "opts": [
+    "2",
+    "20",
+    "112/3",
+    "100/3"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 23,
+   "area": "Álgebra",
+   "q": "Una fábrica de bolsos obtiene una ganancia de $ 5 000 por cada mochila vendida.\n\nSi x representa a cada mochila vendida, ¿cuál de las siguientes expresiones permite determinar cuántas se deben vender para obtener una ganancia mínima de $ 400 000?",
+   "opts": [
+    "5 000x > 400 000",
+    "5 000x < 400 000",
+    "5 000x ≥ 400 000",
+    "5 000x ≤ 400 000"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 24,
+   "area": "Álgebra",
+   "q": "Se tienen dos cajas con dinero, una pequeña y una grande, de tal manera que en la caja grande hay $ 200 menos que en la pequeña.\n\nSi se sabe que en total hay a lo sumo $ 800, ¿cuál es la máxima cantidad de dinero que puede haber en la caja grande?",
+   "opts": [
+    "$ 299",
+    "$ 300",
+    "$ 499",
+    "$ 500"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 26,
+   "area": "Álgebra",
+   "q": "En una florería tienen la siguiente promoción:\n\n¡Te regalamos dos claveles para empezar tu ramito!\nPuedes agregar a tu ramo lo que desees, pagando $ 1 000 por cada rosa y $ 900 si quieres una envoltura de papel crepé.\n\nPaulina fue a esta florería y compró un ramo con dos claveles, tres rosas y una envoltura de papel, pagando $ 3 900; mientras que Federico solo compró un ramo con dos claveles y una rosa, pagando $ 1 000.\n\n¿Cuál de las siguientes opciones corresponde a la variable independiente en la situación anterior?",
+   "opts": [
+    "El precio a pagar.",
+    "La cantidad de rosas.",
+    "El precio de cada rosa.",
+    "La cantidad total de flores."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 28,
+   "area": "Álgebra",
+   "q": "Un estudiante se dirige al colegio desde su casa. Demora 24 minutos en recorrer 10 km, y recorre 15 km en 36 minutos.\n\nSuponiendo que la distancia que recorre este alumno varía linealmente con el tiempo, ¿cuál es la función f que representa la distancia recorrida en relación al tiempo x?",
+   "opts": [
+    "f(x) = 5/12 x",
+    "f(x) = 12/5 x",
+    "f(x) = −5/12 x",
+    "f(x) = −20 + 5/12 x"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 29,
+   "area": "Geometría",
+   "q": "¿Cuál es el número total de ejes de simetría que se puede trazar en un hexágono regular?",
+   "opts": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 30,
+   "area": "Geometría",
+   "q": "¿En cuál de las siguientes opciones se describen las medidas de un rectángulo?",
+   "opts": [
+    "Ancho 4 cm, alto 8 cm y diagonal 10 cm.",
+    "Ancho 5 cm, alto 6 cm y diagonal 10 cm.",
+    "Ancho 15 cm, alto 8 cm y diagonal 17 cm.",
+    "Ancho 13 cm, alto 8 cm y diagonal 15 cm."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 36,
+   "area": "Geometría",
+   "q": "Se tienen los siguientes polígonos regulares: triángulo, cuadrado, pentágono y octógono.\n\nSi se consideran solo los ejes de simetría que pasan por alguno de sus vértices, ¿qué pares de figuras, ordenadas de mayor a menor, tienen más ejes de este tipo?",
+   "opts": [
+    "Octógono - cuadrado.",
+    "Pentágono - triángulo.",
+    "Pentágono - octógono.",
+    "Octógono - pentágono."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 37,
+   "area": "Geometría",
+   "q": "Si se aplica una simetría puntual con centro en (2,2) a un cuadrilátero, ¿cuál es la razón entre los lados homólogos de la figura original y los de su imagen?",
+   "opts": [
+    "1 : 1",
+    "2 : 1",
+    "1 : 2",
+    "1 : 4"
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 39,
+   "area": "Geometría",
+   "q": "Si se aplica una rotación a uno de los vértices de un pentágono regular, respecto de su centro, ¿cuál debería ser el ángulo de rotación para que la imagen obtenida sea el vértice sucesivo?",
+   "opts": [
+    "36°",
+    "54°",
+    "72°",
+    "108°"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 42,
+   "area": "Datos y probabilidades",
+   "q": "En un estudio se prueba el aceite para motor en tres marcas de automóviles y se registran los siguientes resultados:\n\n• En 80 automóviles de la marca A, este aceite rinde, en promedio, 12 000 kilómetros por litro.\n• En 120 automóviles de la marca B, este aceite rinde, en promedio, 6 000 kilómetros por litro.\n• En 40 automóviles de la marca C, este aceite rinde, en promedio, 15 000 kilómetros por litro.\n\nConsiderando el registro anterior de las tres marcas de automóviles, ¿cuál es la duración media del aceite para motor?",
+   "opts": [
+    "9 000 km/l",
+    "9 500 km/l",
+    "10 500 km/l",
+    "11 000 km/l"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 43,
+   "area": "Datos y probabilidades",
+   "q": "En una comuna se llevará a cabo un estudio dirigido a los adultos mayores que utilizan la biblioteca municipal, con el fin de realizar mejoras y contar con equipamiento que facilite la experiencia de sus usuarios.\n\nConsiderando el contexto de este estudio, ¿en cuál de las siguientes opciones se indica la población de estudio y una muestra de esta población?",
+   "opts": [
+    "• Población de estudio: Vecinos de la comuna.\n• Muestra de la población: Adultos mayores que utilizan la biblioteca.",
+    "• Población de estudio: Adultos mayores que viven en la comuna.\n• Muestra de la población: Adultos mayores que utilizan la biblioteca.",
+    "• Población de estudio: Adultos mayores que utilizan la biblioteca.\n• Muestra de la población: Adultos mayores que están utilizando el día de hoy la biblioteca.",
+    "• Población de estudio: Adultos mayores que viven en la comuna.\n• Muestra de la población: Adultos mayores que están utilizando el día de hoy la biblioteca."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 44,
+   "area": "Datos y probabilidades",
+   "q": "En el sitio web de un teatro se transmitirán diferentes espectáculos artísticos. Por esta razón, se decidió estudiar las preferencias de 9 000 personas que han asistido los últimos meses a sus funciones en vivo, a través de una encuesta online. La encuesta fue enviada solo a 7 000 personas, quienes habían registrado su correo electrónico al ingresar al teatro, respondiendo 2/5 de ellas. A partir de los resultados de la encuesta, se decidió transmitir más funciones de ballet, pues obtuvo 4/7 de las preferencias, superando a los demás espectáculos.\n\nDe acuerdo con la información anterior, ¿cuántos individuos conformaron la muestra de estudio?",
+   "opts": [
+    "1 600",
+    "2 800",
+    "7 000",
+    "9 000"
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 45,
+   "area": "Datos y probabilidades",
+   "q": "En una bolsa hay bolitas numeradas del 2 al 11, todas iguales en tamaño y color.\n\nSi se saca una bolita sin mirar, ¿cuál de los siguientes conjuntos corresponde a todos los posibles resultados del suceso: “Sacar una bolita marcada con un número primo”?",
+   "opts": [
+    "{5}",
+    "{4, 6, 8, 9, 10}",
+    "{2, 3, 5, 7, 11}",
+    "{2, 3, 4, 5, 6, 7, 8, 9, 10, 11}"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 47,
+   "area": "Datos y probabilidades",
+   "q": "Una tienda de artículos escolares realiza una promoción, ofreciendo bolsas de útiles compuestas por 1 cuaderno, 1 estuche y 1 caja con lápices de colores. En la siguiente tabla se muestra la cantidad de modelos disponibles para esta promoción, de cuadernos y estuches:\n\nÚtil escolar | Cantidad de modelos disponibles\nCuaderno | n\nEstuche | 2m\n\nSi para esta promoción la cantidad de modelos disponibles de cajas con lápices de colores es el doble que la de cuadernos, ¿de cuántas formas distintas se podrán combinar los útiles escolares dentro de las bolsas?",
+   "opts": [
+    "2n² + 2m",
+    "6mn",
+    "4mn²",
+    "3n + 2m"
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 48,
+   "area": "Datos y probabilidades",
+   "q": "En un local de comida, los clientes arman su propio sándwich con los siguientes ingredientes a elección:\n\n• Carne: Pollo, churrasco, carne mechada, plateada o lomito de cerdo.\n• Queso: Cheddar, parmesano o chanco.\n• Vegetales: Tomate, lechuga, pepinillos o palta.\n• Aderezos: Mayonesa, salsa de ajo, kétchup o mostaza.\n\nLa promoción más pedida en este local consiste en armar un sándwich con 1 tipo de carne, 1 tipo de queso, 2 raciones de vegetales, iguales o distintos, y 2 porciones de aderezo, iguales o distintos.\n\n¿Qué operación permite determinar cuántas posibilidades de sándwiches tienen los clientes que compran esta promoción?",
+   "opts": [
+    "5 · 3 · 4 · 4",
+    "5 · 3 · 8 · 8",
+    "5 · 3 · 12 · 12",
+    "5 · 3 · 16 · 16"
+   ],
+   "answer": "D"
+  }
+ ]
+}
