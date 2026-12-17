@@ -1,0 +1,499 @@
+{
+ "año": 2019,
+ "cuadernillo": "63.SC-L(19).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 B 2 D 3 B 4 D 5 A 6 C 7 C 8 B 9 B 10 A 11 C 12 C 13 B 14 B 15 A 16 D 17 C 18 A 19 B 20 C 21 D 22 C 23 A 24 A 25 C 26 B 27 B 28 C 29 A 30 B 31 B 32 D 33 C 34 D 35 A 36 B 37 B 38 C 39 D 40 C 41 D 42 B 43 C 44 B 45 C 46 C 47 C 48 C 49 A 50 C 51 D 52 A 53 C 54 B 55 B 56 D 57 C 58 D",
+ "pendientes": [
+  37,
+  38,
+  39,
+  40,
+  44
+ ],
+ "compartidas": {
+  "1": "2018-1",
+  "5": "2018-5",
+  "6": "2018-6",
+  "8": "2018-8",
+  "16": "2018-14",
+  "18": "2018-9",
+  "24": "2018-24",
+  "29": "2018-31",
+  "30": "2018-32",
+  "31": "2018-33",
+  "34": "2018-34",
+  "43": "2018-43",
+  "47": "2018-47",
+  "49": "2018-49"
+ },
+ "preguntas": [
+  {
+   "n": 2,
+   "area": "Comprensión lectora",
+   "q": "Texto: Lean el siguiente fragmento y responda las preguntas 2 y 3.\nLa situación y preocupaciones de los estudiantes de hoy han cambiado. Hoy los estudiantes se encuentran en el dilema de escoger entre lo que de ellos se pide, que es prepararse para competir en un mercado profesional, y el impulso de su empatía social que los lleva a desear cambiar un orden político cultural generador de excesivas desigualdades que traen pobreza y sufrimiento material y espiritual.\nLa diferencia que existe entre prepararse para devolver al país lo que uno ha recibido de él trabajando para acabar con la pobreza, y prepararse para competir en el mercado ocupacional, es enorme. Se trata de dos mundos completamente distintos. Cuando yo era estudiante, como ya lo dije, deseaba retribuir a la comunidad lo que de ella recibía, sin conflicto, porque mi emoción y mi sensibilidad frente al otro, y mi propósito o intencionalidad respecto del país, coincidían. Pero actualmente esta coincidencia entre propósito individual y propósito social no se da, porque en el momento en que uno se forma como estudiante para entrar en la competencia profesional, uno hace de su vida estudiantil un proceso de preparación para participar en un ámbito de interacciones que se define en la negación del otro bajo el eufemismo: mercado de la libre y sana competencia. La competencia no es ni puede ser sana, porque se constituye en la negación del otro.\nLa sana competencia no existe. La competencia es un fenómeno cultural y humano y no constitutivo de lo biológico. Como fenómeno humano, la competencia se constituye en la negación del otro. Observen las emociones involucradas en las competencias deportivas. En ellas no existe la sana convivencia, porque la victoria de uno surge de la derrota del otro, y lo grave es que, bajo el discurso que valora la competencia como un bien social, uno no ve la emoción que constituye la praxis del competir, y que es la que constituye las acciones que niegan al otro. [. . .]\nDe modo que los jóvenes chilenos están ahora, implícita o explícitamente, empujados por el sistema educacional actual a formarse para realizar algo que no está declarado como proyecto nacional, pero que configura un proyecto nacional fundado en la lucha y la negación mutua bajo la invitación a la libre competencia. Incluso más, se habla de libre competencia como si esta fuese un bien trascendente válido en sí y que todo el mundo no puede sino valorar positivamente y respetar como a una gran diosa, o tal vez un gran dios, que abre las puertas al bienestar social, aunque de hecho niega la cooperación en la convivencia que constituye lo social.\nHumberto Maturana\n\n¿Cuál es el punto de vista central del texto anterior?",
+   "opts": [
+    "La crítica al sistema de educación chileno centrado en el mercado.",
+    "La actual falta de responsabilidad social de los estudiantes chilenos.",
+    "La relación que existe entre la educación y el mercado laboral chileno.",
+    "El conflicto que plantea la formación actual entre lo personal y lo social."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 3,
+   "area": "Comprensión lectora",
+   "q": "Texto: Lean el siguiente fragmento y responda las preguntas 2 y 3.\nLa situación y preocupaciones de los estudiantes de hoy han cambiado. Hoy los estudiantes se encuentran en el dilema de escoger entre lo que de ellos se pide, que es prepararse para competir en un mercado profesional, y el impulso de su empatía social que los lleva a desear cambiar un orden político cultural generador de excesivas desigualdades que traen pobreza y sufrimiento material y espiritual.\nLa diferencia que existe entre prepararse para devolver al país lo que uno ha recibido de él trabajando para acabar con la pobreza, y prepararse para competir en el mercado ocupacional, es enorme. Se trata de dos mundos completamente distintos. Cuando yo era estudiante, como ya lo dije, deseaba retribuir a la comunidad lo que de ella recibía, sin conflicto, porque mi emoción y mi sensibilidad frente al otro, y mi propósito o intencionalidad respecto del país, coincidían. Pero actualmente esta coincidencia entre propósito individual y propósito social no se da, porque en el momento en que uno se forma como estudiante para entrar en la competencia profesional, uno hace de su vida estudiantil un proceso de preparación para participar en un ámbito de interacciones que se define en la negación del otro bajo el eufemismo: mercado de la libre y sana competencia. La competencia no es ni puede ser sana, porque se constituye en la negación del otro.\nLa sana competencia no existe. La competencia es un fenómeno cultural y humano y no constitutivo de lo biológico. Como fenómeno humano, la competencia se constituye en la negación del otro. Observen las emociones involucradas en las competencias deportivas. En ellas no existe la sana convivencia, porque la victoria de uno surge de la derrota del otro, y lo grave es que, bajo el discurso que valora la competencia como un bien social, uno no ve la emoción que constituye la praxis del competir, y que es la que constituye las acciones que niegan al otro. [. . .]\nDe modo que los jóvenes chilenos están ahora, implícita o explícitamente, empujados por el sistema educacional actual a formarse para realizar algo que no está declarado como proyecto nacional, pero que configura un proyecto nacional fundado en la lucha y la negación mutua bajo la invitación a la libre competencia. Incluso más, se habla de libre competencia como si esta fuese un bien trascendente válido en sí y que todo el mundo no puede sino valorar positivamente y respetar como a una gran diosa, o tal vez un gran dios, que abre las puertas al bienestar social, aunque de hecho niega la cooperación en la convivencia que constituye lo social.\nHumberto Maturana\n\n¿Qué tipo de argumento se utiliza para defender la idea de que la sana competencia no existe?",
+   "opts": [
+    "Por valores.",
+    "Por analogía.",
+    "Por generalizaciones.",
+    "Por relaciones causales."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 4,
+   "area": "Comprensión lectora",
+   "q": "Lea el siguiente texto:\nTexto: España no es un buen lugar para morirse. Lo atestigua un informe internacional (de The Economist Intelligence Unit) sobre la situación y el número de unidades contra el dolor, los cuidados paliativos, la disposición de medicamentos para afrontar el final de la vida, etc. Sobre 40 países estudiados, España se sitúa en el puesto 26. Reino Unido –con una nota de 7,9 sobre 10– es el mejor lugar en atención al final de la vida; en cambio, India (con un 1,9), el peor. España suspende con un 4,2.\nLa lucha por la salud da valor al enfermo mientras es posible sanar. Después, la batalla contra la muerte puede convertirse en un martirio. Por eso, la mayoría de la sociedad espera la despenalización de la eutanasia, y para pronto. “La muerte bella, es decir, buena, rápida, leve, sin sufrimientos”, escribió en 1977 Hans Küng, director de la Fundación Ética Mundial. “¿Dónde está escrito en la Biblia que la persona no pueda decidir responsablemente sobre la fase última de su vida? No quiero imponer a nadie mi opinión sobre la eutanasia, pero tampoco deseo que nadie me prive de mi libertad para devolver la vida a las manos del Creador”, sostiene el teólogo suizo, uno de los grandes pensadores cristianos contemporáneos. Lo que mata es la enfermedad, no la retirada de un soporte que prolongue artificialmente una agonía.\nLos expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa. Por lo menos el 80 % de las personas que mueren es porque están en una situación tal que el médico considera que ya no hay nada más que hacer y, mediante un pacto con la familia, se deja de administrar el tratamiento. La bioética lo expresa de esta sutil manera: nunca es lícito hacer el mal, pero a veces no es lícito hacer el bien.\nDiario El País, Juan Bedoya\n\n¿Cuál es la tesis que se defiende en el texto anterior?",
+   "opts": [
+    "España no es un buen lugar para morirse.",
+    "Nunca es lícito hacer el mal, pero a veces no es lícito hacer el bien.",
+    "La lucha por la salud da valor al enfermo mientras es posible sanar.",
+    "La mayoría de la sociedad espera la despenalización de la eutanasia."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 7,
+   "area": "Comprensión lectora",
+   "q": "Lea el siguiente fragmento de una columna de opinión:\nTexto: Hace varios años en la televisión chilena se presentó un comercial que marcó un hito. En este, al actor Nissim Sharim, mientras pedalea por la ciudad en bicicleta para visitar a su novia, los “vecinos” le gritan: “¡Cómprate un auto, Perico!”. Esta publicidad de la época muestra cómo el automóvil ha sido sinónimo de estatus social, y la primera alternativa de transporte urbano. Desde aquellos tiempos, el comercio de automóviles se ha convertido en una invasión y en una verdadera epidemia de autos nuevos. Todos los meses desembarcan en los puertos de Chile barcos atestados de autos. Así, algunas familias juntan tres, cuatro o más autos, mientras que otras toman extenuantes créditos para comprar uno.\nJosé Manuel Melero\n\n¿Cuál de los siguientes enunciados del fragmento anterior es una opinión?",
+   "opts": [
+    "Todos los meses desembarcan en los puertos de Chile barcos atestados de autos.",
+    "Hace varios años en la televisión chilena se presentó un comercial que marcó un hito.",
+    "Desde aquellos tiempos, el comercio de automóviles se ha convertido en una invasión.",
+    "Algunas familias juntan tres, cuatro o más autos, mientras que otras toman extenuantes créditos para comprar uno."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 9,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente texto:\nTexto: En 1976, el famoso cantante de reggae Bob Marley sufrió un intento de asesinato del cual salvó apenas herido. Este documental indaga en las causas que llevaron a tratar de matar a este símbolo de la paz universal y trata de descifrar quiénes fueron los autores del atentado, aún sin resolver. En una hora, el filme se adentra en la vida de Marley, pero más que nada en su entorno, marcado por su pacifismo en medio de una Jamaica azotada por el caos, la violencia y la disputa sin tregua entre la izquierda y la derecha.\nDiario La Tercera\n\n¿Qué tipo de conexión establece el elemento subrayado: pero, en el texto anterior?",
+   "opts": [
+    "Adición.",
+    "Contraste.",
+    "Condición.",
+    "Consecuencia."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 10,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente titular:\nTexto: Miles de jóvenes en Estados Unidos protestan contra violencia de armas. Hubieron manifestaciones desde Maine hasta Hawái.\nAP - WASHINGTON, Estados Unidos, 14 marzo 2018\n\n¿Qué tipo de error gramatical presenta el segmento subrayado?",
+   "opts": [
+    "Falta de concordancia en verbos impersonales.",
+    "Falta de concordancia entre verbo y complemento directo.",
+    "Falta de concordancia entre sujeto compuesto y verbo.",
+    "Falta de concordancia verbal del pasado simple para la tercera persona plural."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 11,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente texto:\nTexto: Los relativos, utilizados para subordinar oraciones, son instrumentos gramaticales de cohesión que implican un proceso de inclusión semántica. Ya que permiten que dos oraciones “fundan” sus contenidos. El nombre de “relativo” se explica porque se relaciona o se refiere a otro signo anterior (el antecedente), siendo el segundo signo relativo al primero.\n\n¿Qué problema de cohesión presenta el texto anterior?",
+   "opts": [
+    "Mal uso de conectores causales.",
+    "Mal uso de mecanismos de correferencia.",
+    "Mal uso de puntuación asociada a conectores.",
+    "Mal uso de comas en oraciones explicativas."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 12,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente fragmento de Carta a la Directora:\nTexto: No pensaba participar en la polémica sobre Caperucita Roja, un poco harto de interpretaciones extravagantes. Pero finalmente me he animado a meterme en el asunto, más divertido que perplejo. Voy a resumir muy brevemente mi posición: Caperucita Roja no es un cuento oral hispánico, sino una leyenda de miedo del centro de Francia hasta los Alpes, convertida en cuento por el ingenio literario de Charles Perrault, dulcificado y recompuesto por los hermanos Grimm, y extendido por la cultura escrita. La verdadera historia de tradición oral de Caperucita Roja era de contenido escatológico; gracias a su solo ingenio, la Caperucita Roja escapa solita del lobo, sin intervención de hombre alguno. Lo del color rojo de Caperucita es también una ocurrencia literaria, que por lo visto da mucho juego.\nSobre Caperucita Roja y otros disparates, Diario El País, Antonio Rodríguez Almodóvar\n\n¿Qué problema de construcción textual se presenta en el fragmento de la carta anterior?",
+   "opts": [
+    "Pérdida reiterada de los referentes textuales.",
+    "Incoherencia entre sujeto y predicado en enunciados.",
+    "Uso deficiente de mecanismos de correferencia textual.",
+    "Construcción de frases nominales no relacionadas directamente con el tema."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 13,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente fragmento narrativo y responda las preguntas 13, 14 y 15.\nTexto: La ciudad, poblada por dos clases de personas, las que hacen negocios y sus víctimas, sólo es habitable, para el que aprende o estudia, de forma dolorosa, una forma que turba a cualquier naturaleza, con el tiempo la disturba y perturba y, muy a menudo, sólo de forma alevosa y mortal. Las condiciones meteorológicas extremas, que irritan y debilitan continuamente y, en cualquier caso, enferman siempre a las personas que viven en ella, por una parte, y la arquitectura salzburguesa, que en esas condiciones produce unos efectos cada vez más devastadores en la constitución de las personas, por otra, ese clima prealpino, que oprime a todas esas personas dignas de compasión, de forma consciente o inconsciente pero, en sentido médico, siempre dañina y, en consecuencia, que las oprime en su mente y su cuerpo y en todo su ser, al fin y al cabo totalmente a merced de esas condiciones naturales, y con brutalidad increíble produce una y otra vez esos habitantes irritantes y debilitantes y enfermantes y humillantes e insultantes y dotados de una gran vileza y abyección, engendran una y otra vez a esos salzburgueses de nacimiento o llegados de fuera que, entre sus muros fríos y húmedos, amados con predilección por el aprendiz y estudiante que fui hace treinta años en esa ciudad (. . .).\nThomas Bernhard\n\n¿Qué indica el modo verbal empleado en los términos subrayados: disturba y perturba, del fragmento narrativo anterior?",
+   "opts": [
+    "Mandato.",
+    "Realidad.",
+    "Condición.",
+    "Posibilidad."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 14,
+   "area": "Gramática y normativa",
+   "q": "Texto: La ciudad, poblada por dos clases de personas, las que hacen negocios y sus víctimas, sólo es habitable, para el que aprende o estudia, de forma dolorosa, una forma que turba a cualquier naturaleza, con el tiempo la disturba y perturba y, muy a menudo, sólo de forma alevosa y mortal. Las condiciones meteorológicas extremas, que irritan y debilitan continuamente y, en cualquier caso, enferman siempre a las personas que viven en ella, por una parte, y la arquitectura salzburguesa, que en esas condiciones produce unos efectos cada vez más devastadores en la constitución de las personas, por otra, ese clima prealpino, que oprime a todas esas personas dignas de compasión, de forma consciente o inconsciente pero, en sentido médico, siempre dañina y, en consecuencia, que las oprime en su mente y su cuerpo y en todo su ser, al fin y al cabo totalmente a merced de esas condiciones naturales, y con brutalidad increíble produce una y otra vez esos habitantes irritantes y debilitantes y enfermantes y humillantes e insultantes y dotados de una gran vileza y abyección, engendran una y otra vez a esos salzburgueses de nacimiento o llegados de fuera que, entre sus muros fríos y húmedos, amados con predilección por el aprendiz y estudiante que fui hace treinta años en esa ciudad (. . .).\nThomas Bernhard\n\n¿Qué tipo de oración coordinada es: que irritan y debilitan continuamente, subrayada en el fragmento narrativo anterior?",
+   "opts": [
+    "Causal.",
+    "Copulativa.",
+    "Disyuntiva.",
+    "Adversativa."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 15,
+   "area": "Literatura",
+   "q": "Texto: La ciudad, poblada por dos clases de personas, las que hacen negocios y sus víctimas, sólo es habitable, para el que aprende o estudia, de forma dolorosa, una forma que turba a cualquier naturaleza, con el tiempo la disturba y perturba y, muy a menudo, sólo de forma alevosa y mortal. Las condiciones meteorológicas extremas, que irritan y debilitan continuamente y, en cualquier caso, enferman siempre a las personas que viven en ella, por una parte, y la arquitectura salzburguesa, que en esas condiciones produce unos efectos cada vez más devastadores en la constitución de las personas, por otra, ese clima prealpino, que oprime a todas esas personas dignas de compasión, de forma consciente o inconsciente pero, en sentido médico, siempre dañina y, en consecuencia, que las oprime en su mente y su cuerpo y en todo su ser, al fin y al cabo totalmente a merced de esas condiciones naturales, y con brutalidad increíble produce una y otra vez esos habitantes irritantes y debilitantes y enfermantes y humillantes e insultantes y dotados de una gran vileza y abyección, engendran una y otra vez a esos salzburgueses de nacimiento o llegados de fuera que, entre sus muros fríos y húmedos, amados con predilección por el aprendiz y estudiante que fui hace treinta años en esa ciudad (. . .).\nThomas Bernhard\n\nConsiderando que el relato refiere al periodo de entreguerras, ¿qué visión de mundo presenta el fragmento narrativo anterior?",
+   "opts": [
+    "Fatalista.",
+    "Pesimista.",
+    "Nostálgica.",
+    "Devastadora."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 17,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente fragmento de una columna de opinión:\nTexto: Aunque las razones son variadas, en esta columna analizaremos cuáles son los principales desaciertos que explican el fracaso de la última temporada de Game of Thrones [. . .] Si bien Martin empezó a publicar la saga Canción de hielo y fuego en 1996, su escritura le ha tomado más tiempo del previsto y aún le quedan por escribir dos de los siete libros que la conforman. De hecho, muchos señalan que los problemas con la serie empezaron cuando dejó de ser una adaptación y pasó a ser un guion original.\nAna Pais\n\n¿Qué palabra presenta un uso erróneo de la tilde en el fragmento de la columna de opinión anterior?",
+   "opts": [
+    "Aún.",
+    "Más.",
+    "Guión.",
+    "Cuáles."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 19,
+   "area": "Gramática y normativa",
+   "q": "Lea el siguiente fragmento:\nTexto: Solía ser la más silenciosa del montón. “La pesaíta que pasaba de largo y sin saludar” y, también, la más solitaria entre los Parra. “Siempre he sido muy sola. Esa es mi premisa”, dice Isabel, la mayor y única hija viva de Violeta, y una de las voces de la Nueva Canción Chilena.\nEntrevista a Isabel Parra\n\n¿Qué norma de acentuación se aplica a la palabra subrayada en el fragmento anterior?",
+   "opts": [
+    "Acentuación gráfica de grave.",
+    "Acentuación especial dierética.",
+    "Acentuación especial diacrítica.",
+    "Acentuación gráfica de esdrújula."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 20,
+   "area": "Gramática y normativa",
+   "q": "En un 7 ° Básico, un docente está reforzando la ortografía acentual con los estudiantes. Como actividad, solicita que escriban breves oraciones, las cuales deben poseer términos con tilde. Durante la revisión de la actividad, se encuentra con la siguiente oración:\nSolo tenía veintiún años cuando interpretó facilmente ese solo de violín de manera magistral.\n¿Qué regla de ortografía se debería aplicar para remediar el error presente en el enunciado anterior?",
+   "opts": [
+    "Uso de tilde en casos de hiato.",
+    "Uso de tilde en casos de acentuación diacrítica.",
+    "Uso de tilde en adverbios terminados en –mente.",
+    "Uso de tilde diferenciador en función adverbial o adjetiva."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 21,
+   "area": "Literatura",
+   "q": "Lea el siguiente texto:\nTexto: Un hombre rico compró muchas tierras en Toltén e invitó a otro millonario de Temuco a una fiesta por la inauguración de sus propiedades. Partieron todos en camión, salieron muy temprano. Al amanecer vieron una gran piedra en el camino y sentada en ella a una niña muy bonita vestida toda de verde. La llevaron en la parte de atrás del camión. Cuando iban bajando por una pendiente, se le cortó la dirección al vehículo y se volcó al río Toltén. Ese río es bravo y hondo, de un verde muy oscuro. Todos los ricos murieron, salvo unos jóvenes. Nadie fue a reclamar a la niña, nadie la conocía. El millonario, como rico que era, trabajaba con el witranalwe (fuerzas del mal); nunca lo encontraron en el agua. Un joven dice que vio cómo la niña voló por encima del camión cuando este cayó. Todos los campesinos dicen que al rico lo fue a buscar el Sumpall, que el Sumpall lo castigó.\nExtraído de Ser viejo, ser vieja (Antología), Sonia Montecino\n\n¿A qué forma del género narrativo corresponde el texto anterior?",
+   "opts": [
+    "Mito.",
+    "Crónica.",
+    "Cuento.",
+    "Leyenda."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 22,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento narrativo:\nTexto: Se metía en la cama con voz de enfermo haciendo su santísima para hacerse el interesante ante la vieja regruñona de Mrs. Riordan que él creía que la tenía enchochada y no nos dejó ni un céntimo todo para misas para ella solita y su alma tacaña tan grande no la hubo jamás de hecho le espantaba tener que gastarse 4 peniques en su alcohol metílico contándome todos sus achaques mucha labia que tenía para la política y los terremotos y al fin del mundo tengamos antes un poco de diversión que Dios nos ampare si todas las mujeres fueran de su calaña.\nUlises, James Joyce\n\n¿Qué efecto busca producir en el lector el uso de la voz narrativa en el fragmento anterior?",
+   "opts": [
+    "Que perciba la simultaneidad de acciones de los personajes.",
+    "Que perciba la reflexión y el autoanálisis que realiza el personaje.",
+    "Que conozca el estado de conciencia del personaje sin censuras ni inhibiciones.",
+    "Que conozca la argumentación que hace el personaje sobre el acontecer, más que de él mismo."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 23,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento narrativo:\nTexto: -¡Que lo maten! ¡Que lo fusilen! -gritaba una multitud de hombres y mujeres, que conducía, maniatado, a un hombre alto y erguido. Este avanzaba con paso firme y con la cabeza alta. Su hermoso rostro viril expresaba desprecio e ira hacia la gente que lo rodeaba.\nEra uno de los que, durante la guerra civil, luchaban del lado de las autoridades. Acababan de prenderlo y lo iban a ejecutar. [. . .] Ya estaban cerca, cuando de pronto, en un momento de calma, se oyó una vocecita infantil, entre las últimas filas de la multitud.\n-¡Papá! ¡Papá! -gritaba un chiquillo de seis años, llorando a lágrima viva, mientras se abría paso, para llegar hasta el cautivo-. Papá, ¿qué te hacen? ¡Espera, espera! Llévame contigo, llévame. . .\nEl reo se acercó al hombre que dirigía a la multitud.\n-Escuche; máteme como quiera y donde le plazca; pero no lo haga delante de él -exclamó, indicando al niño-. Desáteme por un momento y cójame del brazo para que pueda decirle que estamos paseando, que es usted mi amigo. Así se marchará.\nEl cabecilla accedió. Entonces, el reo cogió al niño en brazos y le dijo:\n-Sé bueno y ve a casa de Catalina.\nEl pequeño obedeció. Una mujer lo sacó fuera de la multitud.\n-Ahora estoy dispuesto; puede matarme -exclamó el reo, en cuanto el niño hubo desaparecido.\nPero, en aquel momento, sucedió algo incomprensible e inesperado. Un mismo sentimiento invadió a todos los que momentos antes se mostraron crueles, despiadados y llenos de odio.\n-¿Saben lo que les digo? Deberían soltarlo -propuso una mujer.\n-Es verdad. Es verdad -asintió alguien.\n-¡Suéltenlo! ¡Suéltenlo! -rugió la multitud.\nEntonces, el hombre orgulloso y despiadado que aborreciera a la muchedumbre hacía un instante, se echó a llorar; y, cubriéndose el rostro con las manos, pasó entre la gente, sin que nadie lo detuviera.\nLeón Tolstói\n\n¿A qué forma del género narrativo corresponde el fragmento anterior?",
+   "opts": [
+    "Cuento.",
+    "Crónica.",
+    "Fábula.",
+    "Relato histórico."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 25,
+   "area": "Literatura",
+   "q": "Lea el siguiente poema:\nTexto: Crótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
+   "opts": [
+    "Alegoría.",
+    "Personificación.",
+    "Onomatopeya.",
+    "Aliteración."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 26,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento poético:\nTexto: Las bellas hamadríades que cría\ncerca del breve Dauro el bosque umbroso,\nen un florido y oloroso prado,\nen un tan triste día\ncuanto después famoso,\npor ser del pastor Pilas celebrado,\nhicieron que el ganado\ndeste pastor y de otros, que, abrevando,\nal mal seguro pie de la Nevada\nSierra hallaron, estuviesen quedos,\nlos versos y canciones escuchando,\nque en loor cantaron de una mal lograda ninfa,\ndespués que con mortales bledos, tomillos y cantuesos,\ncubrieron la preciosa carne y huesos.\nLuis Barahona de Soto\n\n¿A qué tipo de texto lírico corresponde el fragmento poético anterior?",
+   "opts": [
+    "Oda.",
+    "Égloga.",
+    "Soneto.",
+    "Romance."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 27,
+   "area": "Literatura",
+   "q": "Lea el siguiente poema:\nTexto: Al que ingrato me deja, busco amante\nAl que ingrato me deja, busco amante;\nal que amante me sigue, dejo ingrata;\nconstante adoro a quien mi amor maltrata,\nmaltrato a quien mi amor busca constante.\nAl que trato de amor, hallo diamante,\ny soy diamante al que de amor me trata,\ntriunfante quiero ver al que me mata\ny mato al que me quiere ver triunfante.\nSi a éste pago, padece mi deseo;\nsi ruego a aquél, mi pundonor enojo;\nde entrambos modos infeliz me veo.\nPero yo, por mejor partido, escojo;\nde quien no quiero, ser violento empleo;\nque, de quien no me quiere, vil despojo.\nSor Juana Inés de la Cruz\n\n¿Qué figura retórica da sentido al poema anterior?",
+   "opts": [
+    "Anáfora.",
+    "Antítesis.",
+    "Metáfora.",
+    "Comparación."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 28,
+   "area": "Literatura",
+   "q": "¿A qué figura literaria corresponde la expresión subrayada en el siguiente poema?\nTexto: Trinidad Marverde,\ndulce como la tímida frescura del sol en las regiones tempestuosas,\nlamparita menuda y apagándose, encendiéndose\npara que todos vean el camino.\nLa mamadre, Pablo Neruda",
+   "opts": [
+    "Comparación.",
+    "Personificación.",
+    "Metáfora.",
+    "Hipérbole."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 32,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento de una obra dramática:\nTexto: La acción transcurre en San Carlos de Chiloé, en 1834.\nVIEJO. Aquí hay gato encerrado. Sí. No hay nadie tan rico para gastar tanto dinero con un fin tan inútil. Es oscuro, lo repito. Mire que andarlos vigilando a los bichos esos. No me creo que el rey de Inglaterra haya mandado a un hombre solamente a buscar lagartos y escarabajos y romper piedras. Y además, si nosotros hubiéramos mandado a alguien allá diciendo que sólo iba a hacer eso, estoy seguro de que allá lo ejecutarían.\nDARWIN. Entonces, devuélvame mis Dytrisia lepidoptera larvaria.\nVIEJO. No. Qué se ha imaginado, jovencito. Usted cree que yo no sé lo que pretende. Yo no nací ayer, sabe. Los gusanos me los quedo. A mí nadie va a engañarme así.\nGAY. Por favor. Permítame, Charles.\nDARWIN. Adelante, Claudio.\nGAY. Gracias, señor. Es claro que usted no nació ayer. Nadie pretende negárselo. Es más, creo que todos estamos de acuerdo en que usted presenta claramente el aspecto de una persona que nació hace más de sesenta años. Sí. El señor Darwin no pretende engañarlo. Solamente necesitamos que alguien se preocupe de estas larvas durante la semana para poder hacernos de las... ¿cómo se dice? Ah, sí. Mariposas, eso es todo.\nVIEJO. Si no me sueltan voy a ponerme a gritar. Y mi nieta es la nuera del gobernador. Ya van a ver.\nGAY. Maravilloso. Si le gusta más, yo podría hacerle un retrato a su nieta y así usted se lo regala. Y a cambio nos. . .\nVIEJO. La vanidad es un pecado terrible, ustedes quieren tentarme. Ave retro.\nThe Day Was Truly Chilean, Andrés Kalawski\n\n¿Cuál de los siguientes adjetivos caracteriza mejor al personaje del Viejo?",
+   "opts": [
+    "Terco.",
+    "Cascarrabias.",
+    "Mezquino.",
+    "Desconfiado."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 33,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento de una obra dramática:\nTexto: (La noche de ese día. Ya en toda la habitación no queda nada más que el decorado inicial. Todo está revuelto. Todo patas arriba. La cortina ya no está. En vez de ella, cuelgan pantalones de hombre. De esquina a esquina cuelgan guirnaldas de camisas de hombre atadas de las mangas, entrelazadas de otras, hechas de enaguas y corpiños atados. Los muebles han sido compuestos con trozos de los muebles primitivos, unidos por retazos de chalecos de lana, frazadas y colchas desgarradas. Las lámparas que colgaban están de pie. Las que estaban de pie cuelgan. Los muros están cubiertos de dibujos y figuras infantiles hechas con tizones de corcho quemado: “El Gato”, “El Malo”, “La Mano”, etc... También hay dichos: “Yo soy bueno”, “Cristo es rey”, “Dios está a mi diestra”, “Viva Yo”. En esencia, nada está en su lugar. Lo único que guarda alguna apariencia de arreglo premeditado son las flores de papel. Grandes flores de papel, nuevas y más numerosas, que cuelgan profusamente de las guirnaldas, de los muros, que cubren los rincones. Eva, de pie en medio del desorden, se deja probar un vestido de novia, que el Merluza acomoda sobre su cuerpo con solícito cuidado).\nFlores de papel, Egon Wolff\n\n¿A qué elemento del género dramático corresponde el fragmento anterior?",
+   "opts": [
+    "Escena.",
+    "Aparte.",
+    "Acotación.",
+    "Acto."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 35,
+   "area": "Literatura",
+   "q": "Lea el siguiente fragmento narrativo:\nTexto: El Buscón\n–Quien no hurta en el mundo, no vive. ¿Por qué piensas que los alguaciles y jueces nos aborrecen tanto? Unas veces nos destierran, otras nos azotan y otras nos cuelgan..., no lo puedo decir sin lágrimas (lloraba como un niño el buen viejo, acordándose de las que le habían batanado las costillas). Porque no querrían que donde están hubiese otros ladrones sino ellos y sus ministros. Mas de todo nos libró la buena astucia. En mi mocedad siempre andaba por las iglesias, y no de puro buen cristiano. Muchas veces me hubieran llorado en el asno si hubiera cantado en el potro. Nunca confesé sino cuando lo mandaba la Santa Madre Iglesia. Preso estuve por pedigüeño en caminos y a pique de que me esteraran el tragar y de acabar todos mis negocios con diez y seis maravedís: diez de soga y seis de cáñamo. Mas de todo me ha sacado el punto en boca, el chitón y los nones. Y con esto y mi oficio, he sustentado a tu madre lo más honradamente que he podido.\n\n¿A qué contexto de producción pertenece el fragmento narrativo anterior?",
+   "opts": [
+    "Barroco.",
+    "Edad Media.",
+    "Renacimiento.",
+    "Neoclasicismo."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 36,
+   "area": "Literatura",
+   "q": "Lea el siguiente texto:\nTexto: –¡Abenámar, Abenámar, moro de la morería,\nel día que tú naciste grandes señales había!\nEstaba la mar en calma, la luna estaba crecida,\nmoro que en tal signo nace no debe decir mentira.\nAllí respondiera el moro, bien oiréis lo que diría:\n–Yo te lo diré, señor, aunque me cueste la vida,\nporque soy hijo de un moro y una cristiana cautiva;\nsiendo yo niño y muchacho mi madre me lo decía\nque mentira no dijese, que era grande villanía.\nRomance de Abenámar, Anónimo\n\n¿A qué contexto de producción corresponde el texto anterior?",
+   "opts": [
+    "Barroco.",
+    "Edad Media.",
+    "Renacimiento.",
+    "Realismo."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 41,
+   "area": "Evaluación y didáctica",
+   "q": "Un docente de un 8 ° Básico, durante la unidad del género lírico, trabajará la comprensión de la figura retórica, específicamente la anáfora. Para motivar a los estudiantes, decide utilizar letras de canciones que contengan esta figura.\n\n¿Cuál de las siguientes letras de canciones es el recurso didáctico apropiado para ejemplificar esta figura retórica?",
+   "opts": [
+    "Dices que te vas y\nte vas y te vas.\nY te quedas ahí sentada.",
+    "¿Prometer? Prometo,\npero no haré el primo por promotoras,\npor promos no vendo mi prosa.",
+    "Doblar aquella esquina como una novia.\nComo un pajarillo, pidiéndome:\nlibérame, libérame.",
+    "Yo no quiero vecinas con pucheros,\nYo no quiero sembrar ni compartir,\nYo no quiero catorce de febrero, ni cumpleaños feliz."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 42,
+   "area": "Gramática y normativa",
+   "q": "Un docente en un 8 ° Básico aborda la producción de textos con propósito informativo, considerando la correcta aplicación de la ortografía puntual. Para esto, solicita a los estudiantes escribir un texto. Durante el monitoreo de la actividad de escritura, revisa el siguiente fragmento de uno de los estudiantes: “El origen del universo de acuerdo con lo que declaran los expertos es aún un enigma”.\n¿Qué debería ejercitar el estudiante para superar la dificultad que se advierte en su texto respecto del uso de comas?",
+   "opts": [
+    "El reconocimiento de vocativos.",
+    "El reconocimiento de incisos explicativos.",
+    "El reconocimiento de conjunciones conjuntivas.",
+    "El reconocimiento de oraciones coordinadas adversativas."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 45,
+   "area": "Escritura",
+   "q": "Una docente en un 6 ° Básico solicita a los estudiantes que escriban textos narrativos breves para secuenciar acontecimientos y evaluar la ortografía de la producción escrita. Al revisar el avance de la escritura, nota que una estudiante escribe: La niña pelirroja siempre ayudaba a sus compañeras en sus tareas con las mejores intenciones; sin embargo, sus amigas le decían continuamente que llegaba a ser invaciva.\n¿Cuál de las siguientes intervenciones de la docente posibilitaría de manera más directa que la estudiante comprenda su error y mejore la ortografía?",
+   "opts": [
+    "Leer ejemplos y explicar las reglas de uso de s.",
+    "Mostrar a la estudiante cómo se escribe invasiva, para que corrija su error.",
+    "Indicar a la estudiante la correspondencia grafemática de d con s mediante ejemplos.",
+    "Señalar que la palabra invasiva se vincula con invadir, por lo tanto, hay un error en su forma de escribir la palabra."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 46,
+   "area": "Evaluación y didáctica",
+   "q": "Una docente en un 7 ° Básico trabajará la comprensión lectora con los estudiantes. Para esto, realiza con ellos la lectura del siguiente microcuento:\nTexto: Aquí llega el metro, atestado de gente como todas las mañanas. Escojo con la mirada desde el andén a mi víctima, mientras repaso mentalmente el plan. Se abren las puertas. El último en bajar es un hombre todavía somnoliento. Mi víctima, digo para mis adentros. Él me mira de reojo y entonces ataco: “Hola, ¿cómo está?”, le digo, mientras subo y avanzo por el carro. Él gira. Las puertas se cierran y veo con satisfacción su cara de incertidumbre. Pobre hombre, pensará todo el día quién lo saludó, y yo no puedo esperar hasta mañana a mi siguiente víctima.\nMetro Los Héroes, Michel Montecinos\n\n¿Cuál de las siguientes actividades para trabajar, a partir del cuento, respondería mejor al enfoque cultural y comunicativo de la asignatura?",
+   "opts": [
+    "Pedirles que describan cómo se imaginan al protagonista del relato.",
+    "Solicitarles que caractericen al personaje principal del texto y el espacio en el que se desarrolla el relato.",
+    "Pedirles que describan la relación del texto con el ambiente retratado y su contexto inmediato de recepción.",
+    "Solicitarles que identifiquen la motivación del protagonista del texto para saludar inesperadamente a la gente."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 48,
+   "area": "Evaluación y didáctica",
+   "q": "Un docente en un 8 ° Básico realiza una evaluación sumativa de una lectura del género dramático. A pesar de que la obra se analizó en clases, el resultado de la evaluación da cuenta de que la mayoría de los estudiantes no lograron comprender el conflicto dramático de la obra leída.\n¿Qué acción inicial permitiría al docente abordar de mejor manera la dificultad que presentan los estudiantes?",
+   "opts": [
+    "Plantear a los estudiantes una actividad en la que describan la resolución y el final de distintas obras dramáticas.",
+    "Solicitar a los estudiantes que analicen el momento más tenso de diversas obras dramáticas, en el que se enfrentan las fuerzas en conflicto.",
+    "Pedir a los estudiantes que analicen el diálogo de personajes de distintas obras dramáticas en que se dé a conocer la situación de las fuerzas confrontadas.",
+    "Revisar, en conjunto con los estudiantes, la evolución de los personajes protagónicos de diversas obras dramáticas y la forma en que se relacionan con otros personajes."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 50,
+   "area": "Literatura",
+   "q": "Una docente, en un 8 ° Básico, durante la unidad del género lírico, propone como actividad caracterizar al hablante lírico en el siguiente fragmento poético de Miguel Hernández:\nTexto: Me llamo barro aunque Miguel me llame.\nBarro es mi profesión y mi destino\nque mancha con su lengua cuanto lame.\nSoy un triste instrumento del camino.\nSoy una lengua dulcemente infame\na los pies que idolatro desplegada.\nTras la lectura del fragmento poético anterior, la docente realiza la siguiente pregunta a los estudiantes: ¿Quién es el hablante lírico? Varios alumnos responden que el hablante coincide, en este caso, con el autor del poema, Miguel Hernández, ya que él mismo lo declara al decir que su nombre es Miguel.\n¿Qué respuesta de la docente podría hacer más comprensible a los estudiantes la diferencia entre el autor y el hablante lírico, a partir del fragmento poético anterior?",
+   "opts": [
+    "Si bien el hablante del poema confiesa llamarse Miguel, al igual que el autor del poema, Miguel Hernández, nada nos asegura que se trate exactamente de la misma persona.",
+    "El autor del texto difiere del hablante lírico en tanto el poema constituye una ficción cuya mecánica interna de funcionamiento no depende de la realidad extraliteraria, por más que puedan encontrarse semejanzas entre ambos planos.",
+    "Más allá de las semejanzas que pueda haber entre el hablante lírico y la biografía del autor, la voz que habla en el poema es siempre una construcción verbal, no una persona de carne y hueso, por lo que autor y hablante nunca son el mismo.",
+    "El hablante lírico no es lo mismo que el autor, porque la realidad a la que se refiere el yo es una realidad de discurso, que solo vale en la instancia en la que es producido y no tiene existencia lingüística más que en el acto de palabra que la profiere."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 51,
+   "area": "Escritura",
+   "q": "Una profesora en un 7 ° Básico solicita a los estudiantes que escriban una noticia sobre la semana de aniversario del colegio. A continuación se presenta el fragmento de un borrador del texto elaborado por uno de los estudiantes.\nTexto: La Alianza Azul, tras un estrecho resultado, es la ganadora de la semana aniversario\nLuego de una semana de intensas competencias la Alianza Azul se llevó el primer lugar del aniversario del año 2017.\nCon una diferencia de solo 100 puntos, la esforzada Alianza Azul se coronó campeona del aniversario de la escuela San Patricio, la semana recién pasada. Entre las actividades ganadas por la Alianza Azul la más destacada fue el baile de los reyes, presentando una gran coreografía: la más coordinada, creativa y motivadora de todas. Los alumnos de 4° Medio, con gran entusiasmo y alegría, encabezaron la celebración del triunfo e invitaron a los otros compañeros de la Alianza a bailar y cantar junto a ellos.\nConsiderando las características de la noticia, ¿cuál es la dificultad que presenta el texto escrito por el estudiante?",
+   "opts": [
+    "La descripción de los hechos aporta datos irrelevantes.",
+    "El titular no da cuenta de la idea central de la noticia.",
+    "Las ideas que entrega no presentan precisión ni concisión.",
+    "El emisor del mensaje no se distancia de los hechos que narra."
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 52,
+   "area": "Literatura",
+   "q": "Durante la unidad de poesía en un 8 ° Básico, una docente da a leer a los estudiantes el siguiente poema y les pide que expliquen con sus palabras el sentido de los versos subrayados.\nTexto: Sociedad de consumo\nCaminamos de la mano por el supermercado\nentre las filas de cereales y detergentes\nAvanzamos de estante en estante\nhasta llegar a los tarros de conserva\nExaminamos el nuevo producto\nanunciado por la televisión\nY de pronto nos miramos a los ojos\ny nos sumimos uno en el otro\ny nos consumimos.\nÓscar Hahn\nVarios estudiantes concuerdan en que el sentido de los versos subrayados es la extinción de las personas que deambulan por el supermercado.\n¿Cuál es la dificultad para reconocer el sentido de los versos que se infiere de la respuesta de estos estudiantes?",
+   "opts": [
+    "Restringen el análisis al significado denotativo de los versos subrayados.",
+    "Confunden las metáforas que el poema incluye para abordar el tema que plantea.",
+    "Realizan una interpretación global del poema sin considerar el sentido de los versos subrayados.",
+    "Cuentan con información insuficiente sobre el contexto de producción para analizar los versos subrayados."
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 53,
+   "area": "Evaluación y didáctica",
+   "q": "Una profesora diseña un instrumento para evaluar la producción de un artículo informativo sobre el contexto histórico de una epopeya.\n¿Cuál de los siguientes indicadores permite evaluar el proceso de escritura, específicamente la coherencia del artículo informativo?",
+   "opts": [
+    "Cumplen con el propósito de informar sobre el contexto histórico de la epopeya.",
+    "Presentan la información en párrafos independientes en los que se aborda el contexto histórico de la epopeya.",
+    "Establecen relaciones de sentido entre las ideas que abordan el contexto histórico de la epopeya.",
+    "Entregan descripciones que incluyen información relevante sobre el contexto histórico de la epopeya."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 54,
+   "area": "Evaluación y didáctica",
+   "q": "Un docente, en la unidad del género lírico en un 8 ° Básico, realizará una evaluación sumativa, la cual contiene, entre otras preguntas, la siguiente: ¿cuál es el temple de ánimo del siguiente poema?\nTexto: Despecho\n¡Ah, que estoy cansada! Me he reído tanto,\nTanto, que a mis ojos ha asomado el llanto;\nTanto, que este rictus que contrae mi boca\nEs un rastro extraño de mi risa loca.\nTanto, que esta intensa palidez que tengo\n(Como en los retratos de viejo abolengo)\nEs por la fatiga de la loca risa\nQue en todo mi cuerpo su sopor desliza.\n¡Ah, que estoy cansada! Déjame que duerma;\nPues, como la angustia, la alegría enferma.\n¡Qué rara ocurrencia decir que estoy triste!\n¿Cuándo más alegre que ahora me viste?\n¡Mentira! No tengo ni dudas, ni celos,\nNi inquietud, ni angustias, ni penas, ni anhelos,\nSi brilla en mis ojos la humedad del llanto,\nEs por el esfuerzo de reírme tanto. . .\nJuana de Ibarbourou\nAl revisar las evaluaciones, el docente encuentra la siguiente respuesta de un estudiante: “El temple de ánimo del poema es la alegría, porque el hablante dice en varios versos que se está riendo”.\n¿Qué comentario del docente a la respuesta del estudiante podría favorecer su identificación del temple de ánimo del poema evaluado?",
+   "opts": [
+    "Debes explicar lo que quiere decir el hablante en la última estrofa del poema, en donde establece su postura, y luego identificar el temple de ánimo.",
+    "Lograste captar que el poema habla de la alegría. Sin embargo, falta determinar el temple de ánimo. Para hacerlo, te sugiero relacionar el título con el contenido del poema.",
+    "Identificaste que la emoción del poema se relaciona con la alegría, aunque no reconociste el temple de ánimo. Debes identificar la actitud lírica y relacionarla con el motivo de este.",
+    "Te quedaste en un nivel denotativo, faltó reconocer el temple de ánimo del poema. Debes subrayar los versos en que se explicite algún sentimiento en el poema, para definir cuál es el que prevalece."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 55,
+   "area": "Evaluación y didáctica",
+   "q": "En un 7 ° Básico una profesora diseña un instrumento para evaluar el siguiente objetivo: “Ampliar el léxico, utilizando estrategias para determinar el significado de palabras nuevas”.\n¿Cuál de los siguientes indicadores da cuenta del nivel de logro del objetivo evaluado?",
+   "opts": [
+    "Sustituyen términos que se repiten usando sinónimos.",
+    "Destacan palabras nuevas y las definen según el contexto.",
+    "Buscan el significado de distintas palabras en el diccionario.",
+    "Crean oraciones con el sinónimo de palabras desconocidas."
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 56,
+   "area": "Evaluación y didáctica",
+   "q": "Durante la unidad de narrativa en un 6 ° Básico, un docente pide a los estudiantes que escriban un breve texto expositivo acerca de algún animal y sus características. Uno de los alumnos escribe el siguiente texto:\nTexto: Los osos panda son tiernos y gordos. Me gustan porque son chistosos y flojos, les gusta dormir igual que a mí. El otro día fui al zoológico y vi uno muy lindo, pero me dio pena porque estaba encerrado en una jaula chica y se veía triste.\n¿Cuál de los siguientes comentarios del docente al texto del estudiante le proporcionaría una mejor retroalimentación formativa y contribuiría a orientar su aprendizaje?",
+   "opts": [
+    "Hiciste un pequeño texto, pero es un comentario subjetivo, no un texto expositivo; no se atiene a la información objetiva.",
+    "Revisa la guía sobre el texto expositivo y realiza una síntesis con las caraterísticas de este tipo de texto. Luego, escribe un nuevo texto expositivo.",
+    "Los textos expositivos no utilizan la primera persona gramatical, ni incluyen adjetivos con valoraciones personales. Tu texto tiene valoraciones personales.",
+    "Lograste identificar un animal. Debes escribir sobre sus características: ¿dónde viven los osos panda?, ¿cómo es su anatomía?, ¿qué comen?, ¿de qué tamaño son?"
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 57,
+   "area": "Evaluación y didáctica",
+   "q": "En un 6 ° Básico, en la unidad del género lírico, un profesor aplicará a los estudiantes una prueba escrita, la cual contiene una sección en que se evaluará la comprensión del lenguaje utilizado en diferentes poemas.\n¿Cuál de los siguientes indicadores de evaluación permitiría abordar el aprendizaje evaluado?",
+   "opts": [
+    "Identifican el motivo lírico del poema.",
+    "Reconocen la actitud lírica del hablante del poema.",
+    "Explican las alusiones de los versos del poema en términos denotativos y connotativos.",
+    "Especifican los elementos y versos del poema que ayudan a recrear un estado de ánimo."
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 58,
+   "area": "Evaluación y didáctica",
+   "q": "Un docente en un 7 ° Básico, en la unidad de argumentación, evaluará el siguiente objetivo de aprendizaje: “Valorar la diversidad de perspectivas, creencias y culturas presentes en su entorno”, a través de la realización de un debate.\n¿Cuál de las siguientes opciones presenta el indicador de evaluación que mejor responde al objetivo de aprendizaje señalado?",
+   "opts": [
+    "Preguntan a otros sobre su postura u opinión frente a un tema.",
+    "Contraargumentan usando datos sólidos, basados en evidencia confiable.",
+    "Hacen preguntas y comentarios, por motivación propia, para profundizar en un tema.",
+    "Intervienen con respeto ante las opiniones heterogéneas expresadas por sus compañeros."
+   ],
+   "answer": "D"
+  }
+ ]
+}
