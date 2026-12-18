@@ -21,6 +21,13 @@
   "años": "2017–2024"
  },
  {
+  "id": "especial-tea",
+  "nivel": "Educación Especial",
+  "nombre": "Trastorno del Espectro Autista",
+  "preguntas": 223,
+  "años": "2017–2024"
+ },
+ {
   "id": "especial-tel",
   "nivel": "Educación Especial",
   "nombre": "Trastornos Específicos del Lenguaje",
