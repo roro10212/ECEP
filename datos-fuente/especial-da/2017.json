@@ -1,0 +1,488 @@
+{
+ "año": 2017,
+ "cuadernillo": "82 INSTRUMENTO ED-DEFAUD(17).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 C 2 C 3 C 4 C 5 A 6 B 7 A 8 C 9 B 10 A 11 D 12 D 13 C 14 C 15 C 16 A 17 C 18 A 19 D 20 B 21 D 22 A 23 B 24 B 25 A 26 D 27 D 28 D 29 C 30 C 31 B 32 C 33 A 34 C 35 D 36 B 37 D 38 C 39 C 40 B 41 D 42 A 43 C 44 C 45 A 46 D 47 A 48 C 49 B 50 B 51 B 52 A 53 B 54 B 55 D 56 A 57 A 58 A",
+ "pendientes": [
+  1,
+  9,
+  10
+ ],
+ "compartidas": {
+  "3": "2018-3",
+  "4": "2018-4",
+  "6": "2018-7",
+  "7": "2018-8",
+  "11": "2018-12",
+  "18": "2018-19",
+  "20": "2018-22",
+  "27": "2018-25",
+  "29": "2018-29",
+  "30": "2018-30",
+  "31": "2018-38",
+  "33": "2018-31",
+  "36": "2018-33",
+  "42": "2018-40",
+  "48": "2018-50",
+  "51": "2018-53",
+  "55": "2018-55"
+ },
+ "preguntas": [
+  {
+   "n": 2,
+   "q": "¿Cuál de las siguientes conductas podría ser el indicio más certero de una posible pérdida auditiva en un estudiante?",
+   "opts": [
+    "Retraimiento y baja participación en actividades grupales.",
+    "Carencia de atención al llamarlo por su nombre y al mirarlo directamente.",
+    "Falta de reacción ante ruidos fuertes durante las clases y recreos que sí afectan a sus compañeros.",
+    "Uso de un lenguaje oral menos enriquecido y entendible al comunicarse, en relación al de sus compañeros."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 5,
+   "q": "Lea la siguiente situación: Paula es una niña de cuatro años de edad que ha sido diagnosticada con una hipoacusia moderada y utiliza prótesis auditiva desde los dos años y medio. Asiste a un establecimiento de educación regular y, actualmente, cursa NT2. La educadora del nivel está preocupada, puesto que Paula presenta un escaso desarrollo del lenguaje oral. Junto con la educadora diferencial elaboran un plan de trabajo que apoye en esta área a la estudiante. ¿Qué estrategia deberían considerar de acuerdo a las características de Paula?",
+   "opts": [
+    "Enfatizar el uso de elementos prosódicos al interactuar con la niña en situaciones cotidianas.",
+    "Utilizar imágenes como complemento de la palabra hablada al momento de dirigirse a Paula.",
+    "Comunicarse con lenguaje corporal y gestual como apoyo de la palabra hablada en la sala de clases.",
+    "Iniciar con la producción de fonemas aislados para avanzar progresivamente hacia la producción de enunciados completos."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 8,
+   "q": "De acuerdo con el componente morfológico de la lengua de señas, ¿cuál de las siguientes definiciones corresponde a la “seña compuesta”?",
+   "opts": [
+    "Conjunto de señas que se utilizan para describir un concepto que no tiene seña específica.",
+    "Dos o más señas emitidas en un orden gramatical dado para hacer referencia a una narración.",
+    "Dos o más señas que sirven para referirse a un concepto diferente al que representa cada seña por separado.",
+    "Conjunto de señas que tienen significado al articularse de manera conjunta, ya que por separado, no entregan información."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 12,
+   "q": "¿Cuál de las siguientes opciones se refiere a una característica constitutiva de la lengua de señas chilena?",
+   "opts": [
+    "Es icónica, ya que cada seña tiene semejanza directa con el referente que representa.",
+    "Es eminentemente concreta, ya que no posibilita la expresión de contenidos abstractos.",
+    "Es universal, puesto que se utilizan los mismos signos en todas las comunidades de personas sordas.",
+    "Es sintácticamente independiente de otras lenguas, puesto que tiene una organización particular."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 13,
+   "q": "Lea la siguiente situación: Sofía es una niña de tres años que presenta una hipoacusia moderada. Sus padres al notar las dificultades auditivas de su hija, deciden optar por sesiones de terapia fonoaudiológica para potenciar sus restos auditivos. Durante el año, matriculan a Sofía en un jardín infantil, en donde la educadora ha podido evidenciar que hay varias áreas de desarrollo que es necesario potenciar, ya que la estudiante no ha adquirido aún la lengua oral, no se comunica con sus pares y tiene dificultades para participar en clases, comprender los contenidos que se trabajan y adaptarse a las rutinas de la sala. Ante esta situación, la educadora decide hablar con los padres de Sofía para recomendarles que la lleven a una escuela especial para que aprenda lengua de señas. Atendiendo al caso anterior, ¿cuál sería el principal beneficio que tendría aprender la lengua de señas para Sofía?",
+   "opts": [
+    "Propiciar su desarrollo social.",
+    "Potenciar el desarrollo afectivo.",
+    "Favorecer su desarrollo cognitivo.",
+    "Apoyar el desarrollo de la autonomía."
+   ],
+   "answer": "C",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 14,
+   "q": "¿Cuál de las siguientes opciones corresponde a una característica de la Comunidad Sorda?",
+   "opts": [
+    "Tiene una función recreativa para sus integrantes.",
+    "Es necesario tener una pérdida auditiva para participar en ella.",
+    "Transmite sus valores y creencias a través de los adultos sordos.",
+    "Es requisito ser hablante fluido de la lengua de señas para participar en ella."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 15,
+   "q": "En el marco del trabajo realizado en las escuelas especiales para estudiantes sordos, ¿cuál es el principal aporte del co-docente sordo en el aula?",
+   "opts": [
+    "Refuerza en lengua de señas los contenidos entregados por el docente oyente.",
+    "Contribuye a ajustar las estrategias de enseñanza para los estudiantes Sordos.",
+    "Favorece la transmisión de las creencias, los valores y la lengua de la Cultura Sorda.",
+    "Apoya la elaboración de materiales acorde con las características de los estudiantes sordos."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 16,
+   "q": "Según lo planteado en el Decreto N° 83, ¿cuál es el principal rol del intérprete de lengua de señas en el proceso educativo de los estudiantes sordos?",
+   "opts": [
+    "Facilitar el acceso a la información.",
+    "Adecuar las evaluaciones al estudiante.",
+    "Apoyar en la selección de adecuaciones curriculares.",
+    "Favorecer el contacto del estudiante con una segunda lengua."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 17,
+   "q": "Lea la siguiente situación: En el programa de atención temprana de una escuela para Sordos, asisten cuatro niños de entre uno y dos años. Para comunicarse, hacen uso de algunos movimientos, señalizaciones y vocalizaciones. Según la situación presentada, ¿qué estrategia podría incorporar la educadora para comenzar a desarrollar la lengua de señas en los estudiantes?",
+   "opts": [
+    "Incluir el relato de cuentos en lengua de señas en la rutina diaria.",
+    "Pegar tarjetas con imágenes de objetos y su seña en distintos espacios de la sala.",
+    "Incorporar en diferentes juegos el uso de gestos, señas o frases cortas en lengua de señas.",
+    "Implementar un tablero de comunicación en el que los niños pueden mostrar distintas señas."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 19,
+   "q": "Lea la siguiente situación: En un 2° Básico de una escuela especial para Sordos el equipo de aula está trabajando el nivel morfológico de la lengua de señas, abordando el siguiente objetivo específico: Reconocer que para expresar la intensidad de una determinada acción, el movimiento de la seña debe cambiar. ¿Qué estrategia sería la más adecuada para trabajar el objetivo propuesto?",
+   "opts": [
+    "Presentar a los estudiantes imágenes de diferentes señas graduadas para que adivinen su significado.",
+    "Pedir a los estudiantes que hagan la seña de la acción que más realizan durante el día y la de la que menos realizan.",
+    "Mostrar a los estudiantes un video de Sordos signando diferentes acciones graduadas y pedirles a los estudiantes que las repitan.",
+    "Presentar a los estudiantes una serie de imágenes que muestren diferentes graduaciones de una misma acción y pedirles que reproduzcan la seña correcta."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 21,
+   "q": "Lea la siguiente situación: Esmeralda es una estudiante de tres años con hipoacusia moderada. Asiste a un jardín infantil en Nivel Medio Mayor. Hace algunos meses ha comenzado a utilizar audífonos y a asistir a terapia fonoaudiológica. La educadora de párvulos ha detectado un retraso importante en el desarrollo de la comunicación, identificando que generalmente no participa en clases ni comprende las actividades. Según la situación presentada, ¿cuál de las siguientes estrategias favorecería el desarrollo de la comunicación en Esmeralda?",
+   "opts": [
+    "Utilizar tableros de comunicación para fomentar la participación.",
+    "Ubicar a la estudiante frente a la profesora para propiciar la lectura labio facial.",
+    "Incluir en la rutina diaria el uso de canciones para favorecer la comunicación oral.",
+    "Incorporar vocabulario en lengua de señas para darle otra alternativa de comunicación."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 22,
+   "q": "Lea la siguiente situación: Tomás es un estudiante Sordo que asiste a 4° Básico en una escuela especial y se comunica a través de lengua de señas. En relación con el aprendizaje de una segunda lengua, presenta desafíos en la lectura y en la escritura. En una clase de Lenguaje y Comunicación, la educadora pide a los estudiantes que escriban un cuento, lo revisen y entreguen el resultado final. Atendiendo a la situación presentada, ¿cuál de las siguientes estrategias favorecería el desarrollo de la escritura en Tomás?",
+   "opts": [
+    "El estudiante narra el cuento en lengua de señas, registrándolo en un vídeo; luego, a partir del vídeo, lo produce en forma escrita y, finalmente, corrige los errores del texto escrito con ayuda del profesor.",
+    "El estudiante narra el cuento que desea escribir en lengua de señas; luego, a partir de la narración, lo produce en forma escrita y, finalmente, corrige los errores del texto utilizando un diccionario.",
+    "El estudiante organiza el cuento utilizando imágenes; luego, a partir de las imágenes, lo produce en forma escrita y, finalmente, narra al profesor la historia en lengua de señas para que este corrija el texto final.",
+    "El estudiante escribe una lluvia de ideas acerca del cuento que desea escribir; luego, a partir de las ideas, lo produce en forma escrita y, finalmente, corrige los errores del texto escrito con ayuda de un procesador de texto."
+   ],
+   "answer": "A",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 23,
+   "q": "Lea la siguiente situación: En el 4° Básico de una escuela especial de Sordos, la educadora está trabajando con sus estudiantes la producción de textos, para lo cual les pide que escriban una oración de algún acontecimiento de su interés. Manuel escribe la siguiente oración: “El pasado mes las vecinos construyó grande parque para las personas”. Para corregir los errores presentes en el texto de Manuel, la educadora pide al estudiante que lo narre en lengua de señas, luego le muestra cómo se escribe correctamente. Finalmente, le pregunta al estudiante qué diferencias puede evidenciar en esa producción entre la lengua escrita y la lengua de señas. Atendiendo a la situación anterior, ¿por qué la estrategia utilizada por la educadora sería adecuada para trabajar los errores en la escritura de Manuel?",
+   "opts": [
+    "Porque permite al estudiante reconocer las diferencias léxicas entre ambas lenguas.",
+    "Porque permite al estudiante reconocer las diferencias sintácticas entre ambas lenguas.",
+    "Porque permite al estudiante reconocer las diferencias fonológicas entre ambas lenguas.",
+    "Porque permite al estudiante reconocer las diferencias pragmáticas entre ambas lenguas."
+   ],
+   "answer": "B",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 24,
+   "q": "Lea la siguiente situación: El profesor de Lenguaje y Comunicación de un 3° Básico de una escuela especial de Sordos trabajará la conjugación verbal debido a que, si bien los estudiantes reconocen alrededor de veinte verbos en infinitivo, a la hora de escribirlos en oraciones, no logran conjugarlos de manera correcta. Atendiendo a la situación presentada, ¿qué actividad, en primera instancia, debería proponer el profesor a sus estudiantes para favorecer el aprendizaje de la conjugación verbal?",
+   "opts": [
+    "Reemplazar el sujeto en una oración para poder conjugar el verbo según la persona.",
+    "Analizar los verbos regulares que manejan en infinitivo para conocer su raíz y su desinencia.",
+    "Memorizar la correcta conjugación de los verbos irregulares en presente, pretérito perfecto e indefinido y futuro.",
+    "Asociar la conjugación de los verbos a la conjugación en lengua de señas y luego a la escritura de estos asociados al sujeto."
+   ],
+   "answer": "B",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 25,
+   "q": "Lea la siguiente situación: En un 2° Básico de una escuela especial de Sordos, se está trabajando en la asignatura de Lenguaje y Comunicación el uso de la conjunción “y”. Considerando el contexto anterior, ¿cuál de las siguientes estrategias es la más apropiada para trabajar el objetivo?",
+   "opts": [
+    "Signar a los estudiantes una frase. Luego, hacer la comparación con su representación escrita, explicando cuándo y dónde se utiliza la conjunción “y” en el español.",
+    "Mostrar a los estudiantes diferentes conjunciones “y“, ”e“, “ni”. Luego, pedirles que completen con la conjunción correcta oraciones en las que la conjunción está ausente.",
+    "Escribir una frase enfatizando en la explicación cuándo y dónde usar la conjunción “y” en el español escrito. Luego, hacer que los estudiantes la copien en sus cuadernos para que la tengan consignada.",
+    "Signar a los estudiantes palabra a palabra una frase para que ellos la transcriban al español escrito. Luego, hacer una revisión de forma grupal del uso correcto de la conjunción “y” en cada oración."
+   ],
+   "answer": "A",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 26,
+   "q": "Lea la siguiente situación: Con el propósito de favorecer la lengua escrita como segunda lengua, el profesor de un 1° Básico de una escuela de estudiantes Sordos ha decidido implementar una rutina diaria de veinte minutos de juegos con el alfabeto dactilológico. En uno de estos juegos, el profesor muestra a los estudiantes diferentes tarjetas con las señas de palabras trabajadas en la clase anterior. Luego, deletrea en dactilológico una de estas palabras para que los estudiantes la escriban y busquen la seña asociada en las tarjetas. ¿Por qué la estrategia implementada por el profesor sería adecuada para desarrollar la lengua escrita?",
+   "opts": [
+    "Propicia la adquisición de parámetros ortográficos a la hora de enfrentar la escritura.",
+    "Permite el acceso al significado al hacer la conversión movimiento manual-letra-palabra.",
+    "Facilita la identificación de palabras y la enseñanza de la sintaxis de una segunda lengua.",
+    "Favorece la adquisición de vocabulario vinculando la lengua de señas con la palabra escrita."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 28,
+   "q": "Lea la siguiente situación: En el 2° Básico de una escuela con enfoque intercultural bilingüe, al que asisten estudiantes con sordera profunda e hipoacusia, el profesor trabajará la lectura de cuentos cautelando su nivel de complejidad, de modo que puedan ser leídos con facilidad por los estudiantes. Para comenzar, proyecta un cuento en la pizarra y decide leer los primeros párrafos para modelar la lectura frente a los estudiantes. Según el contexto presentado, ¿qué estrategia de lectura es la más apropiada para cumplir con el propósito de la clase?",
+   "opts": [
+    "El profesor lee el párrafo en lengua de señas y utiliza el dactilológico para leer los conectores.",
+    "El profesor lee el párrafo en voz alta y después signa en lengua de señas las ideas principales.",
+    "El profesor lee palabra por palabra en lengua de señas siguiendo la sintaxis del párrafo escrito.",
+    "El profesor lee las oraciones del cuento enfatizando las diferencias entre la lengua de señas y la lengua escrita."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 32,
+   "q": "Lea la siguiente situación: Catalina, de ocho años, asiste al 2° Básico de una escuela especial. Posee hipoacusia bilateral moderada y utiliza audífono retroauricular en ambos oídos desde los cuatro años. Aunque ha desarrollado lenguaje oral, se comunica principalmente en lengua de señas y está en proceso de adquisición de la escritura como segunda lengua. La educadora diferencial que trabaja con Catalina detecta que ha progresado en la adquisición de vocabulario escrito apoyándose en imágenes. Al finalizar la unidad, requiere evaluar el vocabulario adquirido por Catalina. Atendiendo a la situación anterior, ¿cuál de las siguientes modalidades de dictado es apropiado usar para evaluar la adquisición de vocabulario de Catalina?",
+   "opts": [
+    "Dictado aumentando la intensidad de la voz entre 70 y 90 db.",
+    "Dictado segmentando la palabra en sílabas a través del dactilológico.",
+    "Dictado realizando una seña para que la estudiante escriba la palabra.",
+    "Dictado frente a la estudiante para favorecer la lectura labio facial (LLF)."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 34,
+   "q": "Lea la siguiente situación: Carmen, de siete años, asiste al 1° Básico de una escuela especial. Presenta una hipoacusia moderada y se comunica a través de lengua oral y lengua de señas. En la asignatura de Matemática, la educadora está trabajando el conteo de números del 0 al 20, para lo cual utiliza láminas con elementos que los estudiantes deben contar, para luego relacionar la cantidad con el número correspondiente. Durante la actividad, observa que Carmen logra nombrar los números del 1 al 10, sin embargo, al avanzar en la secuencia numérica, se frustra al no poder articular el nombre de los números que siguen y no continúa con la actividad. Atendiendo a la situación anterior, ¿qué estrategia podría implementar la educadora para apoyar a Carmen en el logro del objetivo de la clase?",
+   "opts": [
+    "Incentivar el uso de los dedos al ir haciendo el conteo.",
+    "Reforzar la articulación del nombre de los números del 11 al 20.",
+    "Incentivar el uso de las señas de los números durante el conteo.",
+    "Acompañar la actividad con material concreto que pueda manipular al contar."
+   ],
+   "answer": "C",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 35,
+   "q": "Lea la siguiente situación: José es un estudiante Sordo de 1° Básico. En la clase de Matemática está trabajando la seriación de figuras geométricas y requiere de apoyo para comprender el contenido; además, explica de manera errónea el criterio que utilizó en su seriación. Considerando el contexto anterior, ¿qué estrategia pedagógica facilitaría que José comprendiera el criterio de seriación?",
+   "opts": [
+    "Entregar al estudiante series ordenadas, pero inconclusas, para que las complete.",
+    "Presentar una guía de apoyo con modelos de seriación para que el estudiante los imite.",
+    "Facilitar una guía escrita en la que se explique la seriación y se den instrucciones para realizarla.",
+    "Trabajar con figuras geométricas de material concreto, comenzando la seriación por un atributo."
+   ],
+   "answer": "D",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 37,
+   "q": "Lea la siguiente situación: En un 4° Básico de una escuela de Sordos, los estudiantes se encuentran trabajando los estados de la materia. Para ello, el profesor presenta el contenido de la clase y realiza un esquema en la pizarra señalando los conceptos clave. Luego, realizan un experimento a través del cual los estudiantes podrán comparar y describir los tres estados de la materia; finalmente, comparten sus conclusiones. Durante la actividad, el docente se percató de que Javier, un estudiante del curso, requiere apoyo en la comprensión y expresión a través de la lengua escrita. ¿Cuál de las siguientes estrategias podría incorporar el profesor para apoyar a Javier en la realización de la actividad?",
+   "opts": [
+    "Entregar un glosario con los contenidos principales de la clase.",
+    "Explicar, brevemente, antes de la clase, el contenido que se trabajará.",
+    "Realizar una presentación con imágenes de los tres estados de la materia.",
+    "Solicitar la creación de una bitácora con un registro gráfico de la actividad."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 38,
+   "q": "Lea la siguiente situación: A un 2° Básico de una escuela con Programa de Integración Escolar asisten tres estudiantes Sordos que se comunican en lengua de señas. En la clase de Ciencias Naturales, el docente debe explicarle a los estudiantes el ciclo del agua. Al momento de desarrollar la unidad, no se cuenta con intérprete de lengua de señas. A partir del contexto anterior, ¿cuál sería la adecuación curricular de acceso más pertinente que debería llevar a cabo el docente?",
+   "opts": [
+    "Signar algunos conceptos clave del contenido trabajado apoyándose en el uso del dactilológico.",
+    "Situar a los estudiantes sordos en puestos estratégicos en el aula para facilitar su acceso al contenido trabajado en la clase.",
+    "Utilizar recursos audiovisuales que contengan imágenes y acciones representativas del contenido que se quiere trabajar.",
+    "Establecer un período de 10 minutos cada media hora de la clase para resolver exclusivamente las dudas de los estudiantes sordos."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 39,
+   "q": "Lea la siguiente situación: Juan es un estudiante de siete años diagnosticado con hipoacusia bilateral, que asiste al 1° Básico de una escuela regular y que se comunica a través de la lengua de señas con su profesora. La docente evaluará el objetivo de aprendizaje “Identificar y describir la ubicación y la función de los sentidos, proponiendo medidas para protegerlos y para prevenir situaciones de riesgo”, por medio de una presentación que los estudiantes deben realizar, escogiendo alguno de los órganos de los sentidos para explicar en qué consisten y cómo deben cuidarlos. ¿Cuál de los siguientes instrumentos de evaluación se debería utilizar en el caso de Juan?",
+   "opts": [
+    "Una interrogación individual en su lengua materna.",
+    "La elaboración de una maqueta de un órgano que debe mostrar al curso.",
+    "Una exposición, apoyada en recursos visuales, en que utilice su lengua materna.",
+    "Una interrogación en la que la respuesta del estudiante sea escrita por la profesora y proyectada en la pizarra para todo el curso."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 40,
+   "q": "Lea la siguiente situación: En un 1° Básico de una escuela de Sordos, en la asignatura de Historia, Geografía y Ciencias Sociales se han trabajado durante el semestre los conceptos temporales antes, después, hoy, mañana, entre otros. Aunque los estudiantes han realizado acciones vinculadas con el uso del calendario, como identificar los días de la semana y la fecha incluyéndolo como parte de la rutina, la educadora observa que algunos de sus estudiantes aún requieren apoyo para lograr desarrollar la noción temporal. Según la situación planteada, ¿cuál de las siguientes actividades permitiría apoyar a los estudiantes en el desarrollo de la noción temporal?",
+   "opts": [
+    "Incorporar el uso del calendario de manera transversal en las otras asignaturas.",
+    "Intencionar el uso del calendario en relatos de experiencias dentro la rutina diaria.",
+    "Fomentar la memorización del vocabulario asociado a los conceptos trabajados con el calendario.",
+    "Utilizar el calendario para reforzar el trabajo de los días de la semana antes de incorporar los meses del año."
+   ],
+   "answer": "B",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 41,
+   "q": "Lea la siguiente situación: Al 1° Básico de una escuela con Programa de Integración Escolar asisten dos estudiantes sordos que se comunican a través de lengua de señas. En la asignatura de Historia, Geografía y Ciencias Sociales, los estudiantes deben confeccionar una maqueta de Chile, colocando en ella banderitas con las siguientes etiquetas: país, ciudad, pueblo, cordillera, mar, vegetación y desierto. El profesor ha detectado que los estudiantes sordos necesitan apoyo en el reconocimiento visual del vocabulario trabajado en la actividad. Atendiendo a la situación anterior, ¿cuál de las siguientes estrategias favorecería a los estudiantes sordos en el aprendizaje de estos conceptos?",
+   "opts": [
+    "Brindarles diversos ejemplos de los conceptos trabajados en clases.",
+    "Pedirles que busquen en el diccionario los conceptos trabajados con ayuda de sus compañeros.",
+    "Explicarles los conceptos trabajados en clases y mostrar una imagen que sea representativa de su significado.",
+    "Solicitarles la elaboración de un diccionario de los conceptos trabajados en clases que incluya la seña correspondiente."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 43,
+   "q": "Lea la siguiente situación: Ester es una estudiante con síndrome de Down que asiste a un NT2 en una escuela especial. La educadora le entrega un grupo de objetos y le solicita que los clasifique. En una primera instancia la estudiante no logra realizar la tarea, pero luego de que la educadora la va acompañando en la actividad mediante preguntas guías y con el apoyo del uso de bandejas etiquetadas, logra clasificar por el criterio color. ¿En cuál de los antecedentes entregados en la situación anterior queda de manifiesto el concepto de Zona de Desarrollo Próximo de Vygotski?",
+   "opts": [
+    "La muestra de las habilidades lógico-matemáticas de la estudiante.",
+    "La evidencia de un pensamiento concreto de la estudiante.",
+    "La mediación de la educadora para que la estudiante logre clasificar.",
+    "El uso de material concreto (objetos) para el desarrollo de la actividad."
+   ],
+   "answer": "C",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 44,
+   "q": "¿Cuál de las siguientes opciones presenta una implicancia directa de la noción de neurodiversidad en la educación?",
+   "opts": [
+    "La realización de actividades que tienen como objetivo motivar a cada uno de los estudiantes.",
+    "La realización de talleres extraprogramáticos que abordan los intereses de los estudiantes.",
+    "El diseño de planificaciones que reconocen la individualidad y las potencialidades únicas de cada estudiante.",
+    "La incorporación de otros especialistas a la escuela para abordar los requerimientos de apoyo de los estudiantes."
+   ],
+   "answer": "C",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 45,
+   "q": "¿Cuál de las siguientes acciones respondería de manera más adecuada al enfoque de la educación inclusiva?",
+   "opts": [
+    "Diseñar actividades que consideren recursos y apoyos adicionales e individuales, a partir del currículum.",
+    "Planificar actividades de aprendizaje, basándose en planes específicos que atiendan a diferentes tipos de discapacidad.",
+    "Desarrollar su práctica pedagógica con estrategias y apoyos equivalentes, considerando siempre el principio de igualdad.",
+    "Elaborar actividades que agrupen a todos los estudiantes considerando las dificultades de aquellos con necesidades educativas especiales."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 46,
+   "q": "Lea la siguiente situación: A partir de una evaluación inicial aplicada a todos los estudiantes de 1° Básico, una profesora ha planificado una actividad de investigación de Ciencias Naturales en la que los estudiantes deben observar qué ocurre con los árboles en otoño y recolectar distintas hojas. Luego, se les invita a registrar lo observado y realizar una composición artística del otoño, seleccionando de manera libre una de las técnicas de arte ya trabajadas. ¿Cuál de las siguientes características de un aula inclusiva se refleja en la planificación de la clase anterior?",
+   "opts": [
+    "La respuesta a la diversidad desde una metodología homogénea.",
+    "La planificación con diferentes niveles de complejidad de aprendizaje.",
+    "La presencia de un currículum estandarizado para todos los estudiantes.",
+    "La interdisciplinariedad de la propuesta de planificación curricular ofrecida."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 47,
+   "q": "Lea la siguiente situación: Catalina, una joven de veintitrés años de edad con discapacidad intelectual moderada, se encuentra cursando el taller de costura del Nivel Laboral 3. La estudiante se ha destacado por la prolijidad de sus confecciones. La profesora cree que esto se debe a que Catalina practica en el taller de costura de su madre. A la escuela llegó una invitación para postular a un puesto en una feria costumbrista de la comuna, donde se podrán vender productos artesanales. La profesora motivó a la joven a participar y ella lo hizo; sin embargo, no se adjudicó el puesto de trabajo. Su madre acudió a la municipalidad y constató que su hija quedó excluida debido a su situación de discapacidad. ¿Cuál de los principios mencionados en la Ley N° 20.422 fue vulnerado en la situación anterior?",
+   "opts": [
+    "Intersectorialidad.",
+    "Vida independiente.",
+    "Participación y diálogo social.",
+    "Accesibilidad y diseño universal."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 49,
+   "q": "En el marco del trabajo colaborativo con estudiantes con NEE, ¿cuál de las siguientes acciones compete exclusivamente al profesor especialista?",
+   "opts": [
+    "Planificar los apoyos pedagógicos.",
+    "Determinar las necesidades educativas que derivan del diagnóstico.",
+    "Diseñar actividades en las que todos los estudiantes con NEE participen y aprendan.",
+    "Decidir respecto de la modalidad, procedimientos e instrumentos de evaluación pertinentes."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 50,
+   "q": "Lea el siguiente fragmento del Decreto N° 83: El sistema educativo debe propender a que todos los alumnos y alumnas alcancen los objetivos generales que estipula la Ley General de Educación independiente de sus condiciones y circunstancias personales o contextuales por medio de un currículum pertinente y relevante para los estudiantes. ¿A cuál de los siguientes principios que orientan los procesos de diversificación de la enseñanza corresponde el fragmento anterior?",
+   "opts": [
+    "Igualdad de oportunidades.",
+    "Calidad educativa con equidad.",
+    "Flexibilidad en la respuesta educativa.",
+    "Inclusión educativa y valoración de la diversidad."
+   ],
+   "answer": "B",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 52,
+   "q": "Lea el siguiente fragmento del Decreto N° 83: Los estudiantes presentan diversidad de estilos, capacidades y preferencias para desenvolverse en un ambiente de aprendizaje y expresar lo que saben, por lo que no existe un único medio de expresión que sea óptimo o deseable para todos. ¿A cuál de los principios del Diseño Universal de Aprendizaje alude el fragmento anterior?",
+   "opts": [
+    "Proporcionar múltiples medios de ejecución.",
+    "Proporcionar múltiples medios de compromiso.",
+    "Proporcionar múltiples medios de participación.",
+    "Proporcionar múltiples medios de presentación y representación."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 53,
+   "q": "A partir de lo que plantea el Decreto N° 83, ¿cuál de las siguientes opciones corresponde a un criterio que se debe considerar al implementar una adecuación curricular de acceso?",
+   "opts": [
+    "Temporalización.",
+    "Presentación de la información.",
+    "Enriquecimiento del currículum.",
+    "Priorización de objetivos de aprendizaje."
+   ],
+   "answer": "B",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 54,
+   "q": "Lea la siguiente situación: Una profesora de 2° Básico de una escuela especial, en la asignatura de Lenguaje y Comunicación, decidió adaptar el Objetivo de Aprendizaje: “Identificar el género y número de las palabras para asegurar la concordancia en sus escritos”, porque observó que sus estudiantes requieren más apoyo para establecer la concordancia de género en la producción de textos simples. En consecuencia, la docente lo adecuó a: “Identificar el género de palabras aisladas”. En la situación anterior, ¿cuál de los siguientes criterios utiliza la profesora en la adecuación curricular propuesta?",
+   "opts": [
+    "Eliminación de aprendizajes.",
+    "Graduación del nivel de complejidad.",
+    "Enriquecimiento del currículum.",
+    "Priorización de objetivos de aprendizaje y contenidos."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 56,
+   "q": "Lea el siguiente fragmento del Decreto N° 83: Debe permitir a los estudiantes realizar actividades, tareas y evaluaciones a través de diferentes formas y con la utilización de diversos materiales, dispositivos o ayudas técnicas y tecnológicas diseñadas específicamente para disminuir las barreras que interfieren la participación del estudiante en los aprendizajes. ¿A qué criterio del diseño de adecuaciones curriculares de acceso corresponde el fragmento anterior?",
+   "opts": [
+    "Forma de respuesta.",
+    "Organización del entorno.",
+    "Presentación de la información.",
+    "Organización del tiempo y el horario."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 57,
+   "q": "Lea la siguiente situación: Rosario, estudiante de 3° Básico, presenta desafíos en su escritura. Si bien ha desarrollado los procesos de lectura y escritura, su letra es poco legible, lo que dificulta la comprensión de sus respuestas en evaluaciones y tareas. En una actividad cuyo objetivo era la redacción de una fábula, el equipo de aula propuso a la estudiante escribir su texto usando un computador, con el fin de disminuir la barrera que implica su caligrafía. ¿Qué criterio fue considerado por el equipo de aula al realizar la adecuación curricular mencionada?",
+   "opts": [
+    "Diversificar la forma de respuesta.",
+    "Organizar el entorno de acuerdo con las NEE.",
+    "Enriquecer los contenidos del currículum.",
+    "Diversificar la forma de presentación de la información."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 58,
+   "q": "Lea la siguiente situación: La educadora diferencial del nivel Básico 7 se encuentra iniciando el año escolar y ha organizado sus actividades pedagógicas con el fin de recolectar información individual de sus estudiantes. Para ello, ha llevado a cabo las siguientes acciones: entrevistas a los apoderados responsables, detección de barreras y facilitadores del entorno y análisis de los resultados cuantitativos y cualitativos de las pruebas informales de diagnóstico del ámbito curricular. Según el Decreto N° 83, ¿qué aspecto de la evaluación diagnóstica individual aún le falta por incluir a la educadora?",
+   "opts": [
+    "Detección de los estilos de aprendizajes predominantes.",
+    "Determinación de los aprendizajes prescritos en el currículum.",
+    "Distinción de los recursos y medios de apoyo con que cuenta el colegio.",
+    "Identificación de los factores contextuales que inciden en el aprendizaje."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  }
+ ]
+}

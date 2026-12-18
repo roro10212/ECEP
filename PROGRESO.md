@@ -14,7 +14,7 @@ Estados: `pendiente` · `en curso` · `listo` · `falta descargar` · `parcial` 
 | Discapacidad Intelectual | especial-di | parcial | 2017–2022, 2024 | 387 | 5 pendientes con figura/imagen: 2017 #37, 2018 #24 y #41, 2021 #36, 2024 #23. 2023 es idéntico a 2022 (misma prueba y claves): se usó solo 2022. |
 | Trastorno Específico del Lenguaje | especial-tel | parcial | 2017–2022, 2024 | 290 | 5 pendientes con figura/imagen: 2017 #49, 2019 #36, 2020 #35 y #47, 2022 #32. 2023 es idéntico a 2022 (misma prueba y claves): se usó solo 2022. |
 | Trastorno del Espectro Autista | especial-tea | parcial | 2017–2019, 2022, 2024 | 223 | 3 pendientes con figura: 2017 #28, 2018 #41, 2019 #4. 2020, 2021 y 2023 idénticos a 2022 (misma prueba y claves): se usó solo 2022. |
-| Discapacidad Auditiva | especial-da | pendiente | | | |
+| Discapacidad Auditiva | especial-da | parcial | 2017–2019, 2022, 2024 | 206 | 20 pendientes con figura/imagen: 2017 #1, #9, #10; 2018 #2, #10, #14, #32, #36, #41; 2019 #6, #10, #17, #27, #34, #44; 2024 #17, #30, #33, #50, #60. 2020, 2021 y 2023 idénticos a 2022 (misma prueba y claves): se usó solo 2022 (texto limpio de la edición 2020). 2019 #56 se transcribe tal cual (enunciado y alternativas no calzan en el cuadernillo) con clave oficial D. |
 | Discapacidad Visual | especial-dv | pendiente | | | |
 | Discapacidad Múltiple / Motora | especial-dm | pendiente | | | Revisar si Motora es carpeta aparte |
 

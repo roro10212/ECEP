@@ -1,0 +1,675 @@
+{
+ "año": 2024,
+ "cuadernillo": "EE-DEFAUD(24).pdf",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 A 2 A 3 A 4 A 5 C 6 C 7 D 8 C 9 C 10 C 11 A 12 B 13 A 14 B 15 D 16 A 17 C 18 A 19 C 20 C 21 B 22 B 23 A 24 A 25 B 26 A 27 C 28 C 29 D 30 B 31 D 32 B 33 A 34 D 35 D 36 D 37 C 38 A 39 C 40 B 41 C 42 D 43 C 44 C 45 A 46 D 47 C 48 A 49 A 50 A 51 B 52 A 53 C 54 D 55 B 56 C 57 C 58 A 59 B 60 C",
+ "pendientes": [
+  17,
+  30,
+  33,
+  50,
+  60
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Una profesora diferencial junto a la profesora jefa de un cuarto básico deciden conversar con los padres de un estudiante con discapacidad intelectual leve recién incorporado al curso, para entregarles orientaciones. De acuerdo con el modelo biopsicosocial, ¿cuáles debiesen ser las estrategias de intervención para trabajar con la familia del estudiante?",
+   "opts": [
+    "Recomendar controles periódicos con el pediatra, así como también considerar sus aspectos psicológicos al momento de aprender (ansiedad, depresión entre otros).",
+    "Solicitar la evaluación del rendimiento académico del estudiante y sus aspectos psicológicos, promoviendo la salud como una mejor calidad de vida.",
+    "Advertir que como la mente es aparte del cuerpo y cada uno se trata de manera diferente, cada uno de los aspectos del modelo no se interrelacionan.",
+    "Aconsejar que es necesario tener en cuenta que hay que dejar que el niño se exprese, sienta y sea capaz de poder relacionarse con el resto de sus pares."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 2,
+   "q": "La comunidad sorda constituye un grupo cultural perteneciente a una minoría lingüística de nuestro país. ¿Cuáles son los elementos esenciales que conforman la comunidad sorda chilena?",
+   "opts": [
+    "Ser sordo o hipoacúsico, pertenecer a una comunidad sorda y hablar en lengua de señas.",
+    "Estar en el registro de personas con discapacidad que otorga la Comisión de Medicina preventiva e Invalidez (COMPIN) y conocer la lengua de señas.",
+    "Ser sordo total, estar en el registro de personas con discapacidad que otorga la Comisión de Medicina preventiva e Invalidez (COMPIN) y comunicarse de forma oral/escrita o gestual.",
+    "Tener pérdida auditiva mayor a 90 decibeles, estar en el registro de personas con discapacidad que otorga la Comisión de Medicina preventiva e Invalidez (COMPIN) y comunicarse de forma oral/escrita o gestual."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 3,
+   "q": "El “síndrome de la mesa de comedor” se refiere a los momentos en los cuales las y los niños sordos se pierden en el diálogo familiar y no pueden intervenir en la conversación, lo que hace que las personas sordas pierdan el interés de interacción porque se solapan las conversaciones. A su juicio, ¿qué estrategia es posible de aplicar para prevenir este tipo de situación?",
+   "opts": [
+    "Realizar tutorías familiares para exponer la situación, visibilizar la actitud segregadora y ofrecer ayuda técnica como apoyo de un coeducador sordo, un intérprete de lengua de señas o visitas a la comunidad sorda local.",
+    "Realizar un taller sobre comunicación efectiva junto a la entrega de material informativo como trípticos, infografías, afiches y videos sobre el síndrome de la mesa de comedor.",
+    "Solicitar a los miembros de la familia que elaboren un horario para sentarse todos a la mesa y comunicarse mediante imágenes y pictogramas, desarrollando la comunicación total.",
+    "Aplicar una encuesta a cada apoderado o apoderada para saber si la situación del síndrome de la mesa de comedor ocurre en todos los hogares de las y los estudiantes para tomar decisiones según los resultados."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 4,
+   "q": "Un estudiante de quinto básico presenta hipoacusia con una pérdida auditiva leve, que le genera dificultades para expresarse. Además, cuenta con problemas en el hogar que lo afectan emocionalmente. En el ámbito escolar, prontamente tendrá que rendir una evaluación correspondiente a la lectura del libro Mac el microbio. De acuerdo con el contexto anterior, ¿cuál de las siguientes estrategias permitiría evaluar al estudiante según el enfoque ecológico?",
+   "opts": [
+    "Modificar el procedimiento evaluativo, solicitando que realice una maqueta que represente el contexto principal descrito en el libro.",
+    "Mantener el formato del procedimiento evaluativo planificado originalmente para todo el curso.",
+    "Modificar la técnica evaluativa, adecuando el procedimiento evaluativo a una lengua de señas.",
+    "Mantener el procedimiento evaluativo y preguntarle al estudiante en formato (escrito o lengua de señas) en que le acomoda realizar la evaluación."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 5,
+   "q": "Un alumno sordo de 10 años, con diagnóstico de hipoacusia neurosensorial bilateral severa, presenta graves dificultades en las áreas de lectoescritura, cálculo y las áreas de las ciencias. Además, maneja la lengua de señas a nivel básico y solamente habla con su profesora quien hace años tomó un curso de lengua de señas básico. Actualmente se encuentra en un colegio de oyentes con Programa de Integración Escolar y a pesar de los esfuerzos del colegio y el equipo de integración (educadora diferencial y equipo interdisciplinario), no se logran avances. Además, durante el transcurso de los años presenta actitudes violentas, descompensaciones y baja motivación para asistir al aula. De acuerdo al contexto anterior, ¿cuál es la necesidad que se debe trabajar de manera urgente?",
+   "opts": [
+    "Realizar un estudio sobre la etiología de la pérdida auditiva y contratar a un fonoaudiólogo para trabajar la oralización para favorecer su integración.",
+    "Entrevistar a la familia del estudiante y comunicar que, a pesar de todos los esfuerzos del colegio, el estudiante necesita asistir a una escuela con estudiantes sordos para reducir las barreras del entorno.",
+    "Realizar una reunión técnica con el equipo de integración para resolver la situación y ejecutar un curso de lengua de señas para toda la comunidad durante el año.",
+    "Realizar adecuaciones curriculares significativas que favorezcan el aprendizaje visual y su proceso de integración y adaptación en el aula."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 6,
+   "q": "Una estudiante de 10 años cursa quinto básico y maneja la lengua de señas en un nivel básico. Su profesora especialista prepara una actividad para desarrollar la expresión de frases u oraciones en lengua de señas. ¿Qué material de apoyo debe utilizar la docente para el desarrollo de la actividad?",
+   "opts": [
+    "Software aprendiendo a leer con Bartolo®.",
+    "Diccionario de lengua de señas chilena.",
+    "Dados mágicos de imágenes y/o pictogramas armables.",
+    "Recursos tics Cuentos de Clifford®."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 7,
+   "q": "“Contempla las etapas que cada persona sorda vive, la búsqueda de acuerdo a sus experiencias, el reencuentro con su ser Sordo, se reconoce como persona no oyente y no se percibe como una persona con discapacidad sino como alguien distinto a los demás”. ¿A qué concepto alude la descripción anterior?",
+   "opts": [
+    "Minoría lingüística.",
+    "Lengua de señas patrimonial.",
+    "Comunidad sorda.",
+    "Identidad sorda."
+   ],
+   "answer": "D",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 8,
+   "q": "Una estudiante 12 años presenta hipoacusia bilateral profunda y maneja la lengua de señas en un nivel avanzado. Su establecimiento cuenta con coeducador sordo y están prontos a recibir ayudas tecnológicas para trabajar la asignatura de ciencias naturales. Considerando las características anteriores, ¿qué elementos tecnológicos ofrecerían una mayor contribución para trabajar con la estudiante?",
+   "opts": [
+    "Sistema FM y micrófono.",
+    "Pizarra digital y micrófono.",
+    "Cámara de video y pizarra digital.",
+    "Televisor y audífonos retroauriculares."
+   ],
+   "answer": "C",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 9,
+   "q": "¿Cuál es un principio de un modelo basado en la diversidad de una educación inclusiva?",
+   "opts": [
+    "Los centros escolares deben favorecer que el alumnado con discapacidad auditiva pueda proseguir su escolarización de manera inclusiva y normalizada en la enseñanza postobligatoria.",
+    "El sistema debe otorgar en la máxima medida posible que todos los estudiantes alcancen los objetivos generales que estipule la Ley General de Educación.",
+    "Eliminar toda acción, decisión, norma o ley que tenga un efecto para un estudiante o grupo de estudiantes por su diversidad, como la distinción, la exclusión o la restricción.",
+    "Suprimir del sistema toda respuesta educativa que no sea flexible, equivalente en calidad y que favorezca el acceso, la permanencia y el progreso de todos los estudiantes."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 10,
+   "q": "Según lo planteado en el Decreto N° 83/2015, ¿en cuál de las siguientes situaciones se debiese aplicar una adecuación curricular de los Objetivos de Aprendizaje (OA)?",
+   "opts": [
+    "Cuando los estudiantes no obtengan los resultados necesarios para la promoción del nivel escolar.",
+    "Cuando los estudiantes hayan obtenido resultados bajo lo esperado en las pruebas estandarizadas.",
+    "Cuando los estudiantes no logren progresar en el currículum pese a las estrategias diversificadas.",
+    "Cuando los estudiantes presenten alguna necesidad educativa de carácter permanente."
+   ],
+   "answer": "C",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 11,
+   "q": "En el contexto de un primero básico cuyas formas de comunicación van desde la comunicación verbal funcional hasta la comunicación de emociones y necesidades básicas por medio de gestos, en la asignatura de Lenguaje y Comunicación se ha planificado trabajar el objetivo de aprendizaje: “Experimentar con la escritura para comunicar hechos, ideas y sentimientos, entre otros”, realizando una adecuación curricular del objetivo, quedando de la siguiente forma: “Transmitir mensajes de diversas formas entre ellos: los compañeros haciendo una actividad lúdica, trabajar con tarjetas de colores con texto de escritura libre o guiada, utilizar el computador para trabajar con juegos de escritura y software, utilizar figuritas de Felicitaciones y Lo podemos lograr para cada uno de ellos”. Considerando el contexto anterior, ¿qué criterio de adecuación curricular de Objetivo de Aprendizaje se realizó en la planificación?",
+   "opts": [
+    "Graduación del nivel de complejidad del contenido.",
+    "Priorización de objetivos de aprendizaje y contenidos.",
+    "Enriquecimiento en la incorporación de objetivos no previstos en las Bases Curriculares.",
+    "Eliminación de objetivos de aprendizaje del currículum."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 12,
+   "q": "En la asignatura de Matemática de un tercero básico con estudiantes con Necesidades Educativas Especiales Permanentes, el profesor está trabajando las semejanza y diferencias de figuras 2D y 3D. Para abordar el contenido muestra un video en el que se exponen y ejemplifican los dos tipos de figuras. Posteriormente, solicita a sus estudiantes que cada uno construya cuerpos geométricos a partir de las figuras representadas en sus redes, con la finalidad de que puedan establecer las semejanzas y diferencias. Considerando la situación descrita, ¿qué principio del Diseño Universal del Aprendizaje (DUA) se aplicó con mayor énfasis en esta actividad?",
+   "opts": [
+    "Proporcionar múltiples formas de acción y expresión.",
+    "Proporcionar múltiples formas de representación.",
+    "Proporcionar múltiples formas de implicación.",
+    "Proporcionar la relevancia de metas y objetivos."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 13,
+   "q": "¿Para qué diagnóstico está indicada la adaptación y uso de implante coclear?",
+   "opts": [
+    "Pérdidas profundas bilaterales.",
+    "Pérdidas profundas unilaterales.",
+    "Pérdidas leves a severas bilaterales.",
+    "Pérdidas de cualquier grado."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 14,
+   "q": "En el contexto de un colegio con Programa de Integración Escolar, donde una estudiante sorda de séptimo básico se comunica en lengua de señas y se implementa un curso de lengua de señas en la asignatura de Orientación, ¿cuál de las siguientes situaciones puede representar una barrera para el acceso a la información y comunicación de la estudiante?",
+   "opts": [
+    "La falta de conocimiento previo de lengua de señas por parte del curso.",
+    "La ausencia de un profesional formado en lengua de señas para conducir al curso.",
+    "El uso de un canal de YouTube para enseñar lengua de señas.",
+    "El contexto de la asignatura de orientación es inadecuado para la lengua de señas."
+   ],
+   "answer": "B",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 15,
+   "q": "“Es un dispositivo electrónico que procesa y amplifica el sonido. Sin importar el tamaño, el estilo o la marca, todos tienen los mismos componentes básicos”. ¿A qué concepto corresponde la definición anterior?",
+   "opts": [
+    "Aparato de implante coclear.",
+    "Sistemas FM.",
+    "Sistemas Roger®.",
+    "Audífono."
+   ],
+   "answer": "D",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 16,
+   "q": "Las señas de la Lengua de señas Chilena (LSCh) pueden ser analizadas en el nivel del significante, es decir, en parámetros formacionales que la constituyen. Si uno de ellos se cambia, la unidad significativa también cambia, por ejemplo, una palabra. Cuando se analiza la unidad distintiva mínima de significado, ¿qué tipo de análisis se está realizando?",
+   "opts": [
+    "Fonológico.",
+    "Semántico.",
+    "Morfosintáctico.",
+    "Pragmático."
+   ],
+   "answer": "A",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 18,
+   "q": "Según el Decreto N° 170/2010, ¿qué información debe entregar la evaluación diagnóstica en el área de la salud?",
+   "opts": [
+    "Tipo y grado del déficit y su evolución en el tiempo, funcionamiento del estudiante en cuanto a su capacidad física y posibilidad de participación, y factores contextuales.",
+    "Confirmación del diagnóstico emitidos por profesionales competentes.",
+    "Detalle de las condiciones médicas de la o el estudiante evaluado y lineamientos de acción para la intervención en el área educativa.",
+    "Valoración del déficit, descarte de patologías asociadas y sugerencias de acción en el ámbito académico y social."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 19,
+   "q": "El rol del coeducador sordo se comprende como un referente lingüístico, cultural y de identidad. Para cumplir este rol se requiere cumplir con los perfiles que tienen como base dos unidades de competencia. La primera relacionada con la trasmisión de la lengua y la segunda con el apoyo en el proceso de enseñanza aprendizaje. Con relación a este último, ¿cuál es el principal rol de la educadora diferencial en el aula para propiciar un ambiente de respeto entre el coeducador, las y los estudiantes sordos y el resto de los integrantes del curso?",
+   "opts": [
+    "Interpretar a lengua de señas las actividades.",
+    "Preparar material adaptado.",
+    "Incorporar estrategias visuales para la enseñanza.",
+    "Generar instancias de participación en el aula inclusiva."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 20,
+   "q": "Un estudiante de 8 años con hipoacusia neurosensorial bilateral severa y discapacidad intelectual leve estuvo matriculado en un centro de estimulación temprana durante cuatro años y fue dado de alta. Ahora, al ingresar a un colegio bilingüe, presenta dificultades de comunicación y bajo rendimiento académico. Considerando estos antecedentes, ¿cuál de las siguientes decisiones pedagógicas es la adecuada para favorecer su desarrollo lingüístico y académico?",
+   "opts": [
+    "Integrarlo en el curso que le corresponde por desfase curricular y trabajar paralelamente con fonoaudiólogo para desarrollar un lenguaje comprensible y volver a evaluar al término del primer semestre.",
+    "Integrarlo en el curso que le corresponde por desfase curricular y trabajar enfocando los esfuerzos en la discapacidad intelectual y en forma paralela, trabajar con profesionales de la salud en la estimulación auditivo verbal.",
+    "Integrarlo en el curso que le corresponde por edad y dejar el curricular de lado para trabajar la lengua de señas, promoviendo habilidades lingüísticas para su aprendizaje de la lengua materna de manera natural y evaluar al término del primer semestre.",
+    "Integrarlo en el curso que le corresponde por edad y comunicar a la familia que el colegio no cuenta con las herramientas necesarias para trabajar con estudiantes que presentan multidéficit y que, por lo tanto, debe ir a una escuela especial para tratar su discapacidad intelectual."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 21,
+   "q": "¿Cuál es el propósito del equipo de aula?",
+   "opts": [
+    "Equiparar los desempeños de la diversidad de estudiantes en el aula.",
+    "Apoyar la participación y progreso de los aprendizajes de todos los estudiantes.",
+    "Potenciar la participación y aprendizajes de los estudiantes con mayores dificultades.",
+    "Facilitar el acceso a la educación de los estudiantes con discapacidad."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 22,
+   "q": "El Formulario Único Síntesis De Revaluación-Discapacidad Auditiva es un instrumento que evalúa las condiciones para el aprendizaje. Dentro de este apartado, se debe determinar si hubo cambios en las habilidades perceptivo-visuales, vías y estilos de aprendizaje y, finalmente, en el nivel lector y de comprensión lectora. Una educadora diferencial que registra la información tiene un estudiante que fue implantado recientemente, usa audífonos en ambos oídos y maneja la lengua de señas a nivel básico, ¿en qué apartado debe registrar dichos cambios?",
+   "opts": [
+    "Habilidades perceptivo visuales.",
+    "Vía y estilo de aprendizaje.",
+    "Nivel lector.",
+    "Nivel de comprensión lectora."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 23,
+   "q": "El equipo del Programa de Integración Escolar (PIE) de un colegio, realiza el siguiente análisis: Los niños, niñas y jóvenes sordos se identifican con sus pares y con los adultos sordos, por lo tanto, tienen derecho a desarrollarse en una comunidad de pares y de construir su identidad en un proceso socio histórico continuo. Para potenciar el proceso, deciden contratar a un intérprete de lengua de señas (LSCh) y un educador sordo. ¿Cuál de las siguientes estrategias de trabajo colaborativo entre el intérprete de LSCh, el educador sordo y el equipo de aula contribuye de manera más efectiva al desarrollo de la identidad de los estudiantes sordos?",
+   "opts": [
+    "Organizar actividades extracurriculares en las que los estudiantes sordos interactúen con adultos sordos de la comunidad, mientras el intérprete de LSCh y el educador sordo facilitan la comunicación y el intercambio cultural.",
+    "Asignar al intérprete de LSCh la tarea de traducir los contenidos curriculares a LSCh para los estudiantes sordos, y al educador sordo la de enseñarles la historia y la cultura de la comunidad sorda en un taller aparte.",
+    "Incorporar al intérprete de LSCh en todas las clases para que los estudiantes sordos puedan acceder a la información, y al educador sordo en las reuniones de apoderados para que las familias puedan comunicarse con el equipo docente.",
+    "Fomentar la participación de los estudiantes sordos en actividades escolares junto a sus compañeros oyentes, brindando apoyo a través del intérprete de LSCh para la comunicación y el coeducador sordo para la mediación social."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 24,
+   "q": "En un quinto básico, la profesora decide trabajar estrategias diversificadas para favorecer la participación activa de todas y todos sus estudiantes. El objetivo elegido para esta tarea es: Evaluar los preconceptos y conocimientos previos de los estudiantes sobre diferentes formas de relieve, la ubicación relativa y absoluta, y las zonas naturales de Chile y sus principales rasgos. Considerando lo anterior, ¿cuál las siguientes estrategias considera las necesidades de apoyo del estudiante con discapacidad auditiva asociada a hipoacusia neurosensorial bilateral severa?",
+   "opts": [
+    "De manera grupal, construyen una maqueta con material reciclado delimitando las diferentes formas de relieve, integrando flora y fauna, recursos naturales, atractivos turísticos, economía y riesgos naturales.",
+    "En pareja trabajan en un papelógrafo, pegan fotos familiares de viajes a zonas de Chile, de sus sueños o anhelos, explicando a qué zona natural pertenecen, forma de relieve, clima, atractivos turísticos, economía y riesgos naturales.",
+    "De forma individual, realizan una disertación explicando las diferentes formas de relieve, integrando flora y fauna, recursos naturales, atractivos turísticos, economía y riesgos naturales. Luego, reparten tres preguntas al azar para favorecer la participación.",
+    "De forma individual, realizan una prueba sumativa utilizando el computador en la cual se solicita dibujar las diferentes formas de relieve, integrando flora y fauna, recursos naturales, atractivos turísticos, economía y riesgos naturales."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 25,
+   "q": "En un colegio que busca promover la inclusión de estudiantes con Discapacidad Auditiva, se está elaborando el Plan de Convivencia Escolar y el Plan de Formación Ciudadana. El equipo PIE reconoce la importancia de que estos estudiantes y sus familias participen activamente en este proceso. ¿Cuál de las siguientes estrategias promueve la participación, presencia y aprendizaje en un ambiente escolar inclusivo en la elaboración de estos planes?",
+   "opts": [
+    "Entregar a las familias de los estudiantes con Discapacidad Auditiva una versión resumida de los planes en formato escrito, adaptada con imágenes llamativas y en un lenguaje simple.",
+    "Organizar una jornada informativa sobre planes de convivencia escolar y formación ciudadana, con la presencia de un intérprete y un espacio para que familias de estudiantes con Discapacidad Auditiva puedan expresar sus opiniones y sugerencias.",
+    "Incorporar en los planes, objetivos específicos que promuevan la inclusión de estudiantes con Discapacidad Auditiva, como, por ejemplo, la realización de un taller de Lengua de Señas Chilena para toda la comunidad educativa.",
+    "Crear un comité de convivencia escolar que incluya a un representante de las familias de los estudiantes con Discapacidad Auditiva, para que sus necesidades e inquietudes sean consideradas en la toma de decisiones."
+   ],
+   "answer": "B",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 26,
+   "q": "Estudios desarrollados en diversas lenguas muestran que los padres hacen naturalmente ajustes en su comunicación con bebés y niños pequeños. En el caso de las familias con hijos sordos, se ha observado que el habla en señas dirigida a los niños (child-directed signing) se caracteriza por realizar señas más largas, hablar dentro del campo visual del niño, más cerca de él o incluso realizando las señas en el propio cuerpo del niño. Al comienzo se utilizan enunciados más cortos, simples, con mucha repetición y variación en el vocabulario y en el orden de las palabras cuando el niño no entiende. Considerando la teoría de las funciones del lenguaje de Halliday, ¿cuál de las siguientes estrategias es más efectiva para desarrollar la función heurística del lenguaje en un niño sordo de Fase I (10-18 meses)?",
+   "opts": [
+    "Formular preguntas al niño utilizando señas, como “¿qué es esto?“ o “¿dónde está?”, acompañando las señas con gestos que indiquen búsqueda e indagación.",
+    "Nombrar objetos y acciones del entorno inmediato del niño utilizando señas claras y repetitivas, acompañadas de expresiones faciales que indiquen interés y sorpresa.",
+    "Utilizar señas para establecer rutinas predecibles en la interacción con el niño, como saludarlo y despedirse, darle de comer o jugar con él.",
+    "Mostrar al niño imágenes de diferentes objetos y animales, y animarlo a imitar las señas correspondientes, incluso si no las realiza de forma precisa."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 27,
+   "q": "Un estudiante con hipoacusia neurosensorial profunda fue implantado a los 5 años y está en proceso de oralización. La educadora diferencial informa que él intenta ocultar que no entiende la oralidad y se destaca en el manejo de la lengua de señas. La madre del estudiante solicita no enseñar la lengua de señas y enfocar los esfuerzos en ampliar el vocabulario. Considerando la necesidad de apoyar la dimensión semántica del lenguaje y la situación particular de este estudiante, ¿cuál de las siguientes estrategias es más adecuada?",
+   "opts": [
+    "Repetir constantemente las palabras nuevas al estudiante, utilizando un lenguaje oral claro y pausado, para que pueda memorizarlas y asociarlas a su significado.",
+    "Incentivar al estudiante a participar en juegos de roles y dramatizaciones que le permitan utilizar palabras nuevas en contextos significativos y con apoyo visual del coeducador sordo.",
+    "Crear un ambiente de aprendizaje visualmente rico, utilizando imágenes, objetos y videos para representar conceptos y vocabulario, y así facilitar la comprensión del estudiante.",
+    "Elaborar un programa de entrenamiento auditivo que se centre en la discriminación de sonidos del habla, para mejorar la percepción auditiva del estudiante y facilitar su proceso de oralización."
+   ],
+   "answer": "C",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 28,
+   "q": "En una investigación realizada en Argentina por Russel y Lapenda (2012) se desarrolló un programa de trabajo para enseñar español como segunda lengua a estudiantes sordos y oyentes inmigrantes. Ambos grupos no alcanzaban los resultados obtenidos por los estudiantes oyentes argentinos. Considerando los resultados de esta investigación y la necesidad de potenciar las habilidades psicolingüísticas de los estudiantes sordos, ¿cuál de las siguientes estrategias es efectiva para desarrollar la habilidad de categorización verbal en español?",
+   "opts": [
+    "Incorporar ejercicios de escritura creativa en los que los estudiantes puedan utilizar un vocabulario variado en español, con el apoyo de un diccionario bilingüe español-LSCh.",
+    "Promover la lectura de textos adaptados en español, con imágenes y un lenguaje claro, para que los estudiantes puedan familiarizarse con el vocabulario y las estructuras gramaticales.",
+    "Utilizar juegos de mesa que impliquen la clasificación de objetos o imágenes en categorías semánticas, con la participación del coeducador sordo para modelar el lenguaje en español.",
+    "Implementar un programa de entrenamiento auditivo que se centre en la discriminación de sonidos del habla, para mejorar la percepción auditiva de los estudiantes y facilitar la comprensión del español oral."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 29,
+   "q": "Según el decreto N° 170/2010, ¿cada cuánto tiempo deben ser evaluados las y los estudiantes con Necesidades Educativas Especiales de carácter permanente?",
+   "opts": [
+    "Anualmente.",
+    "Cada vez que el profesional lo determine.",
+    "Una vez por semestre.",
+    "Cada dos años."
+   ],
+   "answer": "D",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 31,
+   "q": "En el marco del Decreto Supremo N° 170/09, ¿cuál es el propósito de la Evaluación Diagnóstica Integral?",
+   "opts": [
+    "Identificar el nivel de aprendizaje del estudiante en Lenguaje, Matemática y Ciencias, para orientar la planificación de la enseñanza, entregando los distintos apoyos que necesita.",
+    "Identificar conductas disruptivas del estudiante para determinar si existen dificultades socioemocionales que interfieran con la dinámica familiar.",
+    "Identificar las necesidades de ayudas técnicas que requiere un estudiante en el contexto familiar.",
+    "Identificar el tipo y grado del déficit para determinar los apoyos que requiere un estudiante en el contexto escolar."
+   ],
+   "answer": "D",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 32,
+   "q": "¿Por qué es esencial la percepción visual para la comunicación en el ámbito del aprendizaje en las personas con discapacidad auditiva?",
+   "opts": [
+    "Porque establece reglas asociadas a la disposición del profesorado frente a los estudiantes sordos, para conocer modos diferentes de comunicación e implementar cambios en las estrategias pedagógicas y en el trabajo colaborativo.",
+    "Porque compensa la comprensión de la información mediante gestos, movimientos, expresiones y posición corporal, elementos que permiten dar matices a los mensajes.",
+    "Porque predispone a una respuesta educativa pertinente y de calidad para la totalidad de estudiantes, la que implica crear condiciones para responder a las características de cada uno de ellos.",
+    "Porque permite crear las condiciones para el desarrollo de la lengua de señas, otro de los componentes de la comunicación para las personas con discapacidad auditiva."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 34,
+   "q": "En un cuarto básico de una escuela con Programa de Integración Escolar, ingresa un estudiante con Necesidades Educativas Especiales Transitorias. En la asignatura de Matemática se le dificulta resolver operaciones aritméticas como la adición con reserva, sin embargo, logra resolver operaciones de adición y sustracción sin reserva, y logra multiplicar con un dígito en el segundo factor. La profesora planificó llevar a cabo, como actividad semanal para sus estudiantes, la interrogación sobre adición y sustracción (con y sin reserva) y tablas de multiplicar. Atendiendo a la situación descrita, ¿qué estrategia es adecuada para apoyar al estudiante con herramientas que le permitan un buen desempeño en su evaluación?",
+   "opts": [
+    "Resolver las adiciones y sustracciones con apoyo de la educadora, cuando sean con reserva, y las multiplicaciones que no sean las del 2 o del 5, que las represente de manera pictórica.",
+    "Permitir que el estudiante cuente con las tablas de multiplicar al momento de resolver los ejercicios y con apoyo de la docente al momento de resolver las adiciones y sustracciones.",
+    "Solicitar a la educadora diferencial que le ayude a resolver las adiciones y sustracciones en que presenta mayores dificultades y hacer lo mismo con la multiplicación.",
+    "Realizar los ejercicios de adición y sustracción con y sin reserva y multiplicaciones con apoyo de material concreto y otorgando tiempo adicional para que pueda realizar los ejercicios."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 35,
+   "q": "En la asignatura de Ciencias para la Ciudadanía de un tercero medio, compuesto por 25 estudiantes, de los cuales 5 son sordos, se trabaja el siguiente objetivo de aprendizaje: Modelar los efectos del cambio climático en diversos ecosistemas y sus componentes biológicos, químicos y físicos, y evaluar posibles soluciones para su mitigación. Los indicadores de logro que se trabajan son los siguientes: • Describen el cambio climático sobre la base de evidencias y modelos, relacionando posibles causas y consecuencias. • Explican los efectos del cambio climático en la naturaleza y en la sociedad. • Analizan críticamente soluciones de mitigación frente al cambio climático, considerando implicancias sociales, económicas, éticas y ambientales. ¿Cuál de las siguientes estrategias diversificadas propuestas para abordar el objetivo es coherente con el enfoque inclusivo para la educación?",
+   "opts": [
+    "Priorizar que la sala de clases se encuentre lo más despejada posible, sin obstáculos visuales y bien iluminada, evitando efectos de contraluz que oscurezcan el rostro del profesor, el intérprete y la visión de los estudiantes sordos.",
+    "Escribir en la pizarra y en tarjetas de colores las palabras nuevas y fundamentales, en formato para deletreo, por ejemplo: glaciares. Estas tarjetas se entregarán a todos los estudiantes del curso, quienes podrán pegarlas en sus cuadernos de ciencias.",
+    "Elaborar un papelógrafo en donde pegarán fotografías, apoyándose de material fungible para su creación, organizando la información en base a las fotografías, identificando las variables y las posibles soluciones al Cambio Climático, ubicándolas mediante post it.",
+    "Utilizar recursos visuales para el aprendizaje como fotografías e imágenes, una presentación de Microsoft PowerPoint® y un video con subtítulos e intérprete de señas."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 36,
+   "q": "Un estudiante de tercero básico con hipoacusia leve que asiste a un colegio con Programa de Integración Escolar, trabaja junto a su profesora el proceso lecto-escritor apoyado de la adaptación del método global “palabra más palabra”. Se encuentra ya en la tercera etapa de este método y a su profesora le corresponde abordar el objetivo “usar el diccionario para comprender el significado de las palabras”. ¿Qué estrategia sería pertinente para comenzar a abordar este objetivo?",
+   "opts": [
+    "Mostrar un video tutorial en el que se modele la forma de uso del diccionario.",
+    "Solicitar a la educadora diferencial que apoye al estudiante en la búsqueda de palabras en el diccionario.",
+    "Modelar el uso del diccionario a través de la búsqueda de algunos conceptos.",
+    "Presentar un diccionario personal con palabras muy conocidas por el estudiante."
+   ],
+   "answer": "D",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 37,
+   "q": "Las estrategias específicas y diversificadas, consideradas en conjunto como estrategias didácticas, permiten el enriquecimiento, el desarrollo y la evaluación del currículo. ¿Cuál de las siguientes razones fundamenta la aseveración anterior?",
+   "opts": [
+    "Facilita la caracterización del desarrollo curricular, que se concreta desde la planeación didáctica, en el desarrollo de la clase, así como en el proceso de evaluación del aprendizaje.",
+    "Facilita que los docentes se ocupen de todos los estudiantes, generen ambientes de aprendizaje enriquecedores y diversifiquen la enseñanza, prestando especial atención a quienes requieren apoyos para participar y aprender en igualdad de condiciones.",
+    "Facilita la orientación de acciones pedagógicas que colaboran en la eliminación de prácticas de exclusión, rezago escolar, reprobación, entre otras, que constituyen barreras para el aprendizaje y la participación.",
+    "Facilita la obtención del compromiso compartido entre los profesionales de educación especial y los profesionales de las escuelas de Educación Básica para generar las condiciones y concretar las experiencias de aprendizaje."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 38,
+   "q": "Los padres de una estudiante de 6 años indican que su hija no presenta mayores dificultades de adaptación, por lo que fue promovida a primero básico. La educadora de párvulos informa que la estudiante sigue instrucciones solo si se le entregan de manera personalizada. Su mirada se centra en la boca de las personas que le hablan y responde constantemente de manera afirmativa. Por tanto, se solicita a la educadora diferencial que la evalúe. ¿Qué aspectos debe evaluar antes de remitir a la estudiante a evaluación fonoaudiológica?",
+   "opts": [
+    "Entrevista familiar y anamnesis.",
+    "Antecedentes académicos.",
+    "Antecedentes genéticos.",
+    "Pruebas auditivas, de discriminación de palabras y conducción aérea y ósea."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 39,
+   "q": "El sistema educativo chileno debe propender a que todos los estudiantes alcancen los objetivos generales que estipula la Ley General de Educación, independiente de sus condiciones y circunstancias, otorgando una educación de calidad. De acuerdo con el Decreto Exento N° 83/15, ¿cuál de las siguientes opciones describe el aporte de este decreto al desarrollo de la Educación Especial en Chile?",
+   "opts": [
+    "Establece el derecho a la educación inclusiva para todos los estudiantes, promoviendo la participación y el aprendizaje sin discriminación por motivos de discapacidad.",
+    "Define las Necesidades Educativas Especiales (NEE) y los criterios para su evaluación diagnóstica integral, estableciendo la modalidad de educación especial.",
+    "Promueve la diversificación de la enseñanza y la flexibilización curricular como estrategias para responder a las necesidades de aprendizaje de todos los estudiantes, incluyendo a aquellos con NEE.",
+    "Crea el Programa de Integración Escolar (PIE) como una estrategia para apoyar a los estudiantes con NEE en las escuelas regulares, proporcionando recursos y profesionales especializados."
+   ],
+   "answer": "C",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 40,
+   "q": "Para desarrollar una lengua es necesario que ella sea totalmente accesible, y esta condición la cumple completamente la lengua de señas para los niños sordos, por lo tanto, para favorecer el desarrollo del lenguaje, el niño o niña sorda debería estar expuesto a buenos modelos lingüísticos en lengua de señas tan pronto se detecta la sordera (Svartholm, 2008). Según la afirmación presentada, ¿qué opción propone actividades enmarcadas en la función instrumental propuesta?",
+   "opts": [
+    "Los padres, hermanos y el entorno trabajan en la tarea de la oralización para satisfacer las necesidades de la niña o niño sordo.",
+    "Los padres, hermanos y el entorno trabajan en conjunto con profesionales sordos para brindar su lengua materna y así satisfacer las necesidades de la niña o niño sordo.",
+    "Los padres, hermanos y el entorno utilizan el lenguaje manifestando la individualidad (“yo“, “mío”), con el fin de exponer y afirmar la propia personalidad frente a los demás.",
+    "Los padres, hermanos y el entorno utilizan el lenguaje como instrumento para investigar la realidad y aprender sobre las cosas, interrogando “¿por qué?”."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 41,
+   "q": "La siguiente descripción, ¿a qué tipo de prueba corresponde? “Es un método que permite realizar un diagnóstico de la pérdida auditiva que tiene la persona; es una prueba subjetiva, ya que se necesita de la colaboración de la persona para los resultados”.",
+   "opts": [
+    "Impedanciometría.",
+    "Otoemisiones acústicas (OEA).",
+    "Audiometría tonal.",
+    "Potencial evocado auditivo de tronco (PEAT)."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 42,
+   "q": "Una profesora de asignatura se encuentra trabajando el siguiente objetivo: Profundizar la comprensión de las narraciones leídas: extrayendo información explícita e implícita, determinando las consecuencias de hechos o acciones, describiendo y comparando a los personajes. En su clase hay una estudiante con hipoacusia que tiene dificultades para consolidar el proceso lector, pues omite o sustituye palabras, y no logra extraer información implícita del texto. ¿Qué acción debiese implementar la profesora para dar cumplimiento al objetivo de la clase con su estudiante?",
+   "opts": [
+    "Realizar una adecuación de acceso en que se pueda sentar adelante con un compañero tutor.",
+    "Preparar una presentación con animaciones, deslizógrafos de lectura y videos explicativos.",
+    "Implementar evaluaciones constantes que se ajusten a la adecuación curricular.",
+    "Aplicar estrategias de pre-enseñanza de la lengua de señas, comenzando de manera explícita y luego de manera implícita."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 43,
+   "q": "Una estudiante con discapacidad auditiva tiene 5 años y comienza a asistir a una escuela especial. Luego de la evaluación diagnóstica integral, la profesora considera necesario comenzar a trabajar con la adaptación del método global propuesta por el Ministerio de Educación “Palabra más palabra”. Comenzará con la primera etapa de este método, la que se centra en el desarrollo perceptivo-discriminativo y el objetivo de una de sus actividades es “identificar objetos o dibujos entre varios elementos, de acuerdo con una determinada característica”. ¿Qué actividad sería pertinente para comenzar a trabajar con este objetivo?",
+   "opts": [
+    "Usar de láminas con objetos de su interés, en los que la estudiante deba ir identificando los que sean nombrados por la profesora.",
+    "Presentar un video en el que la estudiante deba señalar y mencionar el nombre de los elementos conocidos.",
+    "Utilizar objetos conocidos y comúnmente utilizados por la estudiante, los que serán indicados por la profesora asignando una seña.",
+    "Mostrar fotografías de objetos de uso común de su familia, donde la estudiante deba señalar aquellos que la profesora va mencionando."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 44,
+   "q": "De acuerdo con la afirmación de Bautista, la aceptación del niño sigue siendo el mejor camino para favorecer relaciones más adecuadas entre padres e hijos lo que, seguramente, abre una vía para un desarrollo que sea el más normalizado posible para los niños sordos. Finalmente, están los padres que aceptan el hecho de la deficiencia auditiva y buscan adaptar sus pautas educativas e interactivas a las características del niño sordo para favorecer su comunicación y su autonomía (Marchesi, 1990a, p. 242). De acuerdo a este extracto, ¿cuál sería la importancia de la familia en la elaboración de un plan de apoyo individual?",
+   "opts": [
+    "Es fundamental, aunque hoy en día ya no se puede lidiar con este vínculo, por lo cual es responsabilidad de la escuela desarrollar el plan a través del Programa de Integración Escolar, prescindiendo del nexo familiar.",
+    "Cumple un rol secundario, puesto que su responsabilidad se ajusta a apoyar en la entrega del plan individual y participar de las entrevistas solicitadas desde el establecimiento de manera periódica.",
+    "Es fundamental el apoyo de la familia, porque es ella la que debe adaptarse a la condición del estudiante; es importante que los padres de un niño sordo puedan aprender la lengua del estudiante de tal forma que sea efectiva la comunicación.",
+    "No cumple un rol relevante, ya que es el Programa de Integración Escolar el que debe cumplir con el objetivo de mejorar los procesos educativos para los estudiantes, a modo de asegurar su aprendizaje y participación en contextos escolares inclusivos."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 45,
+   "q": "En la clase de Ciencias Naturales de un segundo básico, la profesora trabaja con el objetivo: Identificar la ubicación y explicar la función de algunas partes del cuerpo que son fundamentales para vivir: corazón, pulmones, estómago, esqueleto y músculos. La profesora explica de manera oral la ubicación y la función de las partes del cuerpo y luego organiza las oraciones usando señas con gramática en español para explicar el contenido. Evalúa de manera oral a cada estudiante, considerando que cuenta con un niño sordo en la clase. Complementariamente, la educadora diferencial entrega una secuencia con las partes del cuerpo destacadas en color, luego presenta un video explicativo, y finalmente solicita que los estudiantes modelen con plastilina las partes del cuerpo. A su juicio, ¿qué error didáctico comete la profesora durante la clase?",
+   "opts": [
+    "Organizar las oraciones usando señas con gramática en español para explicar el contenido y evaluar de manera oral.",
+    "Observar un video explicativo de las partes del cuerpo su ubicación y función.",
+    "Entregar al final una secuencia de la clase guiada al estudiante con cada parte importante del cuerpo.",
+    "Desplazar la modelación de las partes del cuerpo en plastilina."
+   ],
+   "answer": "A",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 46,
+   "q": "La lengua de señas está formada por cuatro listas de fonemas diferentes que corresponden a sus parámetros, CM, L, M y O. Cada uno de ellos comprende, a su vez, un conjunto de unidades cuya función en el sistema es la de distinguir significados. Tomando en cuenta esta información, ¿qué método de lectura inicial debería usarse para enseñar a un estudiante sordo profundo?",
+   "opts": [
+    "Lectura labio facial complementada con comunicación total.",
+    "Pantomima, habla, lectura y escritura complementada con comunicación total.",
+    "Modalidad simultánea de señas, oral-auditiva y visual-gestual.",
+    "Modalidad escrita complementada con las configuraciones manuales."
+   ],
+   "answer": "D",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 47,
+   "q": "Una profesora diferencial impartirá una clase de apresto a la lectoescritura para un primer año básico. En el curso hay seis estudiantes sordos implantados. El objetivo de la clase es “leer y comprender textos no literarios escritos con oraciones simples, formulando y registrando una opinión en su cuaderno de manera independiente” sin embargo, la profesora ha modificado la actividad y decide usar la tecnología durante toda la clase. En el inicio realiza una actividad de apresto a la escritura, luego desarrolla una actividad de cuenta cuentos y finaliza con preguntas abiertas para que todas y todos respondan. Según su criterio, ¿qué recurso didáctico es útil para propiciar el cumplimiento del objetivo de la clase?",
+   "opts": [
+    "Mazapán en señas.",
+    "Lengua de señas en el aula.",
+    "Aprendiendo a leer con Bartolo.",
+    "Diccionario de la Lengua de Señas Chilena (LSCh)."
+   ],
+   "answer": "C",
+   "area": "Lengua de Señas Chilena"
+  },
+  {
+   "n": 48,
+   "q": "¿Cuál es el aporte del Decreto N° 83/2015 a la gestión curricular?",
+   "opts": [
+    "Propone criterios y orientaciones para la diversificación de la enseñanza.",
+    "Establece normas y orientaciones para el diagnóstico de las diferentes necesidades educativas especiales.",
+    "Entrega normas técnico-pedagógicas para atender a estudiantes con NEE asociadas a discapacidad.",
+    "Determina los procedimientos y requisitos para el desarrollo de Programas de Integración Escolar."
+   ],
+   "answer": "A",
+   "area": "Enfoque inclusivo y normativa"
+  },
+  {
+   "n": 49,
+   "q": "¿Cuáles son los criterios que se deben contemplar al momento de hacer una adecuación curricular de acceso?",
+   "opts": [
+    "Presentación de la información, la forma de la respuesta, entorno y condiciones en que se desarrolla la tarea o la actividad, organización del tiempo, espacio y horario.",
+    "Graduación del nivel de complejidad, temporalización, eliminación de objetivos y contenidos, enriquecimiento y priorización.",
+    "Trabajo en equipo, compromiso, retroalimentación, comunicación y motivación.",
+    "Forma de la respuesta, entorno y condiciones en que se desarrolla la tarea o la actividad, graduación del nivel de complejidad, temporalización."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 51,
+   "q": "Dentro de un plan de trabajo llevado a cabo en un séptimo básico con Programa de Integración Escolar, se realizó un taller con el objetivo de sensibilizar a los apoderados respecto a las características de la discapacidad y las dificultades auditivas. La sesión incluyó la presentación del compromiso de la escuela con la integración, el aliento a la expresión de opiniones y preocupaciones, y actividades grupales de reflexión sobre la naturaleza de la discapacidad, las barreras del entorno y el valor de la lengua de señas. Las conclusiones destacaron la importancia de superar las barreras ambientales, el valor de la lengua de señas y la necesidad de compromiso por parte de toda la comunidad educativa. Con base en este plan de trabajo y sus conclusiones, ¿cuál de las siguientes acciones refleja el enfoque recomendado para trabajar con las familias de estudiantes con necesidades educativas especiales asociada a una discapacidad auditiva?",
+   "opts": [
+    "Fomentar el gusto por el juego, la música y el baile, expresar fácilmente sus emociones, sus alegrías y tristezas.",
+    "La entrega de herramientas pedagógicas y comunicacionales, el desarrollo de un vínculo, la entrega de información.",
+    "Entregar orientaciones para que las y los estudiantes se sientan seguros y protegidos, creando vínculos afectivos que les proporcionen contacto físico, cariño, ternura, sentirse queridos, poder relacionarse y jugar con otros niños y niñas de su edad.",
+    "Entregar orientaciones para que las y los estudiantes puedan anticiparse a los cambios del entorno, empleando un calendario donde se indiquen las situaciones próximas a suceder con el apoyo de información visual, dibujos, fotos y otros símbolos gráficos."
+   ],
+   "answer": "B",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 52,
+   "q": "En una escuela con Programa de Integración Escolar, la educadora diferencial confecciona un plan de trabajo para una estudiante con hipoacusia bilateral derecha, que necesita estrategias específicas relativas al trabajo con la familia. El objetivo es establecer estrategias que permitan el desarrollo socio-familiar con la estudiante con hipoacusia. Contenidos Estrategias Actividades Recursos Tiempo Evaluación 1. Acciones educativas 1.1 Ámbito formación per- sonal y social (autonomía, identidad) 1.2 Ámbito de comunicación (uso de código comunicativo - curricular aula) 1.3 Ámbito relación con el medio social y cultural Apoyo visual Repetición Cierre auditivo Modelado y expansión Cada proyecto se desarrolla en 3 meses Autoevaluación Coevaluación Heteroevaluación Proyecto “Quién soy“ Proyecto ”Dibujo, escribo, leo e interpreto“ Proyecto “Mi Familia, mi escuela y mi ciudad” Audífonos Aplicaciones informáticas Material audiovisual Computadora Gráfico, fichas, lotas Papel, lápices, colores, marcadores, etc. 2.1.1 Recopilación de información 2.2.1 Cambio de roles 2.3.1 Listado de tareas del hogar, costumbres, normas 2. Orientaciones familiares 2.1 Información sobre la discapacidad 2.2 Desarrollo de estrategias de comunicación (LSB, gestual, signas y otros) 2.3 Apoyo del entorno familiar para el desarrollo de autono- mía y habilidades sociales Libros (biblioteca) Proyectora Computadora Papelógrafos Fichas, gráficos, etc. Hojas, bolígrafos, marcadores, pegamento etc. El primer taller se desarrollará en los dos primeros meses del año. El segundo taller se realizará todo el año en 4 módulos. El tercer taller se desa- rrollará el 3er y 4to mes del año. Autoevaluación Coevaluación 2.1.2 Talleres informativos e intercambio de información recopilada 2.2.2 Talleres de comunica- ción uso de LSB y otros que permitan una comunicación no verbal 2.3.2 Taller sobre habilida- des sociales y autonomía de las y los niños sujetos a su contexto social De acuerdo con el plan observado, ¿qué estrategias concretas es factible de sugerir a los padres?",
+   "opts": [
+    "Propiciar una comunicación cotidiana y profunda de acuerdo con la etapa común de desarrollo y las características comunicativas naturales del estudiante, así como promover instancias de interacción con pares oyentes y sordos, dentro y fuera de la escuela.",
+    "Proponer la participación en el proceso de evaluación diagnóstica integral, entregarles apoyos especializados, realizar un trabajo colaborativo y articulado con otros profesionales y docentes del curso y promover la participación de su hija en actividades de la comunidad sorda.",
+    "Plantear la consideración de la estudiante como protagonista de su aprendizaje, promoviendo la autonomía frente a sus tareas escolares, de acuerdo con su etapa de desarrollo, así como buscar espacios de contacto con personas sordas.",
+    "Solicitarles la incorporación al Plan de Mejoramiento Educativo de mejoras en torno a integrar en la escuela ambas lenguas y culturas e introducir en las planificaciones anuales, semestrales o mensuales de las diferentes asignaturas contenidos alusivos a la comunidad sorda, su lengua y su historia."
+   ],
+   "answer": "A",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 53,
+   "q": "En la clase de Historia de un tercero básico, en la que hay dos estudiantes con hipoacusia, la profesora trabaja con el siguiente Objetivo de Aprendizaje: Investigar y comunicar sus resultados sobre algunas instituciones públicas y privadas (como Junaeb, Sernac, SII, Banco Estado, Hogar de Cristo y fundaciones, entre otras), identificando el servicio que prestan en la comunidad y los diferentes trabajos que realizan las personas que se desempeñan en ellas. ¿Cómo puede evaluar la profesora el Objetivo de Aprendizaje anterior, de modo que a los dos estudiantes que presentan hipoacusia y el resto de los compañeros les parezca significativa?",
+   "opts": [
+    "Planificando que realicen el trabajo de investigación colaborativamente entre los dos estudiantes que presentan hipoacusia.",
+    "Planificando que los dos estudiantes realicen el trabajo de investigación con compañeros escogidos al azar, con apoyo de la educadora diferencial.",
+    "Planificando que los dos estudiantes se agrupen con otros compañeros, de tal forma que puedan investigar también sobre algunas fundaciones donde haya personas sordas.",
+    "Planificando que observen un video acompañado por sus padres, para que puedan desarrollar el trabajo de investigación."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 54,
+   "q": "Una estudiante de 6 años cursa primero básico. Su diagnóstico es discapacidad auditiva (hipoacusia neurosensorial unilateral izquierda) y una de sus principales dificultades es el seguir instrucciones orales, ya que presenta errores recurrentes en la ejecución de las actividades. Además, es una niña muy tímida que habitualmente participa poco en clases. En la asignatura de lenguaje la profesora está trabajando el siguiente Objetivo de Aprendizaje: demostrar comprensión de narraciones que aborden temas que les sean familiares: respondiendo preguntas simples, oralmente o por escrito, sobre los textos (qué, quién, dónde, cuándo, por qué). De acuerdo con el contexto anterior, ¿qué estrategia debiera utilizar la profesora para que la estudiante pueda superar sus dificultades al trabajar el objetivo mencionado?",
+   "opts": [
+    "Apoyarla por medio de un compañero tutor para que la apoye y oriente en la ejecución de las actividades de la clase.",
+    "Leerle el texto y realizar un dibujo en relación con la lectura, donde pueda responder a las interrogantes qué, quién, dónde, cuándo, por qué.",
+    "Apoyarla con la asistente de aula para favorecer el óptimo aprendizaje, propiciando que la niña pueda desarrollar las actividades sobre los textos entregados.",
+    "Crearle una estructura temporal (qué, cómo, cuándo) con material concreto que sitúe a la estudiante para que pueda responder las preguntas."
+   ],
+   "answer": "D",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 55,
+   "q": "La familia de un estudiante con hipoacusia acaba de enterarse del diagnóstico de su hijo. El colegio, por su parte, nunca había tenido un estudiante con Discapacidad Auditiva, por lo que no saben cómo trabajar con la familia. Desde la perspectiva del educador diferencial, ¿qué estrategias es apropiado sugerir para trabajar con la familia de este estudiante con discapacidad auditiva?",
+   "opts": [
+    "Intencionar instancias donde el estudiante permanezca solo en casa por períodos cortos de tiempo y solicitar apoyo a un adulto de confianza en casos de emergencia.",
+    "Hablar de frente, modular bien, apoyarse con gestos, prestar especial atención a la comunicación que establece el estudiante y promover la interacción con ellos y ellas.",
+    "Incorporar actividades recreativas gratificantes, para que todos los miembros de la familia participen en igualdad de condiciones y pierdan el miedo a fracasar o a ser rechazados.",
+    "Generar vínculos con otros niños, de tal manera de enseñarles a mantener esas nuevas relaciones de amistad."
+   ],
+   "answer": "B",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 56,
+   "q": "Lea la siguiente afirmación: “La evaluación diagnóstica debe ser multidisciplinaria y considerar la detección, la derivación y la evaluación diagnóstica integral.” En relación con la detección y la derivación de las y los alumnos sordos, ¿qué procedimientos debe cumplir el establecimiento educacional?",
+   "opts": [
+    "Anamnesis, examen de salud, revisión de la historia médica del o la estudiante, antecedentes escolares y evaluación pedagógica, evaluación del desarrollo del lenguaje, dominio de la lengua de señas, evaluación psicopedagógica.",
+    "Anamnesis, examen de salud, evaluación del desarrollo del lenguaje, identificar el manejo auditivo que el estudiante posee, la postura que adopta al escuchar, si fija la mirada en los labios del interlocutor, si mantiene control visual del entorno, si reacciona a sonidos de diferentes intensidades y cómo es su respuesta frente a ellos.",
+    "Anamnesis, observación directa del comportamiento, evaluación pedagógica, revisión de antecedentes escolares, entrevista a la familia, revisión de evaluaciones previas, elaboración de informe de derivación al especialista.",
+    "Anamnesis, certificado de nacimiento, autorización de la familia, examen de salud y revisión de la historia médica del o la estudiante, en el cual se determine el grado de pérdida auditiva, uso y estado de implementación auditiva."
+   ],
+   "answer": "C",
+   "area": "Familia y comunidad sorda"
+  },
+  {
+   "n": 57,
+   "q": "¿Cuáles son los dos enfoques desde los que se ha desarrollado la educación para sordos?",
+   "opts": [
+    "Integrador y normalizador.",
+    "Biomédico y socioeducativo.",
+    "Médico y socio antropológico.",
+    "Médico y socio ecológico."
+   ],
+   "answer": "C",
+   "area": "Estrategias pedagógicas"
+  },
+  {
+   "n": 58,
+   "q": "“Se fundamenta en una recuperación de la persona sorda, siendo esta denominada deficiente auditivo”. Según la descripción anterior, ¿a qué definición corresponde este enfoque?",
+   "opts": [
+    "Enfoque oralista.",
+    "Enfoque de la comunicación total.",
+    "Enfoque bimodal.",
+    "Enfoque auditivo verbal."
+   ],
+   "answer": "A",
+   "area": "Desarrollo auditivo y comunicación"
+  },
+  {
+   "n": 59,
+   "q": "Una profesora de Educación Diferencial está trabajando con un estudiante que asiste a una escuela de lenguaje en el Nivel medio mayor, cuyo diagnóstico es hipoacusia neurosensorial unilateral derecha. Considerando sus características, debe elaborar un plan de intervención centrado en el nivel morfosintáctico para poder trabajar de manera complementaria a la fonoaudióloga del establecimiento. ¿Qué estrategia puede implementar para ayudar al estudiante?",
+   "opts": [
+    "Estructurar oraciones complejas usando los verbos de forma irregular.",
+    "Estructurar oraciones simples incorporando los artículos definidos.",
+    "Responder a preguntas de un texto considerando los encabezados: ¿cuáles?, ¿por qué? y ¿cómo?",
+    "Jugar al “Simón dice…”, obedeciendo instrucciones complejas con tres o más órdenes."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  }
+ ]
+}
