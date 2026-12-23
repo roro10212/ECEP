@@ -1,0 +1,499 @@
+{
+ "año": 2018,
+ "cuadernillo": "81.ED-DEFVIS(18).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 B 2 C 3 A 4 B 5 B 6 A 7 C 8 B 9 A 10 C 11 A 12 B 13 D 14 C 15 D 16 C 17 A 18 B 19 B 20 B 21 D 22 D 23 B 24 C 25 A 26 B 27 C 28 B 29 A 30 C 31 C 32 D 33 A 34 B 35 C 36 C 37 D 38 B 39 C 40 A 41 D 42 D 43 B 44 D 45 D 46 A 47 D 48 B 49 C 50 C 51 A 52 A 53 B 54 C 55 D 56 A 57 B 58 D",
+ "preguntas": [
+  {
+   "n": 3,
+   "q": "Lea la siguiente situación: Camila cursaba 5° Básico cuando se le diagnosticó un tumor en la región del quiasma óptico, lo que le ha provocado una baja visión progresiva. Hoy cursa 3° Medio. Se le han presentado episodios de oscuridad, evidenciándose gran desmotivación, por lo que se retiró de todas las actividades extraprogramáticas en las que participaba. Ante el anuncio de que comenzará la semana de aniversario del establecimiento y las actividades de alianzas, la estudiante le solicita a su familia ausentarse durante toda esa semana al colegio. La profesora diferencial del establecimiento desea motivar a Camila a participar de las actividades del aniversario. Considerando el contexto anterior, ¿en qué aspecto debería focalizar el trabajo la docente especialista para favorecer la inclusión de Camila?",
+   "opts": [
+    "Emocional.",
+    "Adaptación.",
+    "Cognitivo.",
+    "Médico."
+   ],
+   "answer": "A",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 4,
+   "q": "Lea la siguiente situación: Durante la trayectoria educativa de Ignacio, estudiante de cuatro años con ceguera total congénita, se han precisado diferentes potencialidades, particularmente, la praxia gruesa, logrando que discrimine objetos en tamaño y forma. Sin embargo, su praxia fina y discriminación táctil se encuentra en desarrollo, ya que le cuesta reconocer texturas o cambios sutiles en los objetos. Presenta dominancia lateral, reconoce los conceptos derecha, izquierda, arriba y abajo. Ignacio es un estudiante interesado por aprender y comprender el mundo que lo rodea y, hasta la fecha, sus procesos cognitivos se han desarrollado de manera acorde con su edad y con el nivel escolar en el que se encuentra. Considerando lo señalado, ¿cuál es el principal potencial con el que cuenta Ignacio para aprender el código braille?",
+   "opts": [
+    "El desarrollo cognitivo acorde con su edad y nivel escolar, que le permite estar en igualdad de condiciones con sus compañeros.",
+    "La representación mental de objetos a partir de la exploración, que le permite discriminar tamaños y formas para comprender el macrocajetín.",
+    "La dominancia lateral desarrollada con la que puede afianzar el uso del punzón.",
+    "El reconocimiento de conceptos de orientación espacial que le permite identificar derecha, izquierda, arriba y abajo."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 6,
+   "q": "Lea la siguiente situación: Durante el segundo semestre, en el establecimiento educacional al que asiste Esteban se aplicará para todos los estudiantes la prueba de nivel de la asignatura de Lenguaje y Comunicación, ciñiéndose a un estricto protocolo de comportamiento y desempeño. Esteban es un niño que cursa 6° Básico por segunda vez. Presenta estrabismo en el ojo derecho y nistagmus bilateral horizontal, el cual se acrecienta en momentos de tensión. Este estudiante requiere de apoyo para regular sus impulsos, tanto a nivel conductual como verbal. Según la situación anterior, ¿cuál sería el procedimiento más apropiado para que Esteban enfrente adecuadamente la prueba de nivel?",
+   "opts": [
+    "Realizar la evaluación al mismo tiempo que sus compañeros, en el aula de recursos con apoyo del profesor diferencial.",
+    "Realizar la evaluación cerca de la docente de la asignatura en el mismo momento que el resto de sus compañeros.",
+    "Realizar la evaluación en un momento distinto al de sus compañeros.",
+    "Realizar la evaluación de forma oral, después de la jornada de clases con la docente de la asignatura."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 7,
+   "q": "Lea la siguiente situación: Daniela es una estudiante de 6° Básico que presenta retinopatía bilateral, por lo que ha ido perdiendo progresivamente su remanente visual, que hoy se manifiesta en una baja visión severa. Maneja la lectoescritura y la signografía en braille, además de la matemática básica, aunque no utiliza ábaco. Evidencia habilidades cognitivas adecuadas a su nivel escolar. Conoce algunas técnicas de orientación y movilidad con el uso del bastón; sin embargo, no lo usa en el contexto familiar ni escolar. Tiene algunas dificultades para relacionarse con sus pares, evitando solicitar ayuda cuando la requiere o compartir instancias como recreos o trabajos en grupo. La familia se encuentra comprometida con el proceso de inclusión escolar de Daniela, pero aún requiere trabajar la aceptación de la condición de discapacidad de su hija. Considerando las necesidades educativas especiales de Daniela, ¿qué área de su evaluación integral se debe priorizar?",
+   "opts": [
+    "Conocimientos previos.",
+    "Estilo de aprendizaje y motivación.",
+    "Aspectos del desarrollo personal y social.",
+    "Capacidades, fortalezas y dificultades en el ámbito disciplinario."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 8,
+   "q": "Lea la siguiente situación: Claudio es un estudiante que acaba de ingresar a 1° Medio en un liceo con PIE. Su escolaridad básica la realizó en una escuela especial. Los antecedentes que entrega el establecimiento del que viene son escasos: se indica que es capaz de leer macrotipo y escribir con lápiz blando y se señala que egresó de 8° Básico con los contenidos curriculares correspondientes a su nivel pedagógico de forma competente. Para determinar los apoyos que Claudio necesita, ¿cuál es la primera evaluación que debería realizar el equipo PIE del liceo?",
+   "opts": [
+    "VMI - Test de desarrollo de la integración visomotriz de B. Buktenica.",
+    "Evaluación de tipografía y escritura - Construcción informal.",
+    "Evaluación psicopedagógica y curricular - Mineduc.",
+    "Batería de evaluación psicopedagógica Evalúa 8 - J. G. Vidal."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 9,
+   "q": "¿Qué instrumento es el apropiado para determinar la funcionalidad del remanente visual de un adolescente recién ingresado a un establecimiento educativo y del que no se tiene mayor información?",
+   "opts": [
+    "Escala de eficiencia visual.",
+    "Test de Snellen.",
+    "Test para identificar colores.",
+    "Test de la mosca."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 10,
+   "q": "Lea la siguiente situación: Jocelyn es una estudiante de 2° Medio con baja visión. Lee textos en macrotipo Arial N° 22 negrita y distingue elementos o bultos a un metro de distancia; además, realiza de manera autónoma actividades que conlleven más de un paso, siendo su seguimiento de instrucciones óptimo para la realización de actividades. Durante el segundo semestre, la madre de Jocelyn comenzará a trabajar fuera del hogar, de manera que ahora será la misma estudiante quien deberá prepararse y servirse el almuerzo cuando llegue del colegio. ¿Cuál de las siguientes estrategias es la primera que se debe implementar para que Jocelyn logre preparar su almuerzo de manera autónoma?",
+   "opts": [
+    "Explicación del paso a paso de algún plato favorito, describiendo en detalle los movimientos, las cantidades, etcétera.",
+    "Explicación de la preparación de los alimentos mediante una guía procedimental de apoyo escrita en macrotipo.",
+    "Exploración táctil para el reconocimiento y uso de utensilios, como cuchillos, tostadores, sartenes y ollas.",
+    "Exploración mano sobre mano en relación con el desarrollo de la actividad de cocina que realice."
+   ],
+   "answer": "C",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 14,
+   "q": "Lea la siguiente situación: Clara es una estudiante que ingresará al 1° Básico de una escuela con PIE. Presenta un diagnóstico de baja visión, caracterizado por una agudeza visual bilateral de 30% y un campo visual 19°, originado por el trastorno genético de albinismo, el que se expresa en la dificultad para ver de lejos, en el reconocimiento de pocos colores y en la fotofobia. De acuerdo con las características de la discapacidad visual de Clara, la profesora de educación diferencial debe implementar un conjunto de apoyos técnicos que le permitan a esta estudiante el logro del siguiente objetivo de clase en la asignatura de Lenguaje y Comunicación: “Distinguir información entregada por imágenes y textos escritos.” ¿Cuál de los siguientes apoyos técnicos debería ser implementado para que Clara logre el objetivo de clase planteado?",
+   "opts": [
+    "Luz artificial, junto con la ampliación de imágenes considerando el contraste de colores que requiere, de manera que pueda distinguir entre imágenes y textos escritos.",
+    "Representación táctil, de manera que pueda distinguir entre una imagen y un texto escrito.",
+    "Atril y lupa, de manera que pueda fortalecer su postura y distinguir entre una imagen y un texto escrito.",
+    "Lupa y posicionar cerca de la ventana, de manera que pueda distinguir entre imágenes y textos escritos."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 15,
+   "q": "Lea la siguiente situación: En una escuela con PIE, la distribución de las salas se realiza por asignatura, por lo que cada estudiante debe trasladarse de sala según su horario. Este año, Tomás asistirá por primera vez a esta escuela; el estudiante presenta discapacidad visual total e ingresa a 8° Básico. Él tiene altas expectativas respecto de esta nueva experiencia, ya que su escolarización anterior la realizó en una escuela pequeña. Tomás domina la técnica de bastón y el sistema táctil de lectoescritura. El equipo de gestión del nuevo establecimiento debe decidir qué medidas implementar para ofrecer un ambiente inclusivo. Según el contexto anterior, ¿qué es lo primero que debería implementarse en el establecimiento para ofrecer un ambiente inclusivo?",
+   "opts": [
+    "Rampas de acceso en los desniveles del patio, con marcas táctiles.",
+    "Instalación de un lector de pantalla en los computadores de la sala de Enlaces.",
+    "Establecer una sala fija para el curso del estudiante.",
+    "Etiquetado braille fuera de cada sala de clases y espacios de uso común."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 16,
+   "q": "Lea la siguiente situación: Diego cursa 4° Medio en un establecimiento con PIE. Presenta una baja visión derivada de escotomas. Pronto se incorporará a una universidad por medio de ingreso especial. Para facilitar su desempeño, requiere adquirir herramientas que le permitan desenvolverse con mayor autonomía en relación con el acceso y manejo de información escrita. ¿Cuál de las siguientes tiflotecnologías debería ser utilizada por Diego para enfrentar su etapa universitaria?",
+   "opts": [
+    "Lector de caracteres.",
+    "Contrastador de pantalla.",
+    "Amplificador de caracteres.",
+    "Sintetizador de voz."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 20,
+   "q": "Lea la siguiente situación: En el 3° Básico de una escuela con PIE, la profesora quiere que todos los estudiantes participen de su clase con igualdad de oportunidades. En el curso hay un estudiante ciego y otro con baja visión. Considerando el contexto anterior, ¿cuál de las siguientes experiencias de aprendizaje demuestra una diversificación de la enseñanza?",
+   "opts": [
+    "Trabajar una noticia a través de una presentación en ppt y la adaptación del material correspondiente.",
+    "Trabajar el reconocimiento de distintos narradores a través de un sistema audible.",
+    "Trabajar operaciones básicas, con material concreto, con guía adaptada de trabajo y ábaco.",
+    "Trabajar el sistema digestivo a través de una clase expositiva y una guía de refuerzo adaptada."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 21,
+   "q": "Lea la siguiente situación: En el 8° Básico se encuentra Joaquín, de catorce años, un estudiante que requiere apoyo al momento de participar en clases y consultar las dudas emergentes de forma oportuna. Presenta amaurosis bilateral congénita y utiliza su regleta en todas las asignaturas. Disfruta de las matemáticas, teniendo grandes habilidades para el cálculo mental. La profesora de la asignatura comenzará la unidad de geometría con una actividad para relacionar el número “pi”, con el entorno. ¿Cuál de las siguientes actividades es coherente con un enfoque de diversificación de la enseñanza y permite alcanzar el objetivo propuesto por la docente?",
+   "opts": [
+    "Los estudiantes miden el diámetro en una circunferencia de cartulina pegada en la pizarra, sobre la que repetidamente van pegando segmentos de papel grandes y pequeños. Luego, descubren que un trozo grande cabe tres veces, más uno pequeño, en el contorno de la circunferencia.",
+    "Los estudiantes asisten a la sala de computación y trabajan en las actividades de un programa de apoyo matemático que les permite conocer el valor de “pi”, y cómo aplicarlo en el cálculo del diámetro de la circunferencia.",
+    "Los estudiantes desarrollan una guía de ejercicios en la que se presentan circunferencias de distintos tamaños. Deben medir el perímetro de cada una de ellas y posteriormente realizar el cálculo del diámetro.",
+    "Los estudiantes miden con una cinta los diámetros de todas las circunferencias que encuentren a su alrededor. Luego ubican repetidamente las cintas en los perímetros de cada circunferencia medida, descubriendo que los trozos de cintas (diámetros) caben tres veces y un pequeño pedazo más en cada perímetro."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 22,
+   "q": "Lea la siguiente situación: Eduardo es un estudiante de 3° Básico con ceguera total. Entre sus habilidades destacan el manejo de la lectoescritura en braille, facilidad para aprender y su gusto por las matemáticas. La profesora de esta asignatura comenzará a trabajar el siguiente objetivo: “Leer números del 0 al 1000 y representarlos en forma concreta, pictórica y simbólica”. Considerando las características de Eduardo, ¿qué material sería pertinente utilizar para que logre el objetivo planteado para la clase?",
+   "opts": [
+    "Cubos unifix para representar los números de manera concreta y regleta para representarlos de forma simbólica a través de su escritura.",
+    "Calculadora parlante para representar los números de manera concreta y máquina Perkins para representarlos de manera simbólica a través de su escritura.",
+    "Caja de aritmética para representar los números de manera concreta y línea braille para representar los números de manera simbólica.",
+    "Ábaco para representar los números de manera concreta y la máquina Perkins para la escritura de los números."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 25,
+   "q": "Lea la siguiente situación: Francisca es una estudiante que cursa 2° Medio, tiene ceguera total y disfruta de la asignatura de Lenguaje y Comunicación. Utiliza su computador personal en la sala de clases con sintetizador de voz. Tiene una personalidad muy introvertida, desenvolviéndose con confianza y seguridad solo con su núcleo cercano. En la clase se trabajará el objetivo: “Analizar e interpretar textos dramáticos considerando ambientación, personajes, diálogos y monólogos y acotaciones”. Para el cumplimiento de este objetivo, el equipo de aula planifica la realización de un montaje teatral en grupos. Considerando las características de Francisca, ¿cuál de las siguientes adecuaciones es más pertinente para que logre realizar la actividad propuesta?",
+   "opts": [
+    "Solicitar al grupo de Francisca que realice un montaje de teatro de sombras, títeres u objetos.",
+    "Pedir a Francisca que co-evalúe los guiones de todos los grupos de trabajo.",
+    "Solicitar a Francisca que cree el texto dramático.",
+    "Pedir a Francisca que dirija el montaje para apoyar a su grupo."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 26,
+   "q": "Lea la siguiente situación: Javier tiene ocho años y cursa 1° Básico. Tiene una discapacidad visual congénita, la cual se caracteriza por ser funcional solo a nivel central, con una agudeza visual inferior a 20/400 y un campo visual de 50°. Durante el año anterior, trabajó su lectoescritura, sin embargo, no logró afianzar los aprendizajes. Entre las fortalezas de Javier se encuentra que ya reconoce los fonemas de su nombre y los de su papá José. Iniciando el año escolar, la profesora planifica una actividad en la que los estudiantes deben asociar el sonido inicial y final de las palabras con la vocal correspondiente. ¿Cuál es la forma de respuesta más pertinente para realizar la actividad de reconocimiento de sílabas con Javier?",
+   "opts": [
+    "Material concreto y manipulable, en el que estudiante reconozca y asocie el sonido inicial y final, con los macrocajetines donde se encuentren las vocales en braille.",
+    "Verbalización de las palabras por parte de la profesora, en la que se hace reconocimiento de la sílaba inicial y final y luego la asociación con los macrocajetines en braille.",
+    "Grabaciones de voz, en las que el estudiante reconozca las vocales en las sílabas iniciales y finales y luego las asocie con las vocales que tiene escritas en braille.",
+    "Pictogramas, en los que el estudiante reconozca el sonido inicial y final de las sílabas y lo asocie a los microcajetines donde se encuentran las vocales en braille."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 28,
+   "q": "Lea la siguiente situación: En la asignatura de Matemática, la profesora de un 1° Básico propone el siguiente objetivo de clase: “Identificar el orden de los elementos de una serie”. En el grupo se encuentra Mauricio, quien fue promovido a este curso habiendo logrado el desarrollo de habilidades como la clasificación y seriación. Su agudeza visual es de 20/400 y tiene un campo visual de 10°. Considerando el objetivo de la clase y el remanente visual de Mauricio, ¿cuál de las siguientes adecuaciones es pertinente para que el estudiante logre el objetivo propuesto por la docente?",
+   "opts": [
+    "Entregarle una ampliación de las imágenes que conforman las series, realizando contraste en los colores de las imágenes.",
+    "Proporcionarle material concreto de diferentes series, seleccionando elementos de diferentes tamaños y texturas.",
+    "Facilitarle material en relieve de las diferentes series, incorporando texturas y contrastes.",
+    "Ofrecerle un video donde se observan series para luego asociarlas."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 29,
+   "q": "Lea la siguiente situación: Claudio cursa 4° Básico en una escuela con PIE. Fue diagnosticado con discapacidad visual, teniendo una agudeza visual inferior a 20/400. Sus habilidades se desarrollan de acuerdo con lo esperado para la edad y nivel académico en el que se encuentra. Sigue instrucciones y trabaja de manera autónoma en clases. La profesora de Matemática comenzará la unidad de transformaciones isométricas, y propone como objetivo de clase: “Realizar traslaciones en una tabla de cuadrículas”. ¿Cuál de las siguientes adecuaciones curriculares de acceso es la más adecuada para que Claudio cumpla con el objetivo propuesto para la clase?",
+   "opts": [
+    "Utilizar un geoplano en el que deba aplicar las transformaciones isométricas siguiendo los procedimientos verbalizados por la profesora.",
+    "Usar un computador con sintetizador de voz, que le permita aplicar las transformaciones isométricas digitalmente.",
+    "Entregar una guía en macrotipo, en la que se explique paso por paso la manera de realizar la traslación de figuras, junto con una cuadrícula ampliada para ir concretando los procedimientos que se le explican.",
+    "Disponer de láminas en relieve en las que se especifique qué es la traslación de figuras realizada y uso de máquina Perkins para que pueda tomar apuntes de lo aprendido."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 30,
+   "q": "Lea la siguiente situación: Margarita es una estudiante de 8° Básico con baja visión severa. Tiene habilidades cognitivas acordes a su edad. La profesora de Ciencias Naturales trabajó con los estudiantes la estructura de la célula a través de un dibujo en el cual los estudiantes debían identificar y ubicar cada parte. Margarita tardó más tiempo que el resto de sus compañeros en la discriminación de las partes de la célula. La profesora realizará una evaluación de este contenido. Según lo señalado, ¿cuál es la adecuación de acceso más pertinente para que Margarita pueda desarrollar la evaluación?",
+   "opts": [
+    "Entregar una evaluación en braille en la que la estudiante identifique y ubique cada parte de la célula.",
+    "Entregar un dibujo con bordes en relieve para que la estudiante identifique y ubique cada parte de la célula.",
+    "Entregar un modelo en 3D para que la estudiante identifique y ubique cada parte de la célula.",
+    "Entregar una evaluación digital para que la estudiante identifique y ubique cada parte de la célula."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 31,
+   "q": "Lea la siguiente situación: Joaquín cursa 6° Básico en una escuela con PIE. Tiene diabetes tipo I, lo que le produjo una retinopatía diabética proliferativa. Su desempeño en el uso del sistema braille es todavía emergente. En la clase de Ciencias Naturales, la profesora está trabajando el siguiente objetivo: “Identificar, por medio de modelos, las estructuras básicas del sistema digestivo”. Para asegurar que Joaquín logre este aprendizaje, la profesora decide realizar una adecuación curricular. ¿Cuál de las siguientes adecuaciones de acceso es la más adecuada para que Joaquín adquiera los aprendizajes del objetivo?",
+   "opts": [
+    "Facilitar representaciones táctiles y visuales de los órganos para que, posteriormente, pueda describir cada uno de ellos.",
+    "Utilizar una maqueta de cada uno de los órganos para que los explore y reconozca sus funciones.",
+    "Presentar el sistema digestivo utilizando un maniquí que todos los estudiantes pueden explorar y ver.",
+    "Presentar el material de la clase de manera audible y visual para que todos tengan acceso a ella."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 32,
+   "q": "Lea la siguiente situación: La profesora de un 3° Básico está trabajando en la asignatura de Ciencias Naturales el objetivo: “Describir las particularidades de algunos de los componentes del sistema solar en relación con sus características”. Para esto, planifica la siguiente actividad: los estudiantes trabajarán en grupos pequeños y construirán modelos diferentes del sistema solar. En el curso se encuentra Pedro, quien presenta ceguera total, maneja la lectoescritura Braille y ha desarrollado adecuadas habilidades sensoperceptivas. ¿Cuál sería la forma más pertinente de desarrollar la actividad en el grupo de Pedro, considerando sus características?",
+   "opts": [
+    "Los estudiantes realizan un dibujo plano de los diferentes planetas con los bordes demarcados y los nombres y características escritos en sistema braille.",
+    "Los estudiantes realizan una gigantografía de los planetas del sistema solar. De cada uno sobresale en una mica con el nombre y características rotulados en braille.",
+    "Los estudiantes elaboran un modelo plano de los diferentes planetas con plastilina, y escriben en braille los nombres y las características. Posteriormente, colocan los planetas sobre un póster.",
+    "Los estudiantes elaboran un modelo móvil de los planetas en tres dimensiones, representándolos en esferas de plumavit de diferentes tamaños, conectándolas entre ellas e insertándoles una mica con el nombre y características en braille."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 33,
+   "q": "Lea la siguiente situación: En un 3° Básico el profesor de la asignatura de Historia, Geografía y Ciencias Sociales está trabajando en una de sus clases el objetivo: “Identificar y ubicar en mapas las principales zonas climáticas del mundo”. En su curso se encuentra Sebastián, quien tiene una ceguera congénita y es usuario del sistema braille. Considerando lo anterior, el profesor decide abordar el objetivo propuesto presentando a todo el curso un globo terráqueo en el que los diferentes tipos de clima se representan mediante relieves. De los siguientes tipos de adecuaciones, ¿cuál complementaría la actividad propuesta por el docente para que Sebastián logre el objetivo?",
+   "opts": [
+    "Organización de tiempo y horario, permitiendo que el estudiante disponga de más tiempo que sus compañeros para reconocer las zonas en el globo.",
+    "Forma de respuesta, permitiendo que el estudiante entregue la respuesta al objetivo según sus capacidades y habilidades desarrolladas.",
+    "Graduación del nivel de complejidad, de manera que el objetivo sea solo “Identificar en el mapa las zonas climáticas” y no “ubicar en el mapa las zonas”.",
+    "Temporalización, ampliando las horas de la asignatura dentro de su currículum para así favorecer la adquisición del aprendizaje."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 36,
+   "q": "Lea la siguiente situación: En un 2° Medio se encuentra Jorge, un estudiante con una agudeza visual de 20/200. Utiliza el sistema braille con apoyo de su máquina Perkins y actualmente está aprendiendo a utilizar herramientas tiflotecnológicas, con apoyo de la profesora diferencial de su liceo. En la asignatura de Música, Jorge ha desarrollado las habilidades hápticas necesarias para interpretar una partitura. Se le otorgan dos clases extras, en relación con sus compañeros, para una actividad cuyo objetivo es la ejecución de partituras usando un instrumento de viento. Considerando las características de Jorge, ¿por qué esta adecuación es pertinente para el logro del objetivo?",
+   "opts": [
+    "Dado que el estudiante debe aprender a posicionar los dedos en el instrumento, el especialista lo apoyará con la técnica mano sobre mano con anterioridad a la actividad.",
+    "Dado que la ejecución de un instrumento de viento exige una coordinación visomotriz, es necesaria mayor práctica para realizar una melodía completa.",
+    "Dado que el estudiante debe seguir la partitura mediante el sistema braille, es necesario el trabajo de familiarización y memorización táctil previo para ejecutar la partitura.",
+    "Dado que el estudiante debe aprender la melodía, de manera previa a la actividad, el docente de la asignatura debe tocar el instrumento para que Jorge memorice lo escuchado."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 37,
+   "q": "Lea la siguiente situación: Diego es un estudiante de 1° Básico con amaurosis bilateral. Presenta dificultades a nivel corporal, evidenciando una hipotonía, problemas de lateralidad y desplazamiento. El equipo de aula ha decido incluir a la familia en la realización de un Plan de Apoyo Individual para abordar las principales necesidades del estudiante y poder trabajarlas en el hogar, específicamente en el área de orientación y movilidad. La familia cuenta con escasos conocimientos para brindar apoyo al estudiante en esta área, sin embargo, está muy comprometida con su proceso de aprendizaje. Considerando el enfoque ecológico, ¿cuál de los siguientes apoyos es pertinente brindar a la familia de Diego para que esta lo ayude a adquirir las técnicas de orientación y movilidad?",
+   "opts": [
+    "Un mapa del hogar elaborado por la docente a partir de la descripción del estudiante donde la familia identifique con diferentes colores las zonas de aplicación de las distintas técnicas de orientación y movilidad.",
+    "Talleres de capacitación, enfocados en técnicas de orientación y movilidad, que enriquezcan la participación organizada de estos actores educativos.",
+    "Un video educativo con las principales técnicas de orientación y movilidad, protagonizado por el estudiante para que sea aplicado en el hogar.",
+    "Visitas domiciliarias en las que el equipo de aula reconozca el entorno, incorpore los recursos existentes y supervise con la familia las técnicas de orientación y movilidad."
+   ],
+   "answer": "D",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 38,
+   "q": "Lea la siguiente situación: Maximiliano y Andrea son los padres de Nadia, quien nació a las 22 semanas de gestación y pasó un largo tiempo en la incubadora, lo cual le ocasionó una baja visión con un diagnóstico de retinopatía del prematuro. En la actualidad tiene tres años de edad y en su desarrollo cognitivo se han detectado algunas dificultades, por ejemplo, en agrupación de categorías, seguimiento de patrones y clasificación; además, Nadia presenta desafíos psicomotrices, lo cual retrasó el inicio de la marcha. Debido a estas complicaciones de salud, los padres de Nadia tienen dificultades para aceptar la situación de su hija y han tardado en solicitar un plan de apoyo. El equipo multidisciplinario de prebásica de la escuela especial a la que ingresó Nadia requiere elaborar el plan de apoyo para el presente año escolar en el que confluyan la opinión de los profesionales y la participación de la familia de la estudiante en su proceso de aprendizaje. Considerando el enfoque multidimensional y el contexto de la estudiante, ¿cuál de las siguientes estrategias es pertinente para determinar el plan de apoyo para Nadia?",
+   "opts": [
+    "La elaboración de un conjunto de sugerencias a partir de las evaluaciones del equipo multidisciplinario, que será entregado a la familia para que lo aplique en el hogar.",
+    "La implementación del proceso Oso, para que la familia y los profesionales trabajen de manera conjunta y lúdica las necesidades y capacidades de la estudiante.",
+    "La aplicación de la anamnesis de manera conjunta por todos los profesionales de la escuela, para luego dar paso a la redacción del plan de apoyo de la estudiante que la familia aplicará en el hogar.",
+    "La realización de un proceso Estrella que incorpore el trabajo en equipo de profesionales y familia para el desarrollo de las competencias de la estudiante."
+   ],
+   "answer": "B",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 39,
+   "q": "¿Cuál de las siguientes opciones sintetiza el concepto de aprendizaje planteado por Piaget?",
+   "opts": [
+    "Es un proceso de desarrollo de habilidades y competencias.",
+    "Es el resultado de la vinculación entre los conocimientos previos y los nuevos.",
+    "Es una adaptación e implica un cierto equilibrio entre asimilación y acomodación.",
+    "Es una acumulación de experiencias que permite que los conocimientos surjan de manera espontánea."
+   ],
+   "answer": "C",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 42,
+   "q": "¿Cuál es el principal beneficio que tiene el cambio de paradigma impulsado por el modelo biopsicosocial para un estudiante con discapacidad?",
+   "opts": [
+    "Participar en propuestas educativas que respondan a las barreras de aprendizaje derivadas de la discapacidad.",
+    "Participar de un sistema educativo que focalice su atención en el funcionamiento de la persona con discapacidad.",
+    "Tener la posibilidad de desarrollar aprendizajes acordes con la edad mental, las habilidades sociales y el grado de discapacidad.",
+    "Tener la posibilidad de participar en contextos educativos facilitadores que promuevan su calidad de vida de acuerdo con su funcionamiento."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 43,
+   "q": "Lea la siguiente situación: En una escuela con PIE, el equipo interdisciplinario ha discutido sobre las características de un estudiante con discapacidad. El equipo consideró que este estudiante requiere de atención especializada debido a que su dificultad es una condición innata e irreversible. Estas afirmaciones, y las acciones pedagógicas que derivan de ellas, han impactado negativamente en la autopercepción del estudiante y en su motivación. En este contexto y desde un enfoque biopsicosocial, ¿qué acción sería prioritaria para responder a las necesidades del estudiante?",
+   "opts": [
+    "Identificar indicadores de la autoestima del estudiante mediante pruebas psicológicas.",
+    "Identificar la interacción dinámica entre la condición de salud y otros factores contextuales del estudiante.",
+    "Reformular una propuesta de actividades pedagógicas fuera del aula donde el estudiante tenga éxito.",
+    "Determinar las características físicas y funcionales del estudiante para una posible atención individual."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 44,
+   "q": "¿Cuál de las siguientes opciones corresponde a una característica de la Educación Inclusiva?",
+   "opts": [
+    "Se centra en igualar los desempeños de la diversidad de estudiantes.",
+    "Se preocupa por facilitar el acceso a la educación de los estudiantes con discapacidad.",
+    "Se preocupa por la participación de los estudiantes con mayores dificultades.",
+    "Se enfoca en la interacción entre los estudiantes y las características del contexto educativo."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 45,
+   "q": "Lea la siguiente situación: Marcela, profesora diferencial, impartió una clase de Matemática en un 4° Básico de una escuela con PIE. En el curso hay dos estudiantes con NEE. El objetivo de su clase fue “Resolver problemas matemáticos”. La clase se desarrolló de la siguiente manera: en el inicio, la educadora escribió el objetivo en la pizarra y lo leyó. Luego, preguntó si habían dudas respecto del objetivo y presentó un ejemplo incluyendo variadas maneras de exponer el contenido. En el desarrollo, solicitó a los estudiantes que realizaran una guía de trabajo con una serie de problemas y ejercicios con ámbitos numéricos diversos e incluyó recursos didácticos concretos. A ratos, la profesora fue preguntándoles si necesitaban apoyo. Finalmente, en el cierre de la clase, pidió la opinión a todos los estudiantes respecto de la actividad realizada, intencionando la participación de los que presentan NEE. ¿Cuál de las acciones realizadas por la profesora en la clase refleja una de las características esenciales de una práctica pedagógica inclusiva?",
+   "opts": [
+    "El uso de recursos didácticos concretos en el trabajo grupal.",
+    "La entrega de apoyo mientras los estudiantes desarrollan la guía.",
+    "El pedir a los estudiantes con NEE su opinión acerca de la actividad.",
+    "Las múltiples formas de presentación de la información que se realizan en el inicio de la clase."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 46,
+   "q": "Lea la siguiente situación: El equipo de aula de un 1° Básico ha decidido incorporar en todas las asignaturas el uso de distintas formas de comunicación, tales como gestos, utilización de objetos, señas, lenguaje oral, láminas con pictogramas, entre otros. El objetivo del equipo de aula es que las formas incorporadas sean comprensibles para todos los estudiantes, de modo que aumente la comunicación entre ellos. Considerando los lineamientos actuales de la educación especial, ¿qué concepto se ve reflejado en la decisión del equipo de aula?",
+   "opts": [
+    "Estrategia de diversificación.",
+    "Adecuación curricular de acceso.",
+    "Estrategia de adaptación significativa.",
+    "Adecuación curricular de Objetivos de Aprendizaje."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 47,
+   "q": "¿Cuál de los siguientes decretos de la política educacional chilena estableció los criterios específicos para asignar la subvención de educación especial vigente a estudiantes identificados con NEE?",
+   "opts": [
+    "Decreto Supremo N° 332/2011.",
+    "Decreto N° 01/1998.",
+    "Decreto Exento N° 83/2015.",
+    "Decreto Supremo N° 170/2009."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 48,
+   "q": "Lea la siguiente situación: Juan es un estudiante de ocho años que presenta una condición médico-funcional por la que recibe atención escolar en un aula hospitalaria. ¿Cuál de las siguientes normativas respalda el derecho de Juan a recibir educación más allá de las necesidades derivadas de su condición de salud?",
+   "opts": [
+    "Ley N° 20 845/2015.",
+    "Ley N° 20 422/2010.",
+    "Ley N° 20 370/2009.",
+    "Decreto Exento N° 83/2015."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 49,
+   "q": "¿Cuál de las siguientes normativas tiene como propósito promover un sistema escolar que respete los distintos proyectos educativos institucionales, las diferentes culturas y religiones de las familias?",
+   "opts": [
+    "Decreto Exento N° 83/2015.",
+    "Ley N° 20 370/2009.",
+    "Ley N° 20 845/2015.",
+    "Ley N° 20 422/2010."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 51,
+   "q": "Según el Decreto N° 170, ¿con cuál de los siguientes procedimientos se comienza el ingreso de un estudiante con NEE al PIE?",
+   "opts": [
+    "Firma de autorización.",
+    "Entrevista de anamnesis.",
+    "Evaluación diagnóstica.",
+    "Aplicación de pruebas estandarizadas."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 52,
+   "q": "¿Cuál es el aporte del Decreto N° 83 a la gestión curricular?",
+   "opts": [
+    "Propone criterios y orientaciones para la diversificación de la enseñanza.",
+    "Determina los procedimientos y requisitos para el desarrollo de Programas de Integración Escolar.",
+    "Establece normas y orientaciones para el diagnóstico de las diferentes necesidades educativas especiales.",
+    "Entrega normas técnico-pedagógicas para atender a estudiantes con NEE asociadas a discapacidad."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 54,
+   "q": "Según lo planteado en el Decreto N° 83, ¿en cuál de las siguientes situaciones se debiese aplicar una adecuación curricular de los Objetivos de Aprendizaje (OA)?",
+   "opts": [
+    "Cuando los estudiantes presenten alguna necesidad educativa de carácter permanente.",
+    "Cuando los estudiantes hayan obtenido resultados bajo lo esperado en los test estandarizados.",
+    "Cuando los estudiantes no logren progresar en el currículum pese a las estrategias diversificadas.",
+    "Cuando los estudiantes no obtengan los resultados necesarios para la promoción del nivel escolar."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 56,
+   "q": "Observe el siguiente fragmento de una planificación en la que se han realizado adecuaciones curriculares a un OA de la asignatura de Lenguaje y Comunicación: PLANIFICACIÓN DIVERSIFICADA CARACTERIZACIÓN DEL CURSO El curso 1° Básico cuenta con 25 estudiantes. Sus formas de comunicación van desde la comunicación verbal funcional hasta la comunicación de emociones y necesidades básicas por medio de gestos rudimentarios. Son niños muy curiosos, disfrutan de las actividades lúdicas, de los relatos y de trabajar con el computador. OA 14 LENGUAJE Y COMUNICACIÓN Escribir oraciones completas para transmitir mensajes. ADECUACIÓN CURRICULAR Transmitir mensajes gráficos empleando múltiples formas: dibujos, fotografías en teléfonos móviles, pictogramas, mensajes de WhatsApp con figuritas, tarjetas con texto de escritura libre o guiada. ¿Qué criterio de adecuación curricular de Objetivo de Aprendizaje se realizó en la planificación anterior?",
+   "opts": [
+    "Graduación del nivel de complejidad del contenido.",
+    "Priorización de objetivos de aprendizaje y contenidos.",
+    "Enriquecimiento en la incorporación de objetivos no previstos en las Bases Curriculares.",
+    "Eliminación de objetivos de aprendizaje del currículum."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 57,
+   "q": "Lea la siguiente situación: A un 1° Básico se incorpora Lucas, un estudiante que requiere apoyo para comunicarse oralmente. El equipo de aula, para abordar el eje de Comunicación oral, decide implementar una adecuación para Lucas, que consiste en el aprendizaje de un sistema alternativo de comunicación, con el fin de que alcance los aprendizajes propuestos para el nivel. ¿Cuál de los siguientes criterios se consideró para realizar la adecuación curricular descrita anteriormente?",
+   "opts": [
+    "Presentación de la información.",
+    "Enriquecimiento del currículum.",
+    "Graduación del nivel de complejidad.",
+    "Priorización de objetivos de aprendizaje y contenidos."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 58,
+   "q": "Según el Decreto N° 83, ¿cuál es el principal aporte de las Bases Curriculares para la elaboración de un PACI?",
+   "opts": [
+    "Establecer estrategias dirigidas a la atención a la diversidad de estudiantes en el aula.",
+    "Detallar los contenidos mínimos obligatorios que todo estudiante debe alcanzar.",
+    "Delimitar las orientaciones para la realización de adecuaciones curriculares para estudiantes con NEE.",
+    "Determinar los aprendizajes básicos imprescindibles que deben adquirir los estudiantes."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  }
+ ],
+ "compartidas": {
+  "1": "2017-1",
+  "5": "2017-4",
+  "2": "2017-5",
+  "11": "2017-11",
+  "13": "2017-15",
+  "17": "2017-17",
+  "12": "2017-20",
+  "23": "2017-25",
+  "24": "2017-31",
+  "18": "2017-33",
+  "35": "2017-34",
+  "19": "2017-35",
+  "27": "2017-37",
+  "34": "2017-39",
+  "40": "2017-42",
+  "50": "2017-48",
+  "53": "2017-51",
+  "55": "2017-55"
+ },
+ "pendientes": [
+  41
+ ]
+}

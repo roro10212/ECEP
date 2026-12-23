@@ -1,0 +1,719 @@
+{
+ "año": 2024,
+ "cuadernillo": "EE-DEFVIS(24).pdf",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 D 2 B 3 A 4 B 5 A 6 A 7 C 8 B 9 B 10 A 11 C 12 A 13 A 14 C 15 A 16 C 17 A 18 A 19 B 20 C 21 C 22 A 23 D 24 A 25 B 26 D 27 B 28 D 29 B 30 C 31 A 32 C 33 A 34 C 35 D 36 A 37 C 38 D 39 B 40 B 41 A 42 C 43 C 44 C 45 A 46 B 47 D 48 B 49 D 50 C 51 A 52 B 53 C 54 D 55 C 56 B 57 B 58 B 59 D 60 B",
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "De acuerdo con los principios del Diseño Universal para el Aprendizaje (DUA), un docente que reconoce y considera las diversas modalidades sensoriales, estilos de aprendizaje, intereses y preferencias de sus estudiantes al planificar una lección, reduce las barreras para atender a las necesidades de todos sus estudiantes desde el principio. Desde esa perspectiva, ¿qué principio está aplicando el o la docente?",
+   "opts": [
+    "Proporcionar adecuaciones curriculares en los objetivos.",
+    "Proporcionar múltiples medios de participación y compromiso.",
+    "Proporcionar diferentes medios de ejecución y expresión.",
+    "Proporcionar múltiples medios de representación y presentación."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 2,
+   "q": "Una docente debe elaborar una estrategia con el fin de ayudar a un estudiante con baja visión a superar las barreras de acceso debido a problemas de iluminación. ¿Cuál estrategia ambiental es adecuada para adaptar el espacio escolar para este estudiante?",
+   "opts": [
+    "Modificar la ubicación del estudiante en el aula para que esté más cerca de la pizarra, permitiéndole percibir mejor los objetos.",
+    "Dirigir la luz hacia los objetos que el estudiante necesita ver, en lugar de su rostro, para evitar encandilamiento o sombras.",
+    "Simplificar las imágenes, eliminando detalles innecesarios y utilizando contrastes entre la figura y el fondo.",
+    "Otorgar el tiempo suficiente para que el estudiante observe y se apropie de la mayor cantidad de detalles posible."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 3,
+   "q": "Un estudiante de quinto básico presenta baja visión debido a retinosis pigmentaria. A pesar de usar lentes y una lupa de 10x, su agudeza visual es de 0,4 a 5 cm de distancia. En la asignatura de Matemática, el estudiante tiene dificultades para identificar fórmulas y ver los ejercicios en la pizarra, especialmente en la unidad de área y perímetro de la circunferencia, puesto que el profesor no realiza adaptaciones de sus guías y evaluaciones. Según lo anterior, ¿qué estrategias de enseñanza se pueden sugerir al docente de Matemática para facilitar el acceso del estudiante al contenido?",
+   "opts": [
+    "Mover al estudiante a los primeros asientos para mejorar su visibilidad de la pizarra y adaptar su material de apoyo para facilitar su lectura como, por ejemplo, macrotipo de guías y evaluaciones.",
+    "Colocar al estudiante en los primeros asientos para mejorar su visibilidad de la pizarra y recomendar al profesor de Matemática que le envíe guías y evaluaciones a la educadora diferencial con anticipación para traspasarlas a audio y entregárselas al estudiante.",
+    "Colocar al estudiante en los primeros asientos y asignar un compañero tutor determinado por su profesor de Matemática para ayudarlo y orientarlo en la resolución de los ejercicios.",
+    "Sugerir que el estudiante trabaje en el aula de recursos con la educadora diferencial para reforzar los contenidos vistos en clase, proporcionando una atención más personalizada y la oportunidad de resolver dudas."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 4,
+   "q": "Un estudiante con discapacidad visual, diagnosticado con nistagmus e hipermetropía, ingresa a primero medio a un establecimiento con Programa de Integración Escolar (PIE). Al revisar sus antecedentes provenientes del otro establecimiento, el docente notó que la información relativa a su independencia era insuficiente. Considerando lo anterior, ¿qué evaluación integral se debe aplicar que aborde dicha área?",
+   "opts": [
+    "Pautas de evaluación de actividades académicas, de baja visión y de velocidad lectora.",
+    "Pautas de evaluación de actividades de la vida diaria, de orientación y movilidad.",
+    "Pautas de evaluación de la lectura y escritura, además de una evaluación en baja visión.",
+    "Pautas de evaluación del funcionamiento visual, de habilidad lectora y de autonomía."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 5,
+   "q": "La profesora diferencial de una estudiante con discapacidad visual, durante los años que lleva trabajando con ella, solo ha realizado adaptación del material de apoyo. Sin embargo, este año la estudiante ha recibido ayudas ópticas por parte de la JUNAEB, por lo que la profesora planea comenzar un entrenamiento con estas ayudas. Según lo anterior, ¿qué acciones debe aplicar la educadora diferencial para evaluar a su estudiante?",
+   "opts": [
+    "Aplicar una pauta de baja visión antes de comenzar el entrenamiento, para evaluar sus habilidades y fortalezas, y aplicar la misma pauta de baja visión al finalizar el año para ver los logros de su estudiante.",
+    "Realizar derivación a un terapeuta en baja visión o tecnólogo médico para determinar el tipo de visión, su tamaño de letra óptimo y así conocer las necesidades específicas de la estudiante.",
+    "Aplicar evaluaciones informales de Matemática, Lenguaje y Comunicación, Autonomía, además de realizar una derivación al psicólogo.",
+    "Aplicar el instrumento EVAMAT para medir los aprendizajes matemáticos y el EVALUA para medir las capacidades cognitivas generales de la estudiante."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 6,
+   "q": "El modelo biopsicosocial explica la discapacidad como un hecho multidimensional, trazando conexiones entre los niveles biológico, personal y social. ¿Cuál es el efecto más significativo de la implementación de este modelo en la atención de estudiantes con discapacidad?",
+   "opts": [
+    "Favorece una rehabilitación integral, la inclusión social de la persona en los ámbitos familiares, comunitarios y socio-laborales.",
+    "Impulsa tanto la inclusión social como educativa de las personas con discapacidad.",
+    "Alienta la participación y la integración de los y las estudiantes con discapacidad en el sistema escolar.",
+    "Facilita la inclusión a los Programas de Integración Escolar implementados en los distintos establecimientos educacionales."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 7,
+   "q": "Dentro del clima de aula, el papel de los compañeros es vital para la inclusión y el desarrollo socioemocional de un estudiante con discapacidad visual. En el contexto de un curso con un estudiante con discapacidad visual, ¿qué factor propicia el buen clima de aula?",
+   "opts": [
+    "La participación en las actividades de consejo de curso.",
+    "La protección del estudiante con un compañero cuidador dentro del aula.",
+    "La participación del estudiante con discapacidad en actividades de sensibilización.",
+    "Las interacciones positivas de respeto, comprensión y mutua solidaridad."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 8,
+   "q": "¿Cuáles elementos del clima de aula podrían favorecer de manera más efectiva la inclusión de un estudiante con discapacidad visual?",
+   "opts": [
+    "La presencia de normas de convivencia claras y una sensación de seguridad física y psicológica.",
+    "Un énfasis en el respeto y la tolerancia por la diversidad.",
+    "El fomento de las relaciones de colaboración y autocuidado.",
+    "La promoción de la confianza y apoyo entre los miembros de la comunidad educativa."
+   ],
+   "answer": "B",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 9,
+   "q": "Un estudiante de séptimo básico con dificultades auditivas y baja visión por diagnóstico de coloboma y nistagmus está teniendo dificultades para seguir el cursor y completar las tareas en el laboratorio de computación de la escuela. Según lo anterior, ¿qué tipo de tiflotecnología es adecuada para facilitar su acceso y participación en estas actividades escolares?",
+   "opts": [
+    "La implementación de un programa lector de pantalla como NVDA® que convierte el texto en voz sintetizada.",
+    "La implementación de un programa magnificador de caracteres o lupa electrónica portátil que permita ajustar el grado de ampliación y contraste.",
+    "La utilización de una aplicación como Seeing AI®, la que mediante inteligencia artificial describe personas, textos y objetos captados por la cámara de un dispositivo móvil.",
+    "La utilización de dispositivos portátiles que permiten leer el texto de la pantalla, traduciéndolo al alfabeto Braille."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 10,
+   "q": "Lea el siguiente extracto: “Disponer sistemas de comunicación con la familia, para que estas cuenten con información oportuna sobre los establecimientos que implementan respuestas educativas de calidad a las NEE que presenten sus hijos e hijas. Además, estén informadas y participen en el Plan de Apoyo individual de su hijo/a”. De acuerdo con lo anterior, ¿cuál de las siguientes estrategias permite favorecer la participación de la familia en la elaboración y seguimiento del Plan de Apoyo Individual de su hija o hijo?",
+   "opts": [
+    "Participación y autorización de la evaluación integral, otorgando información de estilos de crianza, condiciones de vida en el hogar del o la estudiante; de las expectativas y de las posibilidades de apoyar en el estudio y de participar en las actividades escolares de su hijo o hija.",
+    "Participación con un profesional médico que valore el estado general de salud del hijo o hija y, en caso de que corresponda de un Terapeuta en Baja Visión, que determine la agudeza y campo visual con el fin de informar al profesor o profesora del curso las necesidades educativas de su hijo o hija.",
+    "Participación en analizar las condiciones en el establecimiento educacional que aseguren el aprendizaje y participación de su hijo o hija en la comunidad educativa, con la finalidad que se disminuyan las barreras que intervienen en las habilidades sociales, de autonomía y de vinculación con otros establecimientos.",
+    "Proveer los recursos materiales necesarios para su hijo o hija que favorezcan el acceso a los aprendizajes esperados para cada Plan de clase. Por ejemplo, adecuar a sistema braille las guías de estudio, convertir en formato accesible las presentaciones en PowerPoint, láminas sobre relieve o con marcado contraste, según corresponda."
+   ],
+   "answer": "A",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 11,
+   "q": "Una docente debe proporcionar ayuda en el aprendizaje de Matemática a un estudiante con discapacidad visual, de condición ceguera específicamente, en el manejo de bases numéricas, la resolución de operaciones con uso de decimales y el cálculo matemático. Según lo anterior, ¿qué tipo de ayuda técnica permite superar las barreras de aprendizaje del estudiante?",
+   "opts": [
+    "El uso de la calculadora parlante.",
+    "El uso de la máquina Perkins.",
+    "El uso del ábaco soroban.",
+    "El uso de material concreto."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 12,
+   "q": "¿Cuál es el objetivo de la Ley N°20.422/2010, que establece normas sobre igualdad de oportunidades e inclusión social para personas con discapacidad?",
+   "opts": [
+    "Asegurar la eliminación de cualquier forma de discriminación fundada en la discapacidad con el fin de lograr la plena inclusión social, garantizando la igualdad de oportunidades.",
+    "Eliminar las barreras presentes en el entorno que impidan o restrinjan la participación plena y efectiva en la sociedad de la persona con discapacidad.",
+    "Brindar las ayudas técnicas o implementos requeridos para prevenir la progresión de la discapacidad, o para mejorar la funcionalidad e independencia.",
+    "Garantizar un entorno social, natural y artificial en el que la persona desarrolle su participación social, económica, cultural y política a lo largo de su ciclo vital."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 13,
+   "q": "¿Cuál de las siguientes opciones corresponde a las implicancias del marco curricular de una Educación Inclusiva desde la dimensión de la aceptabilidad?",
+   "opts": [
+    "Flexibilidad y pertinencia curricular para resguardar la trayectoria educativa.",
+    "Igualdad de oportunidades en los procesos de aprendizajes.",
+    "Aprendizajes significativos, relevantes con soporte sicosocial.",
+    "Involucramiento de la familia y de la comunidad educativa."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 14,
+   "q": "La Ley N° 20.422/2010, que establece normas sobre igualdad de oportunidades e inclusión social de personas con discapacidad, define ayudas técnicas como los “elementos e implementos requeridos por una persona con discapacidad para prevenir la progresión de la misma, mejorar o recuperar su funcionalidad, o desarrollar una vida independiente”. En este contexto, ¿cuál de las siguientes alternativas sería considerada una ayuda óptica para una persona con baja visión?",
+   "opts": [
+    "Texto macrotipo.",
+    "Programa lector de pantalla.",
+    "Telescopio.",
+    "Filtros de absorción."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 15,
+   "q": "El Decreto N°67/2018 del Ministerio de Educación, que aprueba normas mínimas nacionales sobre evaluación, calificación y promoción, proporciona pautas importantes en relación con la evaluación de estudiantes con Necesidades Educativas Especiales (NEE). En este contexto, ¿qué enuncia específicamente este decreto que afecta a estos estudiantes?",
+   "opts": [
+    "No podrán ser eximidos de ninguna asignatura o módulo del plan de estudio, debiendo ser evaluados en todos los cursos y en todas las asignaturas o módulos que dicho plan contempla.",
+    "Se podrán realizar adecuaciones curriculares, como eliminar asignaturas según la necesidad educativa especial y el diagnóstico específico de cada estudiante, si así lo requiere.",
+    "Las y los estudiantes podrán ser eximidos de asignaturas como Artes Visuales, Inglés, Tecnología y Educación Física, según lo requiera su necesidad educativa especial y su diagnóstico específicamente.",
+    "La coordinadora del Programa de Integración Escolar (PIE) del establecimiento será la encargada de aprobar la eximición de las asignaturas en las que no podrá rendir según su NEE."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 16,
+   "q": "Un docente debe asegurar la participación activa y completa de una estudiante con ceguera en sexto básico, durante la unidad temática “Geometría”. Dada la evaluación basada solo en los conceptos de la unidad, ¿qué adecuaciones de acceso es correcto sugerir al docente?",
+   "opts": [
+    "Proporcionar imágenes con relieve y su correspondiente señalética en Braille, así la estudiante podrá comprender los conceptos e interpretar los datos.",
+    "Realizar una adaptación previa del material que se usará en clase, para asegurar que la estudiante comprenda los conceptos e interprete los ejercicios.",
+    "Enseñar a la estudiante el uso del tablero de dibujo adaptado (goma de dibujo), los instrumentos de medición adaptados y proveer imágenes con relieve para apoyar su aprendizaje.",
+    "Facilitar el uso de objetos familiares para comparar formas y registrarlas en el cuaderno de dibujo junto con el diseño de ejercicios de menor complejidad."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 17,
+   "q": "La concreción del enfoque ecológico funcional en la planificación del proceso educativo requiere analizar la historia personal y las interacciones que establecen los y las estudiantes en su contexto familiar y cultural. Además de lo anteriormente nombrado, ¿qué otro aspecto debe considerarse?",
+   "opts": [
+    "Diseñar experiencias de aprendizaje que permitan desarrollar las competencias funcionales necesarias para conseguir un manejo personal independiente.",
+    "Asumir que cualquier estudiante puede aprender, independientemente del nivel de apoyos que requiera.",
+    "Brindar un rol protagónico al o la estudiante en las experiencias de aprendizaje.",
+    "Organizar el tiempo necesario para mejorar los aprendizajes del o la estudiante con discapacidad."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 18,
+   "q": "Una profesional realiza la adecuación curricular de un estudiante de tercero básico que presenta baja visión con diagnóstico de albinismo y nistagmus. Según el Decreto Exento N° 83/2015, ¿qué factores deben considerarse para garantizar un proceso efectivo que aborde las dificultades del estudiante y aproveche sus fortalezas?",
+   "opts": [
+    "Factores asociados a barreras al aprendizaje, intereses y potencialidades, aprendizajes adquiridos del currículum.",
+    "Factores relacionados con las condiciones de la vida en el hogar que influyen en el aprendizaje del estudiante.",
+    "Factores asociados a antecedentes socioeconómicos, culturales y psicoafectivos del contexto familiar.",
+    "Factores relacionados con la gestión curricular al nivel de la sala de clases."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 19,
+   "q": "¿Cuál de las siguientes opciones corresponde a la función del equipo de aula en establecimientos de educación especial y regular?",
+   "opts": [
+    "Realizar la evaluación psicopedagógica, de todos los y las estudiantes, de modo de asegurar su aprendizaje en el currículo nacional en igualdad de condiciones, en contextos escolares inclusivos.",
+    "Trabajar colaborativamente en el espacio del aula, con el objetivo de mejorar la calidad de la enseñanza y de los aprendizajes, en un marco de valorización de la diversidad y de respeto por las diferencias individuales de las y los estudiantes.",
+    "Implementar estrategias inclusivas en el sistema escolar cuyo objetivo principal es entregar apoyos a las y los estudiantes que presentan Necesidades Educativas Especiales (NEE), ya sea transitorias o permanentes para equiparar oportunidades.",
+    "Asegurar que los principios y valores referidos al respeto y atención a la diversidad deben estar incorporados explícitamente en el Proyecto Educativo Institucional del establecimiento escolar."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 20,
+   "q": "Una profesora diferencial es quien realiza las adaptaciones de las guías y evaluaciones de una estudiante de 10 años con discapacidad visual. Sin embargo, constantemente la estudiante debe realizar sus evaluaciones atrasadas. Esto se debe a que la docente utiliza regleta y máquina de escribir Braille para realizar dichas adaptaciones, por ende, la estudiante suele retrasarse en sus procesos de evaluación. Considerando lo anterior, ¿qué tiflotecnología sería necesario adquirir para que la estudiante tuviese sus evaluaciones en sistema Braille en el tiempo que corresponde?",
+   "opts": [
+    "Programa lector de pantalla para que realice sus evaluaciones en un computador.",
+    "Programa óptico reconocedor de caracteres para acceder al escaneo como archivo de imagen.",
+    "Impresora Braille para facilitar la rapidez al momento de realizar una adaptación.",
+    "Compresor de texto a audio para que realice sus evaluaciones por audio."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 21,
+   "q": "Una profesora de educación diferencial está preparando la Evaluación Diagnóstica Integral para un estudiante de 6 años con ceguera total. Según las orientaciones y fundamentos del Decreto Supremo N° 170/09, ¿qué aspectos clave debe tener en cuenta en esta evaluación la profesora?",
+   "opts": [
+    "Los programas de estudio y las prácticas pedagógicas, los aspectos didácticos y metodológicos de la organización de la clase, las dinámicas de relación entre alumnos/ as, entre profesores, entre profesores y especialistas, y los estilos de aprendizaje.",
+    "Información sobre las prácticas educativas familiares, la cultura y condiciones de vida en el hogar del o la estudiante, las expectativas de los padres y madres, y las posibilidades de apoyarlos en el estudio.",
+    "Aprendizajes logrados, motivación con que enfrenta los procesos educativos, aspectos del desarrollo personal y social, capacidades, fortalezas y dificultades para enfrentar el proceso de aprendizaje desde una perspectiva pedagógica y psicopedagógica.",
+    "Estilos de aprendizaje del estudiante, proyecto educativo del colegio, participación en talleres recreativos dentro y fuera de la comunidad escolar, relación con el entorno familiar del estudiante."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 22,
+   "q": "Un docente busca fomentar la autonomía y desarrollar Habilidades de la Vida Diaria (HVD) en un estudiante con discapacidad visual. Considerando lo anterior, ¿cuál es la estrategia que ofrece mayor seguridad para enseñarle al estudiante a servir agua caliente?",
+   "opts": [
+    "Instruir al estudiante a colocar su dedo índice en el borde de la taza y servir el agua hasta que se sienta el calor en el dedo, y retirarlo rápidamente o usar un nivelador de agua.",
+    "Promover la idea de que el estudiante debe evitar esta actividad por completo, y en su lugar aprender a solicitar ayuda de manera segura y efectiva cuando sea necesario.",
+    "Supervisar al estudiante mientras pone su mano alrededor de la taza para sentir cuándo cae el agua, retirándose de inmediato al sentir cualquier aumento de calor, y enseñarle a pedir ayuda si es necesario.",
+    "Enseñar al estudiante a contar mientras sirve el agua, permitiéndole tomar conciencia del tiempo y el volumen, y a añadir agua fría para ajustar la temperatura, si sirve más de la mitad de la taza."
+   ],
+   "answer": "A",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 23,
+   "q": "Nos referimos con participación ciudadana a “la acción de involucramiento y colaboración de las y los integrantes de la comunidad educativa en un marco de respeto, permitiendo que la gestión global de la misma cuente con mayores niveles de legitimidad”. Considerando lo anterior, ¿qué estrategia permite garantizar la inclusión efectiva de un estudiante con discapacidad visual y su familia en el marco de la participación ciudadana en la comunidad educativa?",
+   "opts": [
+    "La invitación tanto al estudiante como a su familia a contribuir en la comunidad educativa a su ritmo y de acuerdo a sus posibilidades y deseos.",
+    "La presentación formal del estudiante y su familia en los distintos espacios de la comunidad educativa destacando sus necesidades y desafíos.",
+    "La generación de espacios específicos para atender las demandas y necesidades particulares de el o la estudiante en situación de discapacidad y su familia.",
+    "La accesibilidad asegurada a todas las actividades de la comunidad educativa, considerando cada instancia como un espacio de participación."
+   ],
+   "answer": "D",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 24,
+   "q": "Una estudiante de 12 años que cursa séptimo básico ha manifestado severas dificultades para seguir sus lecturas escolares en sus libros de estudio y ha reprobado todas las evaluaciones de lecturas obligatorias. La estudiante posee el diagnóstico de leucoma moderado OD y catarata OI y está en lista de espera para operación de lente intraocular y trasplante de córnea. Considerando lo anterior, ¿cuál de los siguientes sistemas de lectoescritura es adecuado para trabajar con la estudiante?",
+   "opts": [
+    "Macrotipo.",
+    "Braille.",
+    "Máquina Perkins.",
+    "Pictograma."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 25,
+   "q": "¿Cuál de las siguientes opciones corresponde a un principio del fortalecimiento de la Educación Inclusiva, con enfoque de derecho, en los establecimientos educacionales?",
+   "opts": [
+    "Asegurar el pleno desarrollo de los y las estudiantes en las distintas etapas de su vida, así como el derecho de los padres a escoger el establecimiento de enseñanza para sus hijos e hijas.",
+    "Orientar la construcción de condiciones institucionales, la normativa, proyectos y planes con foco en la acogida y la valoración de las diversidades que resguarden las trayectorias educativas.",
+    "Establecer que los estudiantes con necesidad educativa especial permanente tienen garantizado el derecho a recibir educación inclusiva en todos los niveles de aprendizaje.",
+    "Facilitar medidas de apoyo personalizadas y efectivas en entornos que fomenten al máximo el desarrollo académico y social, de conformidad con el objetivo de la plena inclusión."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 26,
+   "q": "Una estudiante de segundo medio con baja visión secundaria a una catarata congénita, manifiesta que se siente desanimada y alejada de sus compañeros y compañeras. Dice que no puede hacer lo mismo que sus pares y que se siente fea por usar ayudas ópticas todo el tiempo. Dada la situación anterior, ¿qué apoyo requiere la estudiante por parte del equipo docente?",
+   "opts": [
+    "Trabajar el ámbito cognitivo, pues son las distorsiones cognitivas las que afectan emocionalmente a la estudiante y debe ser derivada al psicólogo.",
+    "Trabajar en el ámbito emocional, acompañando a la estudiante en sus actividades sociales junto a sus amigos para recomendar ajustes necesarios en estas instancias.",
+    "Trabajar el ámbito de la autonomía, ya que técnicas de actividades de la vida diaria podrían ayudar a la estudiante a sentir más seguridad impactando directamente en la autoestima.",
+    "Trabajar el ámbito social, ya que la estudiante requiere el apoyo del equipo psicosocial para aceptar su diagnóstico y los cambios de la adolescencia."
+   ],
+   "answer": "D",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 27,
+   "q": "La profesora de Historia, Geografía y Ciencias Sociales de octavo básico pide apoyo para implementar diferentes formas de acción y expresión, destinadas a que una estudiante con baja visión moderada pueda participar de las actividades de la unidad Formación de la sociedad americana y de los principales rasgos del Chile colonial. ¿Cuál de las siguientes estrategias se puede recomendar para entregar diferentes formas de presentación, participación e implicación a la estudiante?",
+   "opts": [
+    "Adecuar todo el material al Braille y al relieve para hacer accesible la participación de la estudiante, apoyar con un video de audiodescripción y preparar actividades de refuerzo para aclarar dudas.",
+    "Clarificar los objetivos, generar un trabajo en grupo donde puedan expresarse a través de texto accesible, voz, video o música, y entregar evaluaciones formativas en el proceso y evaluación final con retroalimentación.",
+    "Permitir que la estudiante cree sus propios objetivos y diferenciar los niveles de dificultad en el trabajo. Entregar guías en macrotipo para el estudio en casa y mejorar así el rendimiento académico.",
+    "Presentar la materia con un tamaño, letra y contraste adecuados a la visión funcional de la estudiante. Facilitar destacadores para que pueda trabajar el texto y relacionar las ideas fuerza con colores."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 28,
+   "q": "Un estudiante con ceguera total, cuyos antecedentes escolares indican que maneja el uso del bastón en sus técnicas básicas, ingresa al Programa de Integración Escolar (PIE) del liceo. Considerando el contexto, ¿qué áreas sería imprescindible considerar en su Evaluación Diagnóstica Integral?",
+   "opts": [
+    "Evaluación psicológica en relación con la aceptación de la condición visual y habilidades sociales, lo que permite determinar los apoyos en esta área, considerando que es un estudiante nuevo en el establecimiento.",
+    "Evaluación de las actividades de la vida diaria, pues es necesario ver la autonomía e independencia que posee el estudiante para poder determinar los apoyos que se le entregarán con relación al enriquecimiento del currículum.",
+    "Evaluación de la lectura y escritura en Braille, ya que es un estudiante ciego y se deben evaluar las debilidades y fortalezas que presenta en relación con el sistema de escritura y lectura en Braille.",
+    "Evaluación de la orientación y movilidad, ya que ingresará a un establecimiento nuevo, donde no conoce la infraestructura, junto con realizar un diagnóstico para evaluar las técnicas que maneja."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 29,
+   "q": "Para iniciar el trabajo con Soledad, una nueva estudiante de tercero básico con baja visión secundaria a nistagmus bilateral, se decide aplicar la “Planilla de observación de conductas visuales”. ¿Qué antecedente sobre la estudiante debe buscar recoger el docente que aplica esa pauta?",
+   "opts": [
+    "Funciones visuales ópticas, ópticas perceptivas y perceptivas visuales.",
+    "Actitud hacia la visión, empleo de ayudas visuales, abordaje de la técnica visual.",
+    "Agudeza visual, visión próxima, memoria visual e impresión diagnóstica.",
+    "Coordinación visomotora, constancia perceptual y percepción figura-fondo."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 30,
+   "q": "Una estudiante de 7 años con diagnóstico de retinopatía del prematuro, se demuestra pasiva frente al aprendizaje, evitando constantemente las actividades de lectura y escritura, se para constantemente durante la clase y parece torpe al manipular objetos. ¿Cuál de las siguientes pautas sería apropiado aplicar para evaluar las adecuaciones de acceso necesarias para la estudiante?",
+   "opts": [
+    "Evaluación de funcionamiento visual.",
+    "Test de entrenamiento viso-espacial.",
+    "Planilla de observación de conductas visuales.",
+    "Lista de valoración funcional de la visión."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 31,
+   "q": "De acuerdo con el Decreto N° 83/2015, ¿qué criterios se deben considerar para generar adecuaciones curriculares de acceso?",
+   "opts": [
+    "Organización del entorno, ajustes en los tiempos y horarios, variadas formas de presentación de la información y de respuestas.",
+    "Formas de participación, expresión y comunicación, y flexibilización de los tiempos establecidos en el currículum para el logro de los aprendizajes.",
+    "Ajustes al grado de complejidad de un contenido y uso de ayudas técnicas que permitan evaluar a través de diferentes formas.",
+    "Jerarquización de determinados contenidos que se consideran básicos e imprescindibles o la incorporación de otros no previstos en las bases curriculares."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 32,
+   "q": "¿Cuál de las siguientes opciones es una característica fundamental del enfoque biopsicosocial?",
+   "opts": [
+    "Se basa en la integración de hallazgos clínicos, por lo que es reduccionista, considerando un dualismo “mente - cuerpo”.",
+    "Se basa en el resultado de la interacción del individuo con su medio social y cultural en un momento histórico determinado.",
+    "Se basa en la atención integral, reconociendo los derechos humanos, con énfasis en la interacción de la persona con discapacidad y su ambiente.",
+    "Se basa en el desarrollo integral, de acuerdo con las características individuales de una manera significativa y en actividades cotidianas."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 33,
+   "q": "¿Qué modelos o enfoques educativos integran como eje principal a la familia en el desarrollo de habilidades para la vida?",
+   "opts": [
+    "Modelo sistémico y modelo biopsicosocial.",
+    "Modelo médico y modelo sistémico.",
+    "Modelo médico y modelo categórico.",
+    "Modelo clínico y modelo biopsicosocial."
+   ],
+   "answer": "A",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 34,
+   "q": "Un profesor comenta al equipo de aula que debe apoyar a un estudiante que presenta Necesidades Educativas Especiales de tipo permanente, pues ha observado que no consigue relacionarse con sus compañeros de forma adecuada. Al conversar con el estudiante menciona que tiene mucha ira cuando se burlan de él y no logra controlar sus reacciones frente a los compañeros. Los profesores mencionan que han presenciado situaciones de agresividad por parte del estudiante hacia sus compañeros. Considerando lo anterior, ¿qué factores del enfoque biopsicosocial son pertinentes abordar con el estudiante?",
+   "opts": [
+    "Factor biomédico y factor social.",
+    "Factor psicológico y factor fisiológico.",
+    "Factor social y factor psicológico.",
+    "Factor social y factor cultural."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 35,
+   "q": "En un primero básico de un establecimiento hay una estudiante con discapacidad visual que debe iniciar el proceso de la lectoescritura con el sistema Braille. Según lo anterior, ¿qué aspectos específicos hay que evaluar antes de iniciar el proceso de lectoescritura de la estudiante?",
+   "opts": [
+    "Percepción táctil, auditiva, coordinación psicomotora, orientación espacial en espacios abiertos y cerrados, y definición de texturas.",
+    "Percepción táctil-kinésica, auditiva, relación de las partes y el todo, orientación espacial en espacios abiertos y cerrados, y memoria.",
+    "Percepción de formas, uso adecuado de las manos, control postural, memoria auditiva y orientación espacial en general.",
+    "Discriminación táctil de formas y texturas, coordinación bimanual, control postural y conceptos espaciales sobre orientación dentro de la hoja de trabajo."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 36,
+   "q": "Una estudiante, trasladada de establecimiento, se acaba de incorporar a segundo básico. Presenta aniridia congénita diagnosticada a los pocos días de su nacimiento. En observación general, el docente registra que la alumna tiene problemas de equilibrio, presenta características de hipotonía, y aún no ha definido lateralidad. Considerando lo anterior, ¿cuál es el principal ámbito de intervención educativa que debe abordar el docente?",
+   "opts": [
+    "El desarrollo psicomotor.",
+    "El desarrollo emocional.",
+    "El desarrollo familiar.",
+    "El desarrollo salud personal."
+   ],
+   "answer": "A",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 37,
+   "q": "Una estudiante de primero básico, en su proceso de aprendizaje de la lectoescritura, está incorporando una nueva consonante. ¿Cuáles son las funciones ejecutivas básicas que requiere la estudiante para integrar este nuevo aprendizaje?",
+   "opts": [
+    "Memoria, atención y concentración, y control de impulsos.",
+    "Atención y concentración, memoria y manejo de emociones.",
+    "Memoria de trabajo, control inhibitorio y flexibilidad cognitiva.",
+    "Memoria de trabajo, lenguaje y comunicación, y manejo de emociones."
+   ],
+   "answer": "C",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 38,
+   "q": "La profesora diferencial está realizando los apoyos a un estudiante con discapacidad visual, ceguera, que egresó de octavo. El estudiante es autónomo, muy hábil con las tecnologías y con altas expectativas de continuar estudios superiores en alguna carrera de idiomas. Considerando estos antecedentes, ¿cuál es el programa específico para discapacidad visual que puede recomendar la profesora a este estudiante con el fin de ayudarlo a acceder a la información y comunicarse eficazmente?",
+   "opts": [
+    "Programa Supernova® para acceder a la información en distintos dispositivos, pues es compatible con tablets y laptops con pantallas táctiles.",
+    "Programa Zoom–Text® que permite acceder a la información escrita, además de ser configurable en varios idiomas.",
+    "Programa Dragon Naturally Speaking® para el reconocimiento de voz que permite dictar textos, además de ser configurable en varios idiomas.",
+    "Programa lector de pantalla Non Visual Descop Access® (NVDA) que se instala en cualquier dispositivo, además de ser configurable en diferentes idiomas."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 39,
+   "q": "De acuerdo con el Decreto N°170/2009, ¿cuáles son los principales procedimientos e instrumentos a considerar en el proceso de evaluación diagnóstica integral de un estudiante con ceguera?",
+   "opts": [
+    "Entrevista a la familia y a los profesores de asignatura, aplicación de pauta de contenidos académicos, revisión del informe médico, antecedentes sociales e informe de evaluación psicopedagógica.",
+    "Entrevista a la familia, anamnesis, evaluación pedagógica de acuerdo al curso en que se matricule, revisión de antecedentes escolares y médicos, derivación a especialista cuando corresponda.",
+    "Anamnesis, entrevista del trabajador social a la familia, informe de profesionales de salud, informe psicológico, revisión de antecedentes escolares, derivación a especialista cuando corresponda.",
+    "Evaluación pedagógica de los profesores del curso en que se matricula, revisión de antecedentes sociales y médicos, entrevista a la familia y derivación a profesionales de la salud cuando corresponda."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 40,
+   "q": "“Considerar como fundamentales los aspectos comunicativos y funcionales del lenguaje, el uso de operaciones matemáticas y resolución de problemas, y los procedimientos y técnicas de estudio”. En el contexto del Decreto N° 83/2015, ¿a qué criterio de adecuación curricular corresponde el anterior?",
+   "opts": [
+    "Eliminación de aprendizajes.",
+    "Priorización de Objetivos de Aprendizaje y contenidos.",
+    "Enriquecimiento del currículum.",
+    "Graduación de nivel de complejidad."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 41,
+   "q": "“Los mensajes de censura influyen negativamente en la disponibilidad y en el grado de participación de las familias, por lo que se provoca una ruptura del verdadero trabajo conjunto, que puede generar en los padres una especie de desesperanza aprendida que no hace sino añadir soledad a su dolor y a sus esfuerzos, potenciando en ellos la percepción de que no ejercen ningún control en este aspecto importante de sus vidas: ayudar a sus queridos hijos a crecer”. (Vecilla, 2008). Considerando el enfoque ecológico funcional, ¿cuál de las siguientes estrategias debe aplicar un o una docente especialista en discapacidad visual frente a la problemática descrita anteriormente?",
+   "opts": [
+    "Generar espacios para crear vínculos en el que los padres, madres o cuidadores se sientan seguros, comprendidos y confiados, mejorando así la autoeficacia familiar.",
+    "Trabajar conjuntamente con los padres y madres programas de acompañamiento estandarizados, que los orienten a la aceptación de sus hijos.",
+    "Centrarse en mejorar la evolución personal del niño con discapacidad visual grave, ya que el trabajo con familia y comunidad corresponde a los profesionales de desarrollo psicosocial.",
+    "Otorgar a padres y madres una guía de actividades basada en el desarrollo evolutivo infantil, para que puedan vincularse con su hijo en el hogar."
+   ],
+   "answer": "A",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 42,
+   "q": "“Se producen en situaciones en las que no hay espacio suficiente para andar en paralelo, uno al lado del otro. El guía mueve su brazo hacia su propia espalda y la persona ciega toma la muñeca del guía quedando justo atrás de él”. ¿A qué técnica corresponde la descripción anterior?",
+   "opts": [
+    "Cambio de lado.",
+    "Protección baja.",
+    "Lugar angosto.",
+    "Toma y contacto."
+   ],
+   "answer": "C",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 43,
+   "q": "En un establecimiento regular con Programa de Integración Escolar, se matricula un estudiante ciego a primero básico, para quien se decide realizar un Plan de Apoyo Individual (PAI), en el cual se trabajará el sistema Braille. Según el Decreto N° 83/2015, ¿qué criterio de adecuación curricular de objetivos se debe utilizar?",
+   "opts": [
+    "Graduación del nivel de complejidad.",
+    "Priorización de Objetivos de Aprendizaje.",
+    "Enriquecimiento del currículum.",
+    "Temporalización."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 44,
+   "q": "¿En cuál de las siguientes situaciones se debe recomendar el uso del bastón corto a un estudiante en situación de discapacidad visual?",
+   "opts": [
+    "Cuando esté en lugares abiertos y planos sin peligro de tropezar.",
+    "Cuando esté en lugares cerrados poco transitados por otras personas.",
+    "Cuando esté en lugares abierto o cerrados muy transitados por otras personas.",
+    "Cuando esté en lugares abiertos con poca gente transitando."
+   ],
+   "answer": "C",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 45,
+   "q": "El equipo docente de Química y Física ha diseñado materiales para las y los estudiantes ciegos del establecimiento, y solicitan una evaluación para determinar si el material cumple con el objetivo perseguido. ¿Qué aspectos específicos del material deben ser evaluados?",
+   "opts": [
+    "Si el material es resistente, si tiene un tamaño adecuado para ser tocado con ambas manos, si es una representación fiel de lo visual, si fue presentado y descrito a los y las estudiantes con ceguera antes de su uso, si incluye simbología Braille y si es necesario el uso de texturas.",
+    "Si el material es resistente y no peligroso, si es una copia exacta del modelo visual, si el tamaño no excede el de una plana oficio, si utiliza una de variadas texturas y, si es posible, si es un material de reciclaje con una textura agradable.",
+    "Si las líneas del material tienen un sobre relieve significativo, si tienen variedad de texturas, si fue presentado con anterioridad a los y las estudiantes con ceguera para que lo conozcan y puedan manipularlo con seguridad, y si incluye una guía explicativa de la representación.",
+    "Si el material es duradero y seguro, si proporciona una representación táctil del modelo visual, si incluye una guía explicativa en Braille y, si es necesario, si cuenta con texturas variadas y diferenciables."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 46,
+   "q": "Un docente que debe fomentar el desplazamiento autónomo de su estudiante con discapacidad visual, ¿qué estrategia puede aplicar para mejorar las habilidades de orientación y movilidad de su estudiante?",
+   "opts": [
+    "Fomentar la estimulación auditiva mediante cuentos infantiles enfocados en la movilidad autónoma, usando a los protagonistas como ejemplos a seguir.",
+    "Incentivar el uso de puntos de referencia físicas y auditivas en su entorno cotidiano, tales como muebles, paredes, olores o ruidos para trasladarse en la casa o el colegio.",
+    "Propiciar el uso de bastón blanco desde una edad temprana para que el estudiante sienta esta herramienta como familiar y parte de su vida diaria.",
+    "Fomentar la exploración autónoma del entorno en respuesta a su curiosidad por el medio ambiente, facilitando un aprendizaje significativo."
+   ],
+   "answer": "B",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 47,
+   "q": "Teniendo en cuenta las siguientes acciones propuestas por el equipo de aula para un estudiante con discapacidad visual: De acuerdo con los principios del Diseño Universal para el Aprendizaje (DUA), ¿qué justificación se puede dar a la implementación de estas estrategias?",
+   "opts": [
+    "Proporcionan diferentes opciones que optimizan lo que es relevante, valioso, importante y motivador para el alumno.",
+    "Ofrecen opciones que fomentan la toma de decisiones autónoma del alumno, la satisfacción con los logros alcanzados y la vinculación con su propio aprendizaje.",
+    "Establecen exigencias de diferente naturaleza y niveles de dificultad para completar con éxito la tarea, así como una amplia variedad de tareas y recursos disponibles.",
+    "Crean un clima de apoyo y aceptación en el aula, que reduce la sensación de inseguridad y que ofrece diferentes niveles de estimulación sensorial."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 48,
+   "q": "Cuando un estudiante ciego de sexto básico está aprendiendo a calcular el área de varias figuras geométricas, ¿qué conjunto de herramientas sería el más apropiado proporcionarle para apoyar su aprendizaje?",
+   "opts": [
+    "Ábaco soroban, calculadora parlante y estuche de dibujo.",
+    "Caja aritmética, ábaco soroban y adecuación al Braille.",
+    "Calculadora parlante, adecuación al relieve y caja aritmética.",
+    "Estuche de dibujo, adecuación sobre relieve y cuerpos geométricos en 3D."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 49,
+   "q": "Una estudiante con discapacidad visual secundaria a un diagnóstico de microftalmia congénita en el ojo izquierdo y glaucoma congénito en ojo derecho, se está preparando para una evaluación mediante “exposición de contenidos”. ¿Qué estrategia debe proponer el profesor diferencial para ayudar a la estudiante?",
+   "opts": [
+    "Realizar una presentación (PPT) con el apoyo de un compañero tutor para cambiar las diapositivas y tener las palabras claves para el contenido que más olvida y así apoyarlo verbalmente.",
+    "Realizar una presentación con poco texto e imágenes de alto contraste, memorizar el contenido de las diapositivas e ir cambiándolas sola, usar láminas en macrotipo 30 para seguir el orden de la exposición.",
+    "Realizar una infografía digital con información específica para localizar datos en caso de que quiera hacer mención a algo, usar el computador con lector de pantalla para buscar información olvidada autónomamente.",
+    "Realizar una infografía digital con información global, así no requiere manipular la presentación en caso de que quiera mencionar algo. Ofrecer llevar fichas en Braille con palabras claves en caso de olvidar un contenido."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 50,
+   "q": "Una estudiante con discapacidad visual cursa octavo básico. Tiene buen rendimiento académico en general y en clases de Ciencias Naturales necesita usar la Tabla Periódica. Según lo anterior, ¿qué adecuación debe adoptar el profesor especialista para apoyar a la estudiante?",
+   "opts": [
+    "Realizar una adecuación curricular de acceso en forma de presentación y que un compañero o el profesor le dicte el valor o la información necesaria de la Tabla Periódica cada vez que desarrolle la actividad que la requiera.",
+    "Realizar una adecuación curricular de contenidos, darle una explicación verbal de la información de la Tabla Periódica para que la estudiante pueda comprender su contenido.",
+    "Realizar una adecuación de acceso, adaptar la Tabla Periódica al sistema Braille, utilizando texturas entre otras técnicas, brindando mayor tiempo en la resolución de los ejercicios para asegurar su participación en clases.",
+    "Realizar una adecuación curricular de contenidos, adaptar la Tabla Periódica, utilizando texturas entre otras técnicas, y bajando el nivel de exigencia en la resolución de ejercicios."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 51,
+   "q": "Un estudiante en práctica de Educación Diferencial debe realizar una infografía creativa y accesible para un curso en la asignatura de Lenguaje y Comunicación. Dos de los estudiantes del Programa de Integración Escolar (PIE) requieren adecuaciones curriculares, estos son: un alumno con discapacidad visual por impedimento visual cortical y un alumno con anoftalmia bilateral. Considerando el contexto anterior, ¿cuál de los siguientes tipos de infografía sería adecuado que elabore la practicante para asegurar la accesibilidad para ambos estudiantes?",
+   "opts": [
+    "Infografía digital en formato PDF con texto y descripción de imágenes; e infografía impresa con descripción en Braille e imágenes en relieve.",
+    "Infografía digital con siluetas de las imágenes y poca información; e infografía impresa, con texto en macrotipo 16 e imágenes con alto contraste.",
+    "Infografía digital con poca información y sin uso de imágenes; e infografía impresa, con texto en Braille y con imágenes en relieve.",
+    "Infografía digital en formato texto, con imágenes en alto contraste; e infografía impresa, con imágenes en alto contraste y texto en macrotipo 30."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 52,
+   "q": "Es fundamental que el o la educadora observe de cerca a sus estudiantes de Educación Parvularia para detectar posibles problemas de visión y derivar oportunamente al niño o niña a un especialista. Al evaluar la visión de un estudiante, ¿qué comportamientos o respuestas son particularmente importantes de observar?",
+   "opts": [
+    "Respuesta al ser llamado, dirección hacia el interlocutor, preferencia por estar cerca de fuente luminosa y aceptación de las rutinas de higiene.",
+    "Interacción con sus pares y personas cercanas, forma de observar sus juguetes, objetos y dibujos, y sentidos predominantes durante su exploración.",
+    "Comportamiento durante los recreos, desplazamiento, forma de atención en la sala de clases y comprensión de los contenidos trabajados.",
+    "Uso de lápices de diferentes colores, control postural para mantenerse sentado, tiempo que ocupa en realizar las actividades y el orden en que mantiene sus materiales."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 53,
+   "q": "Un docente asume por primera vez una jefatura de curso en un tercero básico de una escuela rural. En la primera reunión con el equipo de aula, le informan sobre acciones que deberá considerar en orden de prioridad, pues es un curso que necesita mucho apoyo en los procesos de enseñanza aprendizaje. Las acciones son las siguientes: En el mismo orden solicitado al profesor, ¿cuáles son los principios del Diseño Universal del Aprendizaje que deberá trabajar con el curso?",
+   "opts": [
+    "Múltiples medios de motivación y compromiso, múltiples medios de acción y expresión, y múltiples medios de presentación y representación.",
+    "Múltiples medios de presentación y representación, múltiples medios de motivación y compromiso, y múltiples medios de acción y expresión.",
+    "Múltiples medios de motivación y compromiso, múltiples medios de presentación y representación, y múltiples medios de acción y expresión.",
+    "Múltiples medios de acción y expresión, múltiples medios de motivación y compromiso, y múltiples medios de presentación y representación."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 55,
+   "q": "En un establecimiento, un estudiante presenta movimientos oculares rápidos e involuntarios, además de ser repetitivos. Estos movimientos son horizontales; generalmente, inclina su cabeza para mirar. Por otro lado, una estudiante presenta una desviación ocular de forma que se pierde el paralelismo de ambos ojos, lo que le provoca visión doble, disminución de la percepción de profundidad, así como una alteración visual estética. Considerando el mismo orden de cada estudiante expuesto, ¿qué alteración de motilidad ocular presentan ambos estudiantes?",
+   "opts": [
+    "Ambliopía estrábica y diplopía.",
+    "Miopía magna y ambliopía estrábica.",
+    "Nistagmus y estrabismo.",
+    "Diplopía y miopía magna."
+   ],
+   "answer": "C",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 56,
+   "q": "Para enseñar las técnicas de bastón blanco, estas deben ser explicadas con claridad a las y los estudiantes. Considerando esto, ¿cuál de las siguientes opciones presenta una explicación del “arco con bastón blanco”?",
+   "opts": [
+    "Es una línea imaginaria que te puede orientar a través de tu ruta y donde encontrarás algunos puntos de referencia.",
+    "Es el movimiento que efectúas con el bastón, realizando un semicírculo de derecha a izquierda, con el solo movimiento de la muñeca, más o menos del ancho de tus hombros.",
+    "Es cuando recoges el bastón hacia el cuerpo y lo puedes utilizar cuando transitas por espacios con mucha afluencia de público.",
+    "Es cuando tocas con el bastón una vez la pared y después das un toque con el bastón a la altura del hombro izquierdo y otro a la altura del hombro derecho, usándolo para seguir la línea de edificación."
+   ],
+   "answer": "B",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 57,
+   "q": "Un estudiante de cuarto básico presenta hipermetropía con corrección y albinismo ocular. La profesora diferencial debe realizar las adaptaciones de accesibilidad y se reúne con la profesora de Educación General Básica para dar las indicaciones generales. Según el diagnóstico del estudiante, ¿cuál de las siguientes estrategias facilitaría su participación y aprendizaje en el contexto escolar?",
+   "opts": [
+    "Intencionar el uso de sala en primer piso, adecuando el espacio sin información en paredes que afecten la percepción y discriminación visual del estudiante. Alta iluminación natural, idealmente con luz directa a la pizarra, permitiendo que pueda ver con más detalles la información de la profesora.",
+    "Intencionar el uso de sala con una adecuada iluminación indirecta. Evitar tareas que impliquen visión de detalles, adecuar tiempos en tareas que impliquen visión de cerca. Engrosar las líneas en tablas, dibujos, utilizar lápices de punta gruesa y oscura. Facilitar el uso de atril.",
+    "Intencionar el uso de sala con una adecuada iluminación directa. Evitar tareas que impliquen, en visión de cerca, detalles o líneas muy finas. Engrosar las líneas en tablas y dibujos. Utilizar Tablet, celular o computador para tomar notas, estudiar y buscar información.",
+    "Intencionar el uso de sala con una alta iluminación natural y luz cálida directa para las actividades en papel. No realizar tareas que impliquen visión de detalles (imágenes, gráficos, etc.) en papel. Proporcionar la información en un computador con accesibilidad."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 58,
+   "q": "Una estudiante presenta condición visual de baja visión, con diagnóstico de catarata congénita bilateral y nistagmus. Tiene una familia comprometida, pero su madre es muy sobreprotectora, lo que repercute en que su hija sea insegura, tímida y poco sociable. La estudiante no utiliza sus ayudas ópticas, a pesar de tenerlas, ya que su madre le acompaña, ayuda y asiste en todo lo que esté a su alcance. Actualmente, su profesor diferencial está trabajando la autonomía de la estudiante y la socialización con sus pares. Por lo anterior, le aconseja a la apoderada que su hija se traslade sola al colegio. Según los antecedentes antes expuestos, ¿qué medida de accesibilidad sería conveniente para la estudiante?",
+   "opts": [
+    "Asignar a la estudiante una o un compañero tutor que la guíe en la toma de autobús y así se puedan ir juntos al colegio, dejando de a poco el acompañamiento de la madre.",
+    "Entrenar a la estudiante en el uso de telescopio, para que pueda leer carteles de autobuses y así poder trasladarse autónomamente.",
+    "Trabajar con la estudiante su orientación y movilidad, aprendiéndose el recorrido de memoria y los horarios del autobús que necesita.",
+    "Instruir a la estudiante sobre el uso de la aplicación de geolocalización, para así poder trasladarse autónomamente."
+   ],
+   "answer": "B",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 59,
+   "q": "Un estudiante con discapacidad visual secundaria a una toxocariasis y desprendimiento de retina, demuestra altas capacidades en Matemática, por lo que la docente decide realizar un “campeonato de Matemática” con reglas, para que pueda participar bajo las mismas condiciones que sus compañeros y compañeras y proyectar su participación en campeonatos a nivel comunal. ¿De qué forma propondría organizar este “campeonato de Matemática” para garantizar la accesibilidad e igualdad de condiciones para este estudiante?",
+   "opts": [
+    "Proporcionar a las y los participantes las preguntas de los ejercicios en papel, con una versión en Braille para el alumno con discapacidad visual.",
+    "Facilitar a las y los participantes un computador con acceso solo a ejercicios matemáticos del campeonato para que el alumno con discapacidad visual tenga un software con sintetizador de voz.",
+    "Proveer a cada participante una calculadora, la cual podrán utilizar según la necesidad de cada quien y al alumno con discapacidad visual le entregarán una calculadora parlante.",
+    "Realizar ejercicios mentales para todo el curso, incluido el alumno con discapacidad visual. No se entregará apoyo visual ni material en concreto, como lápices o cuadernos."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 60,
+   "q": "Un estudiante con diagnóstico queratocono, de condición visual baja visión, fue recientemente operado de uno de sus ojos con un trasplante de córnea. Según la evaluación integral inicial, se determinaron apoyos, tanto de adecuaciones de acceso y al currículum, así como los apoyos de profesionales, especialmente de psicólogo para la aceptación a su condición visual. Al realizar la re-evaluación anual del estudiante, ¿qué acciones deben realizarse para recomendar su continuidad o egreso del Programa de Integración Escolar?",
+   "opts": [
+    "Analizar los avances en el aspecto curricular, considerar el informe del psicólogo por la aceptación a su condición y verificar la eficacia de las adecuaciones de acceso con los profesionales del programa de baja visión, considerando que fue intervenido solo un ojo.",
+    "Analizar el progreso curricular, evaluación del programa de baja visión, revisar el diagnóstico actualizado del médico oftalmólogo, considerando el informe del psicólogo sobre su proceso emocional.",
+    "Aplicar las mismas pruebas de evaluación del diagnóstico pedagógico y comparar con los resultados del ingreso; de acuerdo con este análisis, el equipo multiprofesional debería tomar la decisión sin considerar la intervención quirúrgica, ya que fue monocular.",
+    "Solicitar evaluación en el programa baja visión, considerar si requiere de ayudas no ópticas y otras adecuaciones de acceso que facilitan su desempeño visual, ya que se debe considerar la visión de ambos ojos y analizar el progreso curricular."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  }
+ ],
+ "pendientes": [
+  54
+ ]
+}

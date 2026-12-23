@@ -1,0 +1,686 @@
+{
+ "año": 2022,
+ "cuadernillo": "EE-DEFVIS(22).pdf",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 D 2 A 3 C 4 C 5 C 6 C 7 B 8 B 9 B 10 D 11 A 12 A 13 C 14 A 15 C 16 A 17 A 18 C 19 B 20 B 21 D 22 C 23 C 24 D 25 A 26 C 27 B 28 B 29 B 30 D 31 B 32 C 33 D 34 C 35 B 36 C 37 D 38 C 39 D 40 C 41 C 42 B 43 D 44 A 45 B 46 C 47 C 48 C 49 A 50 B 51 B 52 D 53 A 54 B 55 D 56 B 57 A 58 C 59 C 60 B",
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "¿Cuál de las siguientes opciones corresponde a la definición de ”Discapacidad” desde el Enfoque Biopsicosocial?",
+   "opts": [
+    "Es una situación que presenta múltiples desventajas para una persona determinada, como consecuencia de que tiene una o más deficiencias o discapacidades, las cuales restringen u obstaculizan el desempeño de un rol que debería ser normal para su contexto; considerando su edad, sexo y los factores sociales y/o culturales que coexisten.",
+    "Es la condición en que se encuentra una persona y que es producida por una enfermedad, trauma o una condición de salud determinada; necesita cuidados médicos y/o tratamientos individuales realizados por profesionales. Este tratamiento tiene como propósito conseguir la cura de esta condición o bien, que la persona tenga un cambio en su conducta y se adapte mejor.",
+    "Es un fenómeno que principalmente tiene un origen social y que se enfoca en la integración plena de todas las personas en la sociedad, de esta forma no se considera como un atributo propio de una persona, sino que se percibe como una compleja agrupación de circunstancias que son fundamentalmente generadas por el contexto social en el que se desenvuelve la persona.",
+    "Es un fenómeno multidimensional, en el cual existe una interacción multidireccional entre una persona y el contexto socioambiental en el que se desenvuelve. Esto quiere decir que hay una interrelación entre la salud de la persona, las actividades que puede realizar y su verdadera participación en estas con los factores medioambientales que podrían actuar como barreras o ayudas."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 2,
+   "q": "¿Cuál de las siguientes acciones es necesaria para la implementación del Enfoque Ecológico Funcional en el proceso de elaboración del PACI de un o una estudiante?",
+   "opts": [
+    "Fortalecer el trabajo de aprendizajes básicos según el impacto que tienen en el proyecto de vida del o la estudiante.",
+    "Priorizar el trabajo con objetivos de aprendizajes transversales que potencien el desarrollo de habilidades sociales.",
+    "Establecer el trabajo de habilidades de la vida diaria basándose en las expectativas de la familia frente al desarrollo del o la estudiante.",
+    "Eliminar los objetivos de aprendizaje que abordan las habilidades lingüísticas más complejas según las evaluaciones de los distintos profesionales."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 3,
+   "q": "¿Cuál de los siguientes enunciados corresponde a uno de los principios que sustentan los modelos basados en la diversidad y la inclusión?",
+   "opts": [
+    "El desarrollo de métodos de evaluación de las discapacidades permite caracterizarlas de forma más completa.",
+    "La calidad y cantidad de aprendizaje depende directamente de las características de desarrollo que presente el estudiante.",
+    "Los factores ambientales y la respuesta educativa se consideran fundamentales en el proceso de aprendizaje de un estudiante.",
+    "Conocer la etiología de los requerimientos de apoyo que presenta un estudiante permite establecer dispositivos de apoyo adecuados."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 4,
+   "q": "El esfuerzo del Estado chileno por incorporar principios inclusivos en las escuelas se alinea con otras leyes basadas en un enfoque de derecho. ¿Cuál de las siguientes medidas responde al Enfoque de derecho?",
+   "opts": [
+    "La incorporación de la subvención especial diferencial.",
+    "La creación de grupos diferenciales en escuelas regulares.",
+    "El establecimiento de medidas contra la discriminación arbitraria.",
+    "El desarrollo de un currículum predeterminado para estudiantes con NEE."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 5,
+   "q": "¿Cuál de las siguientes opciones explica por qué la educación inclusiva asume un “modelo social” para atender la diversidad?",
+   "opts": [
+    "Porque la inserción de las personas con discapacidad crea una sociedad más justa.",
+    "Porque las personas con discapacidad han sido las más marginadas en la sociedad.",
+    "Porque el sistema educativo desprovee de apoyos para la inserción de todas las personas.",
+    "Porque la sociedad excluye a las personas con discapacidad de las escuelas regulares."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 6,
+   "q": "Lea la siguiente afirmación: “Aunque el cerebro no deje de aprender durante toda la vida, es en la primera infancia que, a nivel neurológico, se establecen las bases o estructuras para todo aprendizaje posterior”. Considerando la teoría de la neuroplasticidad cerebral, ¿cuál de las siguientes premisas explica esta afirmación?",
+   "opts": [
+    "Se genera el crecimiento de las estructuras cerebrales y craneales.",
+    "Se desarrollan procesos de migración neuronal de especialización de neuronas.",
+    "Se produce un crecimiento de las dendritas y el aumento de las conexiones entre las neuronas.",
+    "Se origina la sinaptogénesis o poda neuronal en zonas cerebrales necesarias para el desarrollo y crecimiento."
+   ],
+   "answer": "C",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 7,
+   "q": "En el marco de un Enfoque inclusivo, ¿cuál es el principal aporte del Decreto N°67/2018 a los procesos de evaluación?",
+   "opts": [
+    "Asegurar el monitoreo constante y sistemático de los aprendizajes de los y las estudiantes con NEE, mediante la implementación de diversas formas de retroalimentación.",
+    "Procurar que se utilicen diversas formas de evaluación que consideren las distintas características, ritmos, formas de aprender, necesidades e intereses de los y las estudiantes.",
+    "Promover la participación activa de los y las estudiantes en los procesos de evaluación, creando instancias para que puedan involucrarse de forma más directa en sus evaluaciones.",
+    "Permitir la eximición de estudiantes de alguna asignatura del plan de estudio solo si sus dificultades persisten, pese a la implementación de estrategias diversificadas y adecuaciones curriculares."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 8,
+   "q": "¿Cuál de las siguientes normativas establece medidas para la igualdad de oportunidades e inclusión social de las personas con discapacidad que implican que el Estado establezca exigencias de accesibilidad, vele por la realización de ajustes necesarios y prevenga conductas discriminatorias?",
+   "opts": [
+    "Ley N°20.845/15.",
+    "Ley N°20.422/10.",
+    "Decreto Exento N°83/15.",
+    "Decreto Supremo N°170/09."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 9,
+   "q": "Según las orientaciones del Decreto N° 170/2009, ¿qué acción debe desarrollar una o un profesor de educación regular en las tres horas asignadas semanalmente para trabajar en el PIE?",
+   "opts": [
+    "Participar de capacitaciones relacionadas con las NEET que presentan los y las estudiantes de su clase.",
+    "Planificar adecuaciones curriculares pertinentes a los requerimientos de los y las estudiantes con NEET.",
+    "Gestionar la adquisición de recursos de apoyo pertinentes a las necesidades de los y las estudiantes con NEET.",
+    "Realizar reuniones con los y las apoderados para tratar temas socioconductuales que presentan los y las estudiantes con NEET."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 10,
+   "q": "De acuerdo con las orientaciones del Decreto N° 170/2009, ¿cuál de los siguientes procedimientos está contemplado en el proceso de detección y derivación de un o una estudiante para su ingreso a un PIE?",
+   "opts": [
+    "Evaluación fonoaudiológica en la que se apliquen pruebas formales validadas a nivel nacional.",
+    "Evaluación psicopedagógica que determine las necesidades educativas especiales y los apoyos.",
+    "Examen de salud en el cual se descarten problemas de audición, visión u otra condición de salud.",
+    "Observación directa del comportamiento y funcionamiento social del o la estudiante, en el aula y fuera de ella."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 11,
+   "q": "Considerando lo señalado en el Decreto N°170/2009, ¿qué condiciones debe cumplir el instrumento psicopedagógico utilizado por el equipo de aula para determinar el acceso de un estudiante al PIE de un establecimiento?",
+   "opts": [
+    "Validado y pertinente con la cultura del estudiante.",
+    "Integrado y pertinente con los intereses del estudiante.",
+    "Adaptado y pertinente con los aprendizajes previos del estudiante.",
+    "Individualizado y pertinente con el estilo de aprendizaje del estudiante."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 12,
+   "q": "De acuerdo con las orientaciones del Decreto N° 170/2009, ¿cuál de los siguientes documentos se elabora en el proceso de reevaluación de un o una estudiante?",
+   "opts": [
+    "Informe de familia.",
+    "Informe de ingreso.",
+    "Informe fonoaudiológico.",
+    "Informe psicopedagógico."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 13,
+   "q": "En el marco de una educación inclusiva, ¿cuál de las siguientes situaciones expresa con mayor precisión el cumplimiento del Enfoque de Derechos, a partir de los fundamentos de las Bases Curriculares de Educación Parvularia?",
+   "opts": [
+    "Los padres de Catalina, estudiante que presenta una condición de Síndrome de Down, fueron notificados recientemente por el establecimiento al cual postularon a su hija de que el PIE del colegio dispone de cupos para su atención, por lo que podrán matricularla en NT1 el próximo año.",
+    "El equipo de aula de Sofía, estudiante de NT2 que presenta una condición de DI, decide reducir la jornada escolar de la niña, pues durante las actividades realizadas en el último periodo de la mañana, su disposición al aprendizaje disminuye significativamente, lo que afecta su participación.",
+    "Julián, estudiante de NT1, ingresó al establecimiento recién en el mes de septiembre, pues sus padres refieren que su condición de salud le impidió ingresar antes. Sus educadores notan que presenta desafíos en varias áreas, por lo que el equipo de aula decide brindar apoyos para dar respuesta a sus necesidades.",
+    "El Centro de Padres y Apoderados de un establecimiento con PIE gestiona, a través de sus redes de apoyo, sesiones con un terapeuta ocupacional externo para atender las necesidades educativas de Pedro, estudiante de NT2 con diagnóstico de DI, quien presenta dificultades asociadas a un trastorno de integración sensorial."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 14,
+   "q": "Lea la siguiente situación: Un equipo de aula de 3° Básico diseña una clase de Matemática en la que evaluará formativamente el desempeño de los y las estudiantes con respecto a la multiplicación. Para esto, diseñan una experiencia de aprendizaje que atienda a las características y necesidades de apoyo de todo el curso, ofreciendo los recursos necesarios para promover su participación. ¿Cuál de las siguientes experiencias refleja con mayor precisión la aplicación de los principios de accesibilidad y diseño universal de aprendizaje?",
+   "opts": [
+    "Organizan estaciones rotativas para el trabajo de cada habilidad matemática en función de las multiplicaciones, en la que los estudiantes deberán resolver actividades individuales y en equipo utilizando material concreto, pictórico y/o simbólico.",
+    "Solicitan el desarrollo de una guía de trabajo contextualizada según los intereses de los estudiantes sobre resolución de problemas multiplicativos, poniendo a disposición de ellos apoyos gráficos y modelando la resolución con ejemplos al comienzo de la actividad.",
+    "Desarrollan una clase en la que proyectan una situación problemática que involucra la multiplicación, en que los estudiantes deberán explicar la manera en que encontraron la solución. Utilizan la estrategia del “palito preguntón” para asegurar la participación de todos los estudiantes.",
+    "Diseñan una actividad en que se presenten situaciones de compraventa en que deban utilizar la multiplicación. Para asegurar la participación autónoma, la graduación de dificultad será acorde al desempeño del estudiante que presente mayores desafíos en la asignatura."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 15,
+   "q": "Lea la siguiente situación: Sebastián tiene ocho años y estudia en una escuela especial en 1° Básico. Presenta una baja visión moderada de origen cortical y parálisis cerebral espástica. Se comunica a través de señas naturales y sistema de señalización de una alternativa utilizando su dedo. Sus habilidades comunicativas son adecuadas, ya que está conectado con los diversos contextos y se relaciona con sonrisas y gestos en las actividades con sus compañeros y educadoras. Considerando lo anterior y el Decreto N° 83/2015, si Sebastián ingresara a una escuela regular, ¿qué principio para realizar adecuaciones curriculares es el más adecuado para que el estudiante pueda desarrollar las diversas actividades?",
+   "opts": [
+    "Igualdad de oportunidades.",
+    "Calidad educativa con equidad.",
+    "Flexibilidad en la respuesta educativa.",
+    "Inclusión educativa y valoración de la diversidad."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 16,
+   "q": "Lea la siguiente situación: Solange es una estudiante que cursa 7° Básico en un colegio con PIE, presenta un diagnóstico de TDA y otro de epilepsia. Por este último, recibe un tratamiento con corticoides que le ha generado una leve rigidez motora, la cual se evidencia en su escritura, principalmente en la legibilidad, realiza grafemas de gran tamaño y ejerce una fuerte presión al escribir. Frente a esto, el equipo de aula determinó la implementación de una adecuación curricular de acceso que facilite su aprendizaje y participación en el currículum escolar. A partir de lo anterior y de las orientaciones del Decreto N° 83, ¿qué criterios se deben considerar para generar una adecuación curricular de acceso según los requerimientos de la estudiante?",
+   "opts": [
+    "La forma de respuesta debe permitir a la estudiante realizar actividades, tareas y evaluaciones a través de diferentes formas y con la utilización de diversos dispositivos o ayudas técnicas y tecnológicas.",
+    "Los aspectos comunicativos y funcionales del lenguaje, como la comunicación oral o gestual, la lectura y escritura deben considerarse aprendizajes básicos y fundamentales en el desarrollo de la estudiante.",
+    "La organización del entorno debe permitir a la estudiante el acceso autónomo, mediante adecuaciones en los espacios, ubicación y las condiciones en las que se desarrolla la tarea, actividad o evaluación.",
+    "El grado de complejidad de un contenido debe variar, cuando esté por sobre o por debajo de las posibilidades reales de adquisición o cuando dificulte el abordaje de los aspectos esenciales de un objetivo de aprendizaje."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 17,
+   "q": "Según el Decreto N° 83/2015, ¿qué criterio se debe considerar al implementar una adecuación curricular de OA mediante la graduación del nivel de complejidad de estos?",
+   "opts": [
+    "Plantear objetivos que sean alcanzables y desafiantes al mismo tiempo, basados en los objetivos de aprendizajes del currículum nacional.",
+    "Incorporar objetivos no previstos en las Bases Curriculares y que se consideran de primera importancia para el desempeño académico y social.",
+    "Seleccionar objetivos de aprendizaje que se consideran básicos, imprescindibles para su desarrolloy la adquisición de aprendizajes posteriores.",
+    "Destinar un período más prolongado o fraccionado para la consecución y consolidación de ciertos aprendizajes sin que se altere la secuencia de estos."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 18,
+   "q": "Lea la siguiente situación: El profesor de Educación Física y Salud de un 2° Básico trabajó durante el primer semestre el OA: “Practicar juegos o actividades motrices para aprender a trabajar en equipo, asumiendo diferentes roles (respetar al otro, recoger los materiales solicitados o liderar si se le asigna ese rol)”. Para abordar el objetivo, solicitó el apoyo del equipo PIE, ya que un estudiante con TEL presenta desafíos tales como: - No colabora en actividades de orden de materiales. - No sigue las instrucciones de los juegos, no asume roles. - Presenta desafíos en destrezas motoras gruesas como: saltar a pie junto o alternando pies, correr con implementos, entre otros. Considerando la situación presentada, ¿qué criterio es el más apropiado para realizar adecuaciones curriculares de OA que respondan a los requerimientos del estudiante?",
+   "opts": [
+    "Prescindir de todos los elementos del OA que el estudiante ha demostrado que no logra.",
+    "Sustituir temporalmente el OA planificado, reemplazándolo por otro de carácter más simple.",
+    "Secuenciar, con mayor precisión, los niveles de logro con el fin de identificar el nivel de aprendizaje adecuado.",
+    "Eliminar aspectos del OA planeado que no son considerados aprendizajes de base."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 19,
+   "q": "¿Cuál de las siguientes señales corresponde a una evidencia concreta de pérdida de visión en un niño de un año y siete meses?",
+   "opts": [
+    "Preferencias por colores específicos.",
+    "Ausencia de gestos de señalamiento.",
+    "Ausencia de conductas exploratorias.",
+    "Escaso contacto visual con su interlocutor."
+   ],
+   "answer": "B",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 20,
+   "q": "Lea la siguiente situación: Rodrigo, de dos años, es un niño activo sin antecedentes mórbidos en su desarrollo, que asiste a un jardín infantil en su barrio. A su familia y educadoras, les ha llamado la atención la presencia de un fondo blanco al interior de la pupila. Considerando la situación anterior, ¿cuál es la patología ocular y grado de pérdida visual más probable que presenta Rodrigo?",
+   "opts": [
+    "Uveítis – Baja visión.",
+    "Retinoblastoma – Ceguera.",
+    "Glaucoma infantil – Ceguera.",
+    "Desprendimiento de retina – Baja visión."
+   ],
+   "answer": "B",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 21,
+   "q": "Lea la siguiente situación: Karina es una estudiante de 4 medio de un liceo, que presenta desde 5° Básico un diagnóstico de alta miopía, con visión 20/400 en escala de Snellen. Ella se relaciona de forma adecuada con sus pares, manteniendo vínculos de afinidad. Se desenvuelve de manera autónoma y solicita ayuda cuando lo requiere. Según el contexto y desde una perspectiva multidimensional, ¿cuál es la principal implicancia que presenta el diagnóstico de Karina para la entrega de apoyos especializados?",
+   "opts": [
+    "Que debe afianzar el sistema braille para poder desarrollar sus actividades escolares.",
+    "Que requiere iniciar los aprendizajes de las Técnicas de Hoover para su desplazamiento autónomo.",
+    "Que requiere la incorporación de macrotipo, atril y renglón doble remarcado para sus actividades escolares.",
+    "Que debe iniciar los aprendizajes de herramientas tiflotecnológicas para diversificar los medios de comunicación."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 22,
+   "q": "Lea la siguiente situación: Sofía, estudiante de 2 Medio, presenta una visión de 20/400 en la escala de Snellen desde hace cuatro años, producto de una meningitis. Tiene buenas relaciones con sus pares, con quienes suele caminar por el establecimiento asida de sus brazos. Durante la jornada, prefiere grabar en audio las clases, para, posteriormente, en su casa, transcribir en braille algunos apuntes en sus cuadernos, con la ayuda de su madre. Para las evaluaciones, solicita a las y los profesores rendirlas de forma oral, bajo la justificación de que la máquina Perkins es muy bulliciosa para sus compañeros y compañeras y, cuando se le niega esta alternativa, prefiere no rendirlas. Según el contexto anterior y las características de Sofía, ¿qué ámbito de la estudiante requiere un apoyo específico?",
+   "opts": [
+    "Ámbito social.",
+    "Ámbito familiar.",
+    "Ámbito emocional.",
+    "Ámbito académico."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 23,
+   "q": "Lea la siguiente situación: Camilo, de dieciséis años, presenta baja visión y epilepsia con convulsiones del lóbulo frontal. Tiene dificultades a nivel de memoria y atención, además de comunicación poco atingente, lo que genera escasa socialización con sus pares. Al estar dentro de la sala, presenta dificultades con sus compañeras y compañeros. Es muy activo, presumiendo de su extroversión. No soporta los silencios y, cuando los hay y son prolongados, los rompe diciendo lo primero que se le pasa por la cabeza. Considerando el Enfoque Multidimensional, ¿qué dimensión se debe priorizar en el trabajo con Camilo?",
+   "opts": [
+    "Contexto.",
+    "Participación.",
+    "Conducta adaptativa.",
+    "Habilidades intelectuales."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 24,
+   "q": "Lea la siguiente situación: La profesora de un 4° Básico ha comenzado a trabajar con el curso en la asignatura de Ciencias Naturales el siguiente OA: “Identifican estructuras del sistema esquelético como costillas, cráneo, vértebras, columna vertebral, pelvis y fémur”. Uno de sus estudiantes, Maximiliano, tiene amaurosis congénita de Leber, por lo que participa de las clases tomando apuntes de manera autónoma con su máquina Perkins. El estudiante mantiene un trato cordial pero distante con sus compañeros y compañeras, pero participa de manera entusiasta en sus nuevos aprendizajes, aunque presenta desafíos en aquellos que requieren del reconocimiento visual. Por ello, la profesora ha decidido elaborar una estrategia que favorezca el acercamiento de Maximiliano al OA trabajado. ¿Cuál de las siguientes estrategias pedagógicas favorece el aprendizaje de Maximiliano frente al OA abordado por la profesora de este curso?",
+   "opts": [
+    "Etiquetar sobre el cuerpo de otro compañero la localización de las estructuras solicitadas.",
+    "Realizar una infografía con el detalle de cada una de las estructuras del sistema esquelético solicitadas.",
+    "Construir una maqueta de un esqueleto humano con material reciclado para exponerlo frente a la comunidad.",
+    "Utilizar el modelo del esqueleto humano del laboratorio del establecimiento y etiquetar las estructuras solicitadas."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 25,
+   "q": "Lea la siguiente situación: Margarita tiene cuatro años y nació con un coloboma. Su grado de visión es luz, sombras y bultos. Actualmente, se encuentra en la etapa de evaluación diagnóstica individual en una escuela con Programa de Integración Escolar. Considerando el contexto anterior, ¿qué instrumento evalúa su perfil de desarrollo actual?",
+   "opts": [
+    "Proyecto Oregón.",
+    "Escala Callier Azusa.",
+    "Escala de Leonhard.",
+    "Esquema Funcional y de Instrucción"
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 26,
+   "q": "¿Qué factor contextual, relacionado con el clima de aula, favorece de mejor modo el aprendizaje y la plena inclusión de un o una estudiante con discapacidad visual, que ingresa por primera vez a un establecimiento con PIE?",
+   "opts": [
+    "El establecer normas de convivencias claras y para toda la comunidad educativa.",
+    "La creación de un ambiente de respeto y buen trato entre la comunidad educativa.",
+    "La promoción del respeto a la diversidad de todos los y las estudiantes de la escuela.",
+    "El desarrollo positivo de los y las estudiantes mediante acciones transversales y específicas."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 27,
+   "q": "Lea la siguiente situación: El profesor jefe de un 5° básico de una escuela con PIE, quiere enriquecer las relaciones sociales en su curso. Entre sus estudiantes se encuentra Raúl quien presenta ceguera congénita. Antes de planificar una estrategia, el docente pide al curso que contesten la siguiente pregunta: ¿cómo me siento con mis compañeros y compañeras? Raúl responde: “Yo no me siento bien en el curso, es muy bullicioso. No sé quién me habla, lo hacen muy rápido y me cuesta comprenderlos. Me siento solo”. ¿Cuál de las siguientes estrategias favorece el enriquecimiento de las relaciones sociales en este curso y la inclusión de Raúl?",
+   "opts": [
+    "Mostrar al curso, en una jornada de reflexión, testimonios de personas con discapacidad.",
+    "Realizar juegos de roles con el curso, modelando las interacciones necesarias entre estudiantes.",
+    "Pedir a todos los y las integrantes del curso que expresen verbalmente cómo se sienten en su curso.",
+    "Implementar deportes adaptados durante los recreos donde todos los y las estudiantes del curso puedan participar."
+   ],
+   "answer": "B",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 28,
+   "q": "Lea la siguiente situación: María Ignacia es una estudiante de 5° Básico de una escuela con PIE. Presenta ceguera producto de una retinitis pigmentaria avanzada. A nivel socioemocional, evidencia una adecuada interacción con sus pares. El equipo de aula, para la asignatura de Lenguaje y Comunicación, evaluará el objetivo de aprendizaje: “Escribir narraciones de forma clara, creativa y espontánea”. Para ello, la profesora diferencial hace hincapié en la necesidad de realizar adecuaciones de acceso a María Ignacia. Considerando la situación anterior, ¿cuál de las siguientes adecuaciones es la más adecuada para evaluar el logro de aprendizaje de María Ignacia?",
+   "opts": [
+    "Trabajar con un compañero tutor.",
+    "Desarrollar su narración en braille.",
+    "Presentar su narración de manera oral.",
+    "Completar la narración que la docente presenta."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 29,
+   "q": "Lea la siguiente situación: Raimundo, de cinco años, se integró recientemente al NT2 en una escuela con PIE. Su equipo de aula se encuentra evaluando sus habilidades de prebraille, debido a su diagnóstico de ceguera total. Para ello, presentan las siguientes láminas táctiles: Lámina N° 1 Lámina N° 2 Lámina N° 3 Lámina N° 4 Lámina N° 5 Fuente: CECAT de la Universidad Tecnológica Metropolitana. Considerando el proceso de evaluación que se describe en el contexto anterior, ¿cuál es el área del prebraille que se trabaja directamente con los ejercicios de discriminación táctil ilustrados en la imagen?",
+   "opts": [
+    "Secuencias.",
+    "Orientación espacial.",
+    "Barrido táctil sistemático.",
+    "Reconocimiento de cantidad de puntos."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 30,
+   "q": "Lea la siguiente situación: Cristina ingresa, a comienzos de año, al 4° Básico de una escuela con PIE y presenta baja visión moderada. Los y las docentes observan en las actividades de Lenguaje y Comunicación, que lee con lentitud y se evidencian problemas de comprensión lectora. El equipo de aula requiere evaluar las necesidades educativas de la estudiante para diseñar un plan con la finalidad de que ella pueda desarrollar las actividades en conjunto con sus compañeros de curso. ¿Qué instrumento de evaluación de comprensión lectora, adaptado a macrotipo, es el más adecuado para identificar las necesidades de apoyo de la estudiante?",
+   "opts": [
+    "Prueba TEVI-R.",
+    "Prueba Evalúa 4.",
+    "Prueba CLP para 4° Básico.",
+    "Prueba CL-PT para 3° Básico."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 31,
+   "q": "Lea la siguiente situación: En el 4° Básico de una escuela con PIE, participa Nicole, una estudiante de once años, que presenta ceguera total y discapacidad cognitiva moderada. Participa activamente de las situaciones de aprendizaje, mantiene relaciones cordiales con sus pares y docentes, siendo muy dependiente del profesor diferencial. En los recreos, suele jugar en solitario con los bloques que lleva en el bolsillo. Durante las tardes, acompaña a trabajar a su madre en el almacén familiar. Para la asignatura de Matemática, el equipo de aula se ha propuesto evaluar el siguiente OA: “Demostrar que comprenden la adición y la sustracción de números hasta 1.000: usando estrategias personales para realizar estas operaciones; descomponiendo los números involucrados; estimando sumas y diferencias”. De acuerdo con el PACI de Nicole, ella demostrará sus aprendizajes a través de material concreto: “realizar transacciones con dinero, incorporando monedas de 10 y 100 pesos, y billetes de 1.000 y 2.000 pesos”. ¿Qué aspecto del Enfoque Ecológico predomina en la situación descrita?",
+   "opts": [
+    "Las opiniones de la estudiante, sus intereses y expectativas.",
+    "Los ambientes naturales en los que se desenvuelve la estudiante.",
+    "Las interacciones entre la historia personal y el contexto inmediato de la estudiante.",
+    "La participación de la estudiante y su familia en la toma de decisiones respecto de su propuesta curricular."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 32,
+   "q": "Lea la siguiente situación: En 2 Medio de un liceo con PIE participa Daniela, quien presenta amaurosis congénita de Leber. La estudiante utiliza su computador personal en cada clase, toma apuntes y desarrolla las actividades. Además, mantiene relaciones cordiales con sus pares y docentes. Para la asignatura de Lenguaje y Comunicación, el equipo de aula se ha propuesto evaluar el siguiente OA: Formular una interpretación de las obras del Siglo de Oro, considerando la relación de la obra con la visión de mundo y el contexto histórico en el que se ambienta y/o en el que fue creada, ejemplificando dicha relación. Considerando el objetivo planteado, ¿cuál de las siguientes actividades es la más adecuada para evaluar los aprendizajes del curso de Daniela?",
+   "opts": [
+    "Exponer sobre distintos autores del Siglo de Oro.",
+    "Interpretar obras de teatro creadas en el Siglo de Oro.",
+    "Redactar un ensayo sobre las obras más relevantes del Siglo de Oro.",
+    "Realizar un monólogo con los personajes más relevantes del Siglo de Oro."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 33,
+   "q": "Lea la siguiente situación: Moises tiene diez meses de edad y su madre ha solicitado una evaluación oftalmológica para él, debido a que “no la mira fijamente”, ni le llaman mayormente la atención los juguetes que se le presentan. Su diagnóstico es de fibroplasia retrolental. El médico le recomienda asistir a un centro especializado para realizar un Plan de Estimulación Temprana, abordando sus necesidades de apoyo enfocado en la eficiencia visual. De acuerdo con los postulados del Enfoque Ecológico Contextual, ¿cuál de las siguientes acciones es prioritaria en el plan de estimulación temprana de Moises?",
+   "opts": [
+    "Estimular los restos visuales para afianzar la noción de la permanencia del objeto.",
+    "Potenciar el funcionamiento visual y aumentar paulatinamente los tiempos de atención y seguimiento.",
+    "Estimular la retina, mediante luces y sombras contrastantes, ya que es la zona ocular dañada según su diagnóstico.",
+    "Potenciar las conductas visuales que permitan la exploración y manipulación para un mayor vínculo con su entorno."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 34,
+   "q": "Lea la siguiente situación: Juan Pablo es un bebé de diez meses que nació prematuramente siendo diagnosticado con retinopatía del prematuro y hemiparesia leve del hemicuerpo derecho. Su grado de visión actual le permite reconocer a sus padres y hermanos. Alcanza un objeto frente a sus ojos y disfruta de los juegos de luces y colores brillantes cuando le son presentados directamente. La familia se encuentra preocupada por la pasividad de Juan Pablo, ya que no realiza acciones autónomas, manteniéndose muy dependiente del adulto. El equipo de profesoras diferenciales que trabajan en su programa de intervención temprana han organizado en su hogar “El cuartito” de Lilli Nielsen para trabajar estas necesidades de apoyo. ¿ Cuál es la relevancia de incorporar esta estrategia en el programa de intervención temprana de Juan Pablo?",
+   "opts": [
+    "“El cuartito” ofrece un ambiente estimulador, donde el niño puede recibir una variedad de estímulos tanto auditivos como táctiles, favoreciendo el movimiento y la atención al ambiente rico en oportunidades para la interacción.",
+    "“El cuartito”, al ofrecer un ambiente aislado de los sonidos externos, permite al niño la concentración en los sonidos que emiten los objetos y por ello aumenta la frecuencia de desear interactuar con él, ya que no existe interferencia auditiva.",
+    "“El cuartito” favorece el desarrollo de la noción de objeto permanente, ya que, al colocar al niño en horarios establecidos, se observa que comienza a recordar la ubicación espacial de un objeto preferido y realiza un movimiento de prensión de forma autónoma.",
+    "“El cuartito” ofrece estímulos en distintas ubicaciones espaciales, por lo que propone al niño movimientos de ambas manos al frente, a los lados y también de los pies, de manera que el niño al ejercer cualquier movimiento puede encontrarse con una respuesta auditiva o táctil."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 35,
+   "q": "Lea la siguiente situación: Roberto es un estudiante ciego que, recientemente, participa de un taller laboral de gastronomía. La cocina siempre le ha llamado la atención y le gustaría desempeñarse a nivel laboral en esta área. Sin embargo, se siente inseguro respecto de sus habilidades para manipular utensilios cortopunzantes, lo que representa un desafío en su aprendizaje. La profesora diferencial del taller, se ha propuesto trabajar el siguiente objetivo: “Aprender técnicas de seguridad para el corte y manipulación de alimentos para cocinar de manera autónoma y segura”. Lo anterior, sabiendo que debe atender y dar respuesta a la necesidad de apoyo de Roberto. A partir de lo expuesto, ¿cuál es la estrategia más adecuada para abordar el objetivo propuesto?",
+   "opts": [
+    "Utilizar la técnica de mano sobre mano para picar vegetales, siguiendo instrucciones bajo análisis de tarea.",
+    "Usar un protector de dedos, con instrucciones, bajo análisis de tareas para picar vegetales y frutas sobre una tabla.",
+    "Seguir indicaciones orales de un instructor o instructora para pelar y picar vegetales sin una tabla, mediante la discriminación táctil.",
+    "Realizar pequeñas adecuaciones con silicona o goma Eva para delimitar el inicio del filo y posteriormente cortar los alimentos en una tabla."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 36,
+   "q": "Para que una persona de veintiún años, con una ceguera recientemente adquirida, consiga desplazarse en exteriores de manera autónoma, ¿cuál es la primera técnica de orientación y movilidad que se debe trabajar?",
+   "opts": [
+    "Técnica de Hoover.",
+    "Técnica de Encuadre.",
+    "Técnica de Guía Vidente.",
+    "Técnica de Protección Personal."
+   ],
+   "answer": "C",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 37,
+   "q": "Lea la siguiente situación: Hilda tiene dieciocho años y presenta baja visión severa. Es una joven que logra desenvolverse con mediana autonomía dentro de su hogar y, para asistir a distintos lugares fuera de su casa, requiere de la compañía de su hermana mayor. Para aumentar su independencia, ha decidido salir sin compañía utilizando su bastón. Por ejemplo, para salir al almacén de su barrio, desarrolla lo siguiente: percibe su entorno con el bastón, identifica la entrada de su casa y de las casas contiguas, reconoce el final de su cuadra mediante la señal vial para ciegos y gira hacia la izquierda para buscar el poste de electricidad que se encuentra frente a la entrada del almacén. ¿Qué técnica de orientación y movilidad predomina en la situación anterior?",
+   "opts": [
+    "Técnica de Hoover.",
+    "Técnica seguimiento y rastreo.",
+    "Técnica de segmentación de ruta.",
+    "Técnica de reconocimiento de marcas táctiles."
+   ],
+   "answer": "D",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 38,
+   "q": "Lea la siguiente descripción: “El usuario debe unir las manos en el centro del cuerpo, con el dorso hacia fuera, como si se tuviera un vaso entre ellas, ampliando la apertura natural de los brazos”. ¿A qué técnica del uso de bastón corresponde la descripción anterior?",
+   "opts": [
+    "Rastreo.",
+    "Pre-bastón.",
+    "Protección.",
+    "Seguimiento."
+   ],
+   "answer": "C",
+   "area": "Orientación, movilidad y HVD"
+  },
+  {
+   "n": 40,
+   "q": "Lea la siguiente situación: Rafael es un estudiante de 3 Medio de un liceo técnico profesional, de la especialidad de Administración mención Recursos Humanos. Presenta baja visión profunda, debido a un diagnóstico de aniridia. Se caracteriza por tener excelentes relaciones interpersonales con sus pares y docentes. Su rendimiento académico es promedio en relación con su grupo curso, demostrando gran motivación por los aprendizajes relacionados con la especialidad. El equipo de aula para el módulo de desarrollo y bienestar personal, ha decidido trabajar el OA: Presentar formularios y/o documentos, de acuerdo con las normativas exigidas, en las instituciones correspondientes y en los plazos definidos. Para ello, planifican el desarrollo de una simulación de la declaración de renta considerando el Formulario 22 en el laboratorio de computación. Rafael trabajará con un magnificador de caracteres y apuntes en macrotipo para el desarrollo del trabajo. ¿Cuál de las siguientes opciones justifica de mejor modo la implementación de la estrategia detallada para favorecer el acceso a la información, a la comunicación y al aprendizaje de Rafael?",
+   "opts": [
+    "Permite una mediación más directa por parte del docente de asignatura.",
+    "Permite la utilización de apuntes en macrotipo como apoyo para la actividad.",
+    "Permite el uso de herramientas tiflotecnológicas, favoreciendo su autonomía.",
+    "Permite que Rafael trabaje con una iluminación adecuada según sus necesidades."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 41,
+   "q": "Lea la siguiente situación: Fernanda cursa 1° Básico de una escuela con PIE. Su diagnóstico oftalmológico es retinitis pigmentosa y, actualmente, tiene visión tubular, conservando una visión central importante. Es una estudiante muy motivada por sus aprendizajes y se encuentra muy bien integrada a su curso. El año pasado aprendió varias letras y palabras en su jardín infantil. El equipo de aula debe decidir cuáles serán las medidas de accesibilidad para adaptar su material de lectura. Considerando lo anterior, ¿cuál de las siguientes adecuaciones es pertinente para favorecer el acceso a la lectura de Fernanda?",
+   "opts": [
+    "Lectura y escritura utilizando macrotipo.",
+    "Lectura y escritura utilizando el sistema Braille.",
+    "Lectura y escritura con tipo de letra normal o más pequeña.",
+    "Lectura Braille y escritura en atril con cuaderno en macrotipo."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 42,
+   "q": "Lea la siguiente situación: Al 7° Básico de una escuela se integra Natalia, quien presenta un diagnóstico de acromatopsia y nistagmus. El equipo de aula, luego de realizar las evaluaciones iniciales y analizar la información recabada del establecimiento anterior, debe informar a la comunidad educativa sobre las principales medidas de apoyo que requiere la estudiante para progresar en su escolaridad. Considerando la situación anterior, ¿qué medida de accesibilidad es fundamental para facilitar la participación y el aprendizaje de Natalia en este nuevo contexto escolar?",
+   "opts": [
+    "Uso de atril para el trabajo sobre el escritorio de la escuela.",
+    "Iluminación media-baja para alcanzar un buen funcionamiento visual.",
+    "Cuadernos pautados de rayado simple, de doble rayado y cuadriculados.",
+    "Ampliación de la imagen visual de los objetos para poder percibir sus detalles."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 44,
+   "q": "Lea la siguiente situación: Sergio tiene dieciséis años y cursa 3 Medio en un liceo técnico profesional en la especialidad de Agropecuaria. Presenta ceguera adquirida por trauma ocular hace un año. Su proceso de rehabilitación ha sido complejo, tanto en los aspectos emocionales como adaptativos. El equipo de aula estudia los recursos tiflotecnológicos más adecuados para entregar los mejores apoyos para su aprendizaje, ya que este año ha reiniciado sus estudios, considerando que el estudiante en su historia escolar no ha presentado motivación por la lectura y escritura. Considerando la situación de Sergio, ¿cuáles de los siguientes recursos tiflotecnológicos son esenciales para promover su desempeño académico actual?",
+   "opts": [
+    "Celular con Voice Over y SIRI.",
+    "Magnificador de pantalla y OCR.",
+    "Lector de pantalla JAWS y regleta.",
+    "Lector de pantalla NVDA y máquina Perkins."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 45,
+   "q": "Lea la siguiente situación: En 2 Medio el docente de Matemática trabaja el siguiente objetivo de aprendizaje: Interpretar información dada, para graficar funciones. Para desarrollar este objetivo, el profesor sugiere usar distintos programas computacionales. Entre los y las estudiantes del curso, se encuentra Felipe, quien presenta ceguera y al que se le aplican adecuaciones de acceso. Considerando lo anterior, ¿cuál de los siguientes recursos es más adecuado para trabajar con Felipe el objetivo planteado?",
+   "opts": [
+    "Utilizar línea Braille.",
+    "Utilizar el software JAWS.",
+    "Utilizar el software EDICO.",
+    "Utilizar funciones modo accesibilidad."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 46,
+   "q": "Lea la siguiente situación: Matías es un estudiante con baja visión severa que cursa 1 Medio. Evidencia habilidades cognitivas acordes a su edad. Está adquiriendo dominio de las TIC’S y el código braille, en su lectura y escritura. En la clase de Lengua y Literatura, el equipo de aula realiza una actividad abordando el siguiente OA: Aplicar flexible y creativamente las habilidades de escritura adquiridas en clases como medio de expresión personal y cuando se enfrentan a nuevos géneros, investigando las características del género antes de escribir. Según las características de Matías, ¿cuál es el sistema de lectura y escritura más adecuado para realizar la actividad?",
+   "opts": [
+    "Texto en braille y redacción en macrotipo.",
+    "Texto en macrotipo y redacción en braille.",
+    "Texto con sistema audible y redacción en braille.",
+    "Texto con un magnificador de pantalla y redacción en braille."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 47,
+   "q": "Lea la siguiente situación: Rodrigo, estudiante con ceguera congénita, cuyo grado de visión es de bultos de objetos grandes y cercanos, ingresa a NT2 en una escuela con PIE, recibiendo educación formal por primera vez. Sus educadoras evidencian que el estudiante posee un bajo desarrollo semántico de acuerdo con lo esperado para su edad. Considerando el contexto anterior y las características de Rodrigo, ¿cuál experiencia de diversificación de la enseñanza es la más adecuada para que todos las y los estudiantes puedan alcanzar el desarrollo semántico esperado para el nivel?",
+   "opts": [
+    "Los niños y las niñas relacionan diversos cuentos realizando dramatizaciones grupales.",
+    "Los niños y las niñas juegan a describir y descubrir palabras desconocidas de los cuentos.",
+    "Los niños y las niñas exploran materiales concretos, miniaturas, modelando y comentando sus características.",
+    "Los niños y las niñas realizan paseos a los lugares comunitarios, explorando a través del tacto, los objetos nuevos."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 48,
+   "q": "Lea la siguiente situación: Valentina asiste a un 5° Básico de una escuela con PIE. Presenta ceguera congénita y tiene un dominio adecuado de las habilidades de pensamiento lógico matemático y del sistema braille. El equipo de aula se encuentra trabajando el OA: Realizar cálculos que involucren las cuatro operaciones, aplicando las reglas relativas al paréntesis. Para el logro de este objetivo, la estudiante debe leer y escribir los resultados de sus operaciones, según el siguiente ámbito numérico y nivel de complejidad: ¿Cuál es la estrategia didáctica más adecuada para el logro de los aprendizajes de Valentina?",
+   "opts": [
+    "Presentar los signos de paréntesis realizando ejercicios de orientación espacial con los puntos braille correspondientes.",
+    "Presentar los signos de paréntesis utilizando letras que reemplacen a los números y luego realizar la operatoria con números en el ábaco.",
+    "Presentar los signos de paréntesis en la tarea completa subrayando con lápiz de cera el ejercicio, al interior del paréntesis, para el uso del ábaco.",
+    "Presentar los signos de paréntesis en macrocajetín y hacer ejercicios de escritura en braille para posteriormente realizar la operatoria en el ábaco."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 50,
+   "q": "Lea la siguiente situación: En el 1° Básico de un establecimiento con PIE se encuentra Maite, quien presenta un diagnóstico de retinitis pigmentosa. En general, es una estudiante más bien tímida y retraída ante sus pares, que prefiere jugar de forma solitaria con los bloques de su sala de clases. Para desplazarse, utiliza bastón. Es capaz de mantener una comunicación fluida con los y las docentes con los que ha creado vínculo. Para el inicio del proceso de lectura y escritura, el equipo de aula acuerda confeccionar un PACI, indicando que se debe aplicar el criterio de temporalización del aprendizaje en este caso. Según el contexto anterior y el Decreto N° 83/2015, ¿cuál estrategia de trabajo es la más adecuada para que Maite inicie el proceso de lectura y escritura?",
+   "opts": [
+    "Lectura y escritura con regleta y punzón.",
+    "Reconocimiento táctil de macrocajetines braille.",
+    "Herramientas tiflotecnológicas para la lectura y escritura.",
+    "Escritura en doble renglón con atril y apoyo de macrotipos."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 51,
+   "q": "Lea la siguiente situación: Carmen es una estudiante de ocho años que cursa 2° Básico en una escuela con PIE. Se caracteriza por ser alegre y participativa. Presenta ceguera adquirida debido a un retinoblastoma. En el área de Matemática, maneja adiciones y sustracciones hasta el ámbito numérico del cincuenta, utilizando el ábaco y la signografía braille con doble espacio. El equipo de aula observa que aún se encuentra en una etapa de pensamiento concreto y se le dificulta la comprensión de la operatoria de las transformaciones numéricas (mayor, menor, igual, serie numeral, entre otras). Con el fin de andamiar con Carmen la comprensión de abstracciones matemáticas y garantizar que pueda participar en igualdad de condiciones en la adquisición de nuevos conocimientos, el equipo planifica trabajar con ella el siguiente OA: Describir situaciones de la realidad con lenguaje matemático intencionando la conservación de la cantidad. ¿Cuál de las siguientes estrategias favorece el acercamiento de Carmen al lenguaje matemático?",
+   "opts": [
+    "Medir dos cuerdas de igual tamaño. Ubicarlas en línea una abajo de otra. Comparar con la estudiante y decidir que miden lo mismo. Luego ubicar una cuerda en forma de “L” y la otra en línea recta. Preguntar cuál cuerda mide más. Realizar diversas transformaciones y volver a preguntar. Mediar la respuesta correcta.",
+    "Comparar dos grupos de diez fichas. Ubicarlas en línea una arriba de otra, contarlas con la estudiante y decidir que hay la misma cantidad. Luego dar más espacio entre las fichas de abajo, permitir a la estudiante contarlas y señalar dónde hay más fichas. Disponer las fichas en distintas formas. Mediar la respuesta correcta.",
+    "Llenar dos vasos iguales con la misma porción de agua. Comprobar con la estudiante que hay la misma cantidad. Luego presentar un vaso grande y uno chico con técnica mano sobre mano, al mismo tiempo, con ambas manos vaciar el agua en ambos vasos. Preguntar dónde hay más agua. Mediar la respuesta correcta.",
+    "Utilizar seis cubos grandes y doce chicos, ocupando ambos el mismo espacio. Colocar, junto con la estudiante, los cubos chicos sobre los grandes. Explorar con ella los espacios de la construcción. Luego volver a separar los cubos por tamaños y preguntar: “¿ambos cubos, ocupan el mismo espacio?”. Mediar la respuesta correcta."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 52,
+   "q": "Lea la siguiente situación: Francisco presenta ceguera total congénita y cursa 6° Básico en una escuela con PIE. Su rendimiento académico, en comparación con el de sus compañeros y compañeras, está dentro del promedio. Disfruta jugar y conversar con su grupo de amigos. El equipo de aula, para la asignatura de Lenguaje y Comunicación, ha decidido trabajar sobre el siguiente OA: Buscar y comparar información sobre un tema, utilizando fuentes como internet, enciclopedias, libros, prensa, etc., para llevar a cabo una investigación. Para esto, han planificado una salida pedagógica a la biblioteca de la localidad. ¿Qué estrategia favorece la participación y autonomía de Francisco en la actividad?",
+   "opts": [
+    "Asignar un/a compañero/a tutor/a.",
+    "Presentar extractos de textos en braille.",
+    "Realizar lectura compartida a nivel de curso.",
+    "Formar equipos de investigación según afinidad."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 53,
+   "q": "Lea la siguiente situación: Marcelo tiene siete años, presenta una ceguera congénita y cursa 1° Básico en una escuela con PIE. El equipo de aula observa que requiere organización y estructuración mental para enfrentar los diversos desafíos pedagógicos. Actualmente, se quiere abordar el siguiente OA: Observar y clasificar semillas, frutos, flores, tallos, a partir de diversos criterios. Para ello, el equipo debe planificar una estrategia que considere la motivación e interés de Marcelo por su entorno natural. ¿Qué estrategia es la más adecuada para trabajar el OA planteado por el equipo de aula y favorecer el aprendizaje de Marcelo?",
+   "opts": [
+    "Usar elementos concretos de la naturaleza.",
+    "Utilizar láminas táctiles en relieve bidimensional.",
+    "Usar miniaturas de los elementos de la naturaleza.",
+    "Utilizar maquetas que representen los distintos ambientes naturales."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 54,
+   "q": "Lea la siguiente situación: Damián es un estudiante que presenta ceguera y actualmente cursa 8° Básico. Está aprendiendo a utilizar TIC’S y el sistema braille para leer y escribir. El equipo de aula observa que presenta desafíos para establecer relaciones de amistad con sus compañeros y compañeras. El profesor de Ciencias Naturales ha decidido trabajar sobre el siguiente OA: Usar la tabla periódica como un modelo para predecir las propiedades relativas de los elementos químicos basados en los patrones de sus átomos. Para ello, debe desarrollar un plan de acción que considere las características de Damián. ¿Cuál de las siguientes estrategias favorece el logro del objetivo propuesto en Damián?",
+   "opts": [
+    "Confeccionar una tabla periódica adaptada a braille para Damián, que le permita un adecuado acceso a la información.",
+    "Conformar grupos de trabajo, facilitando el material adaptado, con el fin de favorecer el acceso de Damián a la información.",
+    "Proporcionar un computador con lector de pantalla para Damián, con material específico relacionado con el contenido abordado en el objetivo.",
+    "Contar con un compañero tutor que pueda acompañar a los estudiantes que presentan mayores dificultades, específicamente, a Damián."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 55,
+   "q": "Lea la siguiente situación: María Luisa cursa 4° Básico de una escuela con PIE. Presenta baja visión por un diagnóstico de aniridia y nistagmus bilateral horizontal. En la clase de Historia, Geografía y Ciencias Sociales, el equipo de aula trabajará el siguiente OA: Comparan la presencia de características físicas y naturales (como montañas, ríos, desiertos, playas, clima, entre otros) en distintos paisajes de su región. Para ello, el equipo de aula debe planificar una estrategia que favorezca a la participación de María Luisa. ¿Qué estrategia facilita la participación y el logro del objetivo de María Luisa?",
+   "opts": [
+    "Presentar, a través de material audible, los distintos tipos de relieves geográficos.",
+    "Realizar una infografía con material táctil de los distintos tipos de relieves geográficos.",
+    "Confeccionar fichas táctiles explicativas de cada uno de los distintos relieves geográficos.",
+    "Construir una maqueta con pistas táctiles que incorpore los distintos relieves geográficos."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 57,
+   "q": "Lea la siguiente situación: Martina es una estudiante de 1 Medio diagnosticada con aniridia, asociada a un nistagmus y estrabismo bilateral. Evidencia una correcta socialización con sus pares y establece amistades en el curso. Presenta adecuadas destrezas en habilidades de la vida diaria y de orientación y movilidad, y se encuentra en el proceso de transición desde macrotipo a braille. Para la asignatura de Lengua y Literatura, el equipo de aula decide trabajar el OA: Reconocer e identificar las figuras literarias presentes en diversos poemas leídos para enriquecer su comprensión. El equipo de aula solicita a los y las estudiantes que confeccionen una presentación en PowerPoint, en la que proyecten la letra de diversas canciones, acompañadas, además, de la música correspondiente, las que son escuchadas y leídas por todos, de manera que también Martina pueda participar tanto en la elaboración como en la presentación. ¿Por qué la estrategia utilizada por el equipo de aula favorece el logro del OA planteado con Martina y su curso?",
+   "opts": [
+    "Permite a los y las estudiantes acceder a la información a través de modos alternativos, que pueden incluir información auditiva, visual y la combinación entre estos.",
+    "Permite a los y las estudiantes acceso autónomo, a través de modificaciones en la forma que se estructura el horario o el tiempo para desarrollar las clases o evaluaciones.",
+    "Permite a los y las estudiantes el acceso autónomo, mediante adecuaciones en los espacios, ubicación, y las condiciones en las que se desarrolla la tarea, actividad o evaluación.",
+    "Permite a los y las estudiantes realizar actividades, tareas y evaluaciones a través de diferentes formas y de diversos dispositivos o ayudas técnicas y tecnológicas, diseñadas específicamente."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 58,
+   "q": "Considerando el Enfoque Sistémico, ¿qué estrategia de trabajo es la más adecuada para promover la participación inicial y activa de las familias en el Plan de Apoyo Individual de las y los estudiantes?",
+   "opts": [
+    "Programar entrevistas o visitas al hogar en que se trabaje el vínculo empático entre el equipo de apoyo y la familia organizando dinámicas de presentación.",
+    "Conocer las características que presentan las relaciones entre los diferentes subsistemas familiares, a partir de la realización de entrevistas y visitas al hogar.",
+    "Conocer la permeabilidad y las fronteras que presenta la familia en relación con las diversas entidades de la escuela a través de entrevistas y visitas al hogar.",
+    "Realizar reuniones participativas con las madres y los padres de distintos estudiantes que participan en la escuela con el tema central “Las características de mi familia”."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 59,
+   "q": "¿Cuál de las siguientes estrategias es la más adecuada para involucrar a la familia en las distintas instancias del proceso educativo de las y los estudiantes?",
+   "opts": [
+    "Invitar sistemáticamente a los integrantes de la familia a participar de instancias dentro del contexto escolar que la impacten directamente en el beneficio de el o la estudiante.",
+    "Incluir a los integrantes de la familia en charlas sobre estilos de crianza, patrones y modelos de conducta que permitan concordar formas de relación que converjan hacia un hacer formativo común.",
+    "Motivar a los integrantes de la familia a participar en actividades que los involucren directamente, poniendo énfasis en el rol formativo de la familia y su aporte en la relación con la institución educativa.",
+    "Sostener reuniones individuales con los integrantes de la familia en un espacio formal y mutuamente acordado, en las que se enfatice la importancia de su participación en el proceso escolar del estudiante."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  },
+  {
+   "n": 60,
+   "q": "Lea la siguiente situación: Vicente es un estudiante de 1 Medio que se integra por primera vez a un establecimiento con PIE. Producto de un accidente automovilístico cuando pequeño, sufrió traumatismos graves en su cabeza y cara, perdiendo la visión completa del ojo derecho y quedando solo con un 5 % del resto visual en el ojo izquierdo. Sus padres están separados y evidencian escasas herramientas para fijar límites en su comportamiento, entorpeciendo su pleno desarrollo e impactando en su rendimiento académico. Para abordar esta situación, el equipo de aula ha determinado sugerir la participación de ambos padres en un taller sobre habilidades parentales. De acuerdo con el contexto anterior, ¿por qué la estrategia implementada por el equipo de aula es la más adecuada para favorecer la participación activa de la familia en el proceso de aprendizaje de Vicente?",
+   "opts": [
+    "Se desarrollan competencias vinculares, relacionadas con la sensibilidad parental, calidez emocional e involucramiento parental en los distintos aspectos de la vida cotidiana de Vicente.",
+    "Se desarrollan competencias formativas, favoreciendo la cognición, guía, orientación y consejo en diversos momentos del ciclo vital; definición de normas y hábitos mediante una disciplina positiva y la preparación para vivir en sociedad.",
+    "Se desarrollan competencias reflexivas, relacionadas con anticipar escenarios adversos que puedan surgir y monitorear las influencias biopsicosociales sobre el desarrollo del niño en sus distintos nichos ecológicos de pertenencia.",
+    "Se desarrollan competencias protectoras, favoreciendo los cuidados cotidianos y cobertura de las necesidades básicas de Vicente y organización de la vida cotidiana de tal forma que aporte con ciertos ámbitos de predictibilidad y rutina en sus vidas."
+   ],
+   "answer": "B",
+   "area": "Familia, comunidad y desarrollo socioemocional"
+  }
+ ],
+ "pendientes": [
+  39,
+  43,
+  49,
+  56
+ ]
+}
