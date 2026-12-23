@@ -28,6 +28,13 @@
   "años": "2017–2024"
  },
  {
+  "id": "especial-dm",
+  "nivel": "Educación Especial",
+  "nombre": "Discapacidad Múltiple / Motora",
+  "preguntas": 218,
+  "años": "2017–2024"
+ },
+ {
   "id": "especial-dv",
   "nivel": "Educación Especial",
   "nombre": "Discapacidad Visual",

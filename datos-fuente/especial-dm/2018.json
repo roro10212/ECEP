@@ -1,0 +1,532 @@
+{
+ "año": 2018,
+ "cuadernillo": "83.ED-DEFMOT(18).pdf",
+ "total_cuadernillo": 58,
+ "clave_oficial": "1 B 2 B 3 C 4 A 5 B 6 B 7 C 8 D 9 C 10 C 11 A 12 D 13 D 14 D 15 D 16 B 17 B 18 D 19 C 20 C 21 A 22 D 23 B 24 C 25 C 26 D 27 A 28 C 29 D 30 B 31 D 32 C 33 D 34 D 35 C 36 A 37 D 38 C 39 C 40 A 41 D 42 D 43 B 44 D 45 D 46 A 47 D 48 B 49 C 50 C 51 A 52 A 53 B 54 C 55 D 56 A 57 B 58 D",
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "Lea la siguiente situación: Una profesora de una escuela especial se encuentra desde el inicio del año escolar implementando sistemas de anticipación para que sus estudiantes con retos múltiples puedan prever las actividades más importantes y rutinarias del día. A partir del segundo semestre, para que los estudiantes alcancen nuevas habilidades, el equipo multidisciplinario sugiere seguir utilizando sistemas de anticipación y mantener las mismas actividades del día, pero introducir pequeños cambios en los objetos que las representan. Por ejemplo: cambiar semanalmente los cubiertos ya conocidos que anticipan la colación por nuevos utensilios que se relacionan con esa actividad y, para ello, la profesora previamente enseña a sus estudiantes las características y utilidad de estos nuevos objetos. ¿Por qué puede resultar efectiva la estrategia pedagógica sugerida por el equipo multidisciplinario?",
+   "opts": [
+    "Porque corresponde a una estrategia diversificada.",
+    "Porque se basa en el concepto de plasticidad cerebral.",
+    "Porque considera los contextos naturales de los estudiantes.",
+    "Porque trabaja con los intereses y preferencias de los estudiantes."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 2,
+   "q": "Lea la siguiente situación: Los estudiantes con retos múltiples de un Nivel Laboral 1 de una escuela especial se encuentran participando en una serie de talleres organizados por el equipo de aula, con el fin de abordar los requerimientos de apoyo identificados en una evaluación integral realizada a principio de año. Uno de estos talleres se denomina “Resolvamos nuestros conflictos” y tiene como propósito trabajar la resolución de conflictos de manera pacífica. La primera tarea de este taller consiste en identificar las tensiones emocionales que afectan al grupo de estudiantes, a través de juegos de dramatización. En el contexto del enfoque multidimensional, ¿qué dimensión se encuentra apoyando el equipo de aula a través del taller descrito anteriormente?",
+   "opts": [
+    "Contexto.",
+    "Conducta adaptativa.",
+    "Capacidades intelectuales.",
+    "Participación, interacción y roles sociales."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 5,
+   "q": "¿Cuál de los siguientes procedimientos responde a una evaluación ecológica funcional que permite determinar los logros de aprendizaje de estudiantes con retos múltiples?",
+   "opts": [
+    "Completar registros de cotejo, uno por cada área terapéutica de atención.",
+    "Registrar observaciones que se realizan durante las rutinas naturales del día.",
+    "Emplear instrumentos valorativos con instrucciones verbales y escritas simplificadas.",
+    "Realizar sesiones de evaluación con acompañamiento intensivo en la realización de tareas."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 6,
+   "q": "Lea la siguiente situación: Al inicio del año escolar, el equipo de aula de un 2 ° Básico de una escuela especial, compuesto por estudiantes con retos múltiples, propone incorporar el uso de instrumentos de evaluación para completar la evaluación diagnóstica de todos los estudiantes. Los profesionales esperan recopilar información sobre los niveles o etapas de la comunicación expresiva en la que se encuentran los estudiantes y el uso de funciones de la comunicación, y rescatar la información que pueda aportar la familia. ¿Cuál de los siguientes instrumentos de evaluación permitiría recopilar la información que requiere el equipo de aula?",
+   "opts": [
+    "Escala adaptativa Vineland.",
+    "Matriz de comunicación (Charity Rowland).",
+    "Evaluación funcional de la comunicación (Elizabeth Camacho).",
+    "Escala para la evaluación de aptitudes comunicativas Callier Azuza (Robert Stillman)."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 7,
+   "q": "Lea la siguiente situación: La profesora de un 3 ° Básico de una escuela especial se encuentra planificando junto con el equipo multidisciplinario los procedimientos que utilizarán para evaluar en forma diagnóstica a Francisca, una estudiante con retos múltiples asociados a discapacidad intelectual y parálisis cerebral espástica. La profesora relata que, en aspectos curriculares, Francisca reconoce numerales del 0 al 100, resuelve adiciones y sustracciones sin reserva, lee, maneja datos de la actualidad y demuestra capacidad de atención sostenida en diversos desafíos cognitivos. Su etapa de comunicación es simbólica y para comunicarse utiliza preferentemente miradas con intención y emite sonidos. Según las características de Francisca, ¿qué estrategia de evaluación podría ser más pertinente para evaluar las habilidades de resolución de problemas matemáticos simples de la estudiante?",
+   "opts": [
+    "Leer a Francisca el problema matemático para que lo resuelva mentalmente. Luego, pedirle que con fichas numéricas forme la cifra que representa el resultado del ejercicio.",
+    "Mostrar el problema escrito en un papelógrafo para que Francisca lo lea. Luego, pedirle que resuelva el ejercicio digitando una calculadora básica y que forme la cifra del resultado con números plásticos.",
+    "Mostrar el problema matemático escrito en una presentación de PowerPoint para que Francisca lo lea. Luego, entregarle fichas con velcro para que resuelva el ejercicio e identifique el resultado entre tres opciones presentadas.",
+    "Entregar el problema matemático escrito en macrotipo en un atril sobre la mesa para que Francisca lo lea. Luego, pedirle que dibuje la situación descrita en el problema para resolverlo y comunique el resultado en su cuaderno."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 9,
+   "q": "Lea la siguiente situación: Carolina tiene diecisiete años, presenta discapacidad motora y un nivel cognitivo acorde a su edad. La estudiante controla solamente el movimiento de su cabeza. En clases, se comunica y trabaja con puntero cefálico y una cinta alfanumérica adherida a su mesa, sin embargo aún deletrea con dificultad. ¿Cuál de las siguientes adaptaciones de acceso favorecería el desarrollo comunicativo de Carolina?",
+   "opts": [
+    "Teclado visible en pantalla.",
+    "Pantalla táctil en la sala de clases.",
+    "Switch con barrido y predictor de palabras.",
+    "Computador con software lector de pantalla."
+   ],
+   "answer": "C",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 11,
+   "q": "Lea la siguiente situación: Javiera, quien presenta parálisis cerebral espástica, asiste a un NT2 en una escuela especial. En el núcleo Autonomía, el equipo de aula está realizando una actividad orientada al desarrollo de habilidades de percepción táctil de los estudiantes, que consiste en explorar diversos materiales como piedras, tierra, algodón y espuma para luego construir un paisaje con estos. A la educadora le llama la atención que Javiera, quien siempre participa de las tareas propuestas, está reticente a efectuarla. Al iniciar la actividad descrita, ¿cuál de las siguientes acciones pedagógicas favorecería la percepción táctil de Javiera, considerando sus características?",
+   "opts": [
+    "Entregarle uno a uno los diversos materiales y pedirle que los vea y explore usando movimientos coactivos.",
+    "Mostrar un panel donde se destapen uno a uno los materiales sensoriales a presentar y pedirle que imite la acción realizada por la docente.",
+    "Solicitarle que señale los materiales que más le gustan y pedirle que los toque autónomamente, mientras es observada por la docente.",
+    "Mostrar a través de pictogramas los distintos materiales con que trabajarán y que una persona del equipo de apoyo realice el paisaje, según las indicaciones de Javiera."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 12,
+   "q": "Lea la siguiente situación: El equipo multidisciplinario de un 1 ° Básico de una escuela especial se encuentra decidiendo cómo adaptar los materiales que se requieren para la iniciación de la lengua escrita de Ana, una estudiante con parálisis cerebral espástica. Ya han observado sus posibilidades de prensión, siendo esta cilíndrica y al tipo pinza, palmar. Atendiendo a las características de Ana, ¿qué medida puede facilitar el uso del lápiz en su proceso de aprendizaje de la escritura?",
+   "opts": [
+    "Utilizar un lápiz con diseño triangular.",
+    "Colocar muñequeras con peso para un mayor control del lápiz.",
+    "Utilizar un lápiz con adaptador realizado con material porcelanicrón.",
+    "Aumentar el grosor y la adherencia del lápiz utilizando tubos de goma."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 13,
+   "q": "Lea la siguiente situación: En un NT2 de una escuela especial, el equipo de aula se encuentra incorporando transversalmente actividades que aporten al desarrollo de habilidades motoras gruesas de sus estudiantes en el núcleo de Autonomía. En el curso, hay estudiantes con discapacidad motora (paraplejia y displejia espástica). ¿Cuál de las siguientes actividades favorecería el desarrollo de habilidades motoras gruesas de los estudiantes?",
+   "opts": [
+    "Pintar con pinceles y plumones adaptados.",
+    "Rellenar figuras pegando trozos de papel lustre.",
+    "Armar rompecabezas con conceptos de los contenidos.",
+    "Clasificar materiales en cajas de zapato adheridas a la mesa."
+   ],
+   "answer": "D",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 14,
+   "q": "Lea la siguiente situación: En un 2 ° Básico de una escuela con PIE, el equipo de aula está trabajando con los estudiantes la lectura de planos simples de su entorno, en la asignatura de Historia, Geografía y Ciencias Sociales. En el curso hay estudiantes con discapacidad motora (hemiparesia y paraparesia). Para desarrollar este objetivo, el equipo de aula ha planificado las siguientes actividades: - Recorrer la escuela siguiendo en un plano una ruta pintada de color verde que indica cómo llegar a la cancha. - Seleccionar una dependencia de la escuela, identificarla y dirigirse a ella utilizando el plano entregado. - Buscar pistas para encontrar el tesoro siguiendo claves dadas. ¿Qué habilidad se promueve principalmente en los estudiantes mediante este conjunto de actividades?",
+   "opts": [
+    "Lateralidad.",
+    "Planeamiento motor.",
+    "Coordinación general.",
+    "Organización espacial."
+   ],
+   "answer": "D",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 18,
+   "q": "Lea la siguiente situación: A un NT1 de una escuela especial asiste Catalina, una estudiante con discapacidad motora que requiere del uso de silla de ruedas para desplazarse. La estudiante ha logrado avances en los diferentes aprendizajes esperados del currículum, sin embargo, ha requerido apoyo para interactuar con sus pares, pues, debido a su timidez, no se acerca a los niños y niñas de su edad y prefiere pasar el tiempo con adultos o quedarse en la sala durante el recreo. Considerando las características de Catalina, ¿cuál de las siguientes acciones pedagógicas sería adecuada para favorecer la socialización con sus pares?",
+   "opts": [
+    "Organizar equipos de trabajo con compañeros tutores.",
+    "Organizar dramatizaciones de pequeñas obras de teatro.",
+    "Organizar visitas a la biblioteca en grupos con estudiantes de otro nivel.",
+    "Organizar juegos colaborativos de roles específicos con metas comunes."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 19,
+   "q": "Lea la siguiente situación: El equipo multidisciplinario de un NT1 de una escuela especial se encuentra trabajando con los estudiantes que presentan retos múltiples, aspectos relacionados con la adquisición de hábitos alimenticios. Los especialistas han observado que los estudiantes usan la cuchara con intensidad de apoyo intermitente, se mantienen en sus lugares en horas de comida, no evidencian trastornos de la deglución, ni tampoco dificultades a nivel sensorial. La principal necesidad que han detectado se relaciona con la autolimpieza de la boca al momento de comer. Considerando la importancia de la autonomía en la adquisición de los hábitos alimenticios, ¿cuál de las siguientes medidas favorecería que los estudiantes logren la autolimpieza de la boca en las horas de alimentación?",
+   "opts": [
+    "Ubicar al estudiante frente al adulto, quien modelará la actividad enfatizando en la autolimpieza, de esta manera cuenta con un modelo directo.",
+    "Utilizar servilletas suaves y de fácil agarre para que al momento de escuchar el aviso verbal de limpiarse la boca, lo realicen de manera eficiente.",
+    "Ubicar frente a cada estudiante un espejo, con el fin de que pueda observar su proceso de alimentación y detectar cuando tiene residuos de alimentos en su boca.",
+    "Colocar en las muñecas y antebrazos de los estudiantes una adaptación con una servilleta fija para que puedan limpiar su boca cada vez que lo requieran o se les solicite."
+   ],
+   "answer": "C",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 20,
+   "q": "Lea la siguiente situación: Una escuela especial se propone desarrollar un Plan de Transición para la Vida Adulta Activa para sus estudiantes con discapacidad múltiple, basado en el enfoque ecológico funcional. Para ello, en primer lugar, el director de la escuela conforma un equipo compuesto por profesionales de los diferentes ámbitos y los padres de los estudiantes. Posteriormente, realiza todas las gestiones institucionales que se requieren para el desarrollo de este plan. Según la Guía “Educación para la Transición” del MINEDUC, ¿cuál de las siguientes medidas corresponde a una estrategia global necesaria de implementar para que la escuela pueda continuar con el desarrollo de este plan?",
+   "opts": [
+    "Realizar inventarios ecológicos.",
+    "Completar instrucción sistémica o sistemática.",
+    "Establecer circuitos comunitarios de aprendizaje.",
+    "Implementar talleres de simulación intraescolares."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 21,
+   "q": "Lea la siguiente situación: Un profesor diferencial y coordinador de un Programa de Integración Escolar se encuentra desarrollando actividades de sensibilización para las familias, con el fin de involucrarlas activamente en el proceso de enseñanza y aprendizaje de los estudiantes del establecimiento. En general, la convocatoria a estas actividades ha resultado baja, pues solo asiste alrededor del 35% de las familias invitadas. Desde un enfoque inclusivo, ¿cuál de las siguientes acciones puede implementar el profesor para lograr una participación colaborativa de las familias de su establecimiento?",
+   "opts": [
+    "Invitar a los padres a colaborar en el diseño de las actividades.",
+    "Enviar a los padres las actividades para que las efectúen en sus hogares.",
+    "Realizar las actividades en el tiempo de la reunión de apoderados.",
+    "Aplicar a los padres una encuesta sobre las actividades que se pueden realizar."
+   ],
+   "answer": "A",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 22,
+   "q": "Lea el siguiente contexto: El profesor diferencial junto con el equipo multidisciplinario han finalizado la evaluación diagnóstica del curso Básico 10 de una escuela especial, al que asisten estudiantes con retos múltiples. Considerando la información levantada, elaborarán un Plan de Apoyo Individual para cada uno de los estudiantes del curso, teniendo en cuenta una estrategia que permita promover la participación activa e informada de la familia. Al momento de diseñar el Plan de Apoyo Individual para cada estudiante, ¿cuál de las siguientes actividades permitiría cumplir el propósito del equipo multidisciplinario?",
+   "opts": [
+    "Elaborar en conjunto con los padres las estrategias y orientaciones del plan de trabajo de los estudiantes.",
+    "Realizar con la familia una reunión informativa en la que se declaren las metas propuestas para el estudiante.",
+    "Organizar junto con los padres una charla motivacional que trate sobre la importancia de la familia en la realización de los planes de trabajo.",
+    "Reunirse con la familia para conocer las expectativas y apoyo con que cuentan para posteriormente determinar en conjunto los objetivos del plan de apoyo."
+   ],
+   "answer": "D",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 23,
+   "q": "Lea la siguiente situación: Un curso Básico 10 de una escuela especial está compuesto por estudiantes con discapacidad múltiple, cuyas edades fluctúan entre los 13 y 15 años. Dos de ellos presentan baja visión por pérdida del campo visual periférico (visión tubular). Los estudiantes del curso utilizan formas comunicativas asociadas a los niveles simbólico emergente y simbólico. ¿Qué aspecto de la organización de la sala favorecería el desarrollo de la comunicación y participación de los estudiantes descritos anteriormente?",
+   "opts": [
+    "Espacios estables rotulados en macrotipos para la realización de rutinas.",
+    "Espacios rotulados con información clave a base de pictogramas y palabras.",
+    "Espacios predefinidos para rutinas de entrada, como saludo y panel del clima.",
+    "Espacio fijo para dar a conocer mensajes a través de objetos concretos y miniaturas."
+   ],
+   "answer": "B",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 24,
+   "q": "Lea la siguiente situación: En un 2 ° Básico de una escuela especial, los estudiantes se encuentran trabajando la comprensión de textos simples en la asignatura de Lenguaje y Comunicación. Entre las actividades por realizar, el equipo multidisciplinario estableció un primer momento de lectura grupal de los textos con uso de portadores de texto varios. Emilio, un estudiante con epilepsia y paraplejia, se aísla del grupo y no participa de la actividad. La profesora diferencial ha observado que el estudiante manifiesta interés por el uso de recursos tecnológicos, por lo que junto con el equipo deciden incorporar uno para que Emilio participe de la lectura. ¿Qué recurso tecnológico sería apropiado utilizar para incentivar la participación de Emilio en las actividades relacionadas con la lectura grupal de textos?",
+   "opts": [
+    "Gafas de realidad virtual.",
+    "Software de causa–efecto.",
+    "Pantalla digital interactiva.",
+    "Tablet con aplicación Talk ME."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 25,
+   "q": "Lea la siguiente situación: El profesor diferencial y el fonoaudiólogo de una escuela especial trabajan conjuntamente para confeccionar tableros de comunicación para un grupo de estudiantes con discapacidad motora. Ellos se caracterizan por demostrar habilidades de manipulación y señalización, reconocen objetos de la vida diaria a nivel gráfico y acciones, y presentan un nivel de comunicación simbólico emergente. Estos estudiantes no presentan distonías o sialorrea. Atendiendo a las características de los estudiantes, ¿cuál de las siguientes consideraciones sería pertinente que tuviesen los profesionales para elaborar los tableros de comunicación?",
+   "opts": [
+    "La selección de imágenes en tamaños aumentados.",
+    "La utilización de materiales resistentes y/o impermeables.",
+    "La organización del vocabulario de acuerdo a categorías semánticas.",
+    "La selección de un sistema de símbolos para el intercambio de imágenes."
+   ],
+   "answer": "C",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 26,
+   "q": "Lea la siguiente situación: En la asignatura de Historia, Geografía y Ciencias Sociales, un profesor de un 2 ° Básico se propone trabajar, desde un enfoque ecológico funcional, secuencias de acontecimientos y actividades de la vida cotidiana, personal y familiar. El curso está compuesto por estudiantes con discapacidad múltiple, que se encuentran en las etapas inicial y presimbólica de la comunicación. ¿Cuál de los siguientes Sistemas Alternativos de la Comunicación sería adecuado utilizar para el trabajo propuesto por el profesor?",
+   "opts": [
+    "Calendarios con pictogramas.",
+    "Estanterías de anticipación con fotografías.",
+    "Calendarios comunes con números y palabras.",
+    "Estanterías de anticipación con objetos concretos."
+   ],
+   "answer": "D",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 27,
+   "q": "Lea la siguiente situación: La profesora diferencial de un 1 ° Básico de una escuela especial está planificando, para la asignatura de Lenguaje y Comunicación, una actividad acorde con el objetivo de “Identificar las características de los personajes de un cuento”. Esta consiste en leer el cuento “El señor Don Gato” y responder preguntas de información explícita sobre los personajes con apoyo de material gráfico. Camila, una estudiante de este curso que tiene ocho años y presenta parálisis cerebral atetósica, requiere apoyo para comunicar sus respuestas. Su nivel de comunicación es simbólico emergente. ¿Cuál de los siguientes recursos puede favorecer la comunicación de las respuestas de Camila, considerando sus características?",
+   "opts": [
+    "Pictogramas de los personajes del cuento.",
+    "Fotografías de los personajes del cuento.",
+    "Miniaturas de los personajes del cuento.",
+    "Personas disfrazadas de los personajes del cuento."
+   ],
+   "answer": "A",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 28,
+   "q": "Lea la siguiente situación: Los estudiantes de un 1 ° Básico están trabajando en una clase el siguiente objetivo: “Presentarse a sí mismos, saludar y expresar fórmulas de cortesía como por favor, gracias y permiso”. En el curso se encuentra Pablo, un estudiante que presenta retos motores y comunicativos, derivados de tetraparesia y habla ininteligible. El equipo de aula decide implementar diferentes recursos de apoyo para que todos accedan al objetivo. ¿Cuál de los siguientes recursos de apoyo sería adecuado implementar para que Pablo pueda acceder al objetivo de la clase al igual que sus compañeros?",
+   "opts": [
+    "Comunicador álbum parlante.",
+    "Equipo portátil de amplificación de voz.",
+    "Comunicador secuencial y aleatorio.",
+    "Llaveros comunicadores con pictogramas."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 30,
+   "q": "Lea la siguiente situación: En un 2 ° Básico de una escuela especial, los estudiantes que presentan retos múltiples se encuentran trabajando en la asignatura de Matemática el objetivo de clase: “Establecer relaciones de mayor, menor o igual que, en el ámbito numérico del 0 al 20”. Pese a que se han diversificado algunas estrategias, el profesor observa que Teresa, una estudiante con diplejia, reconoce los numerales en el ámbito en estudio, pero aún no logra establecer las relaciones “mayor, menor o igual que”. Por esta razón, decide realizar una adecuación curricular para responder a las necesidades de la estudiante. ¿Cuál de las siguientes adecuaciones curriculares sería favorable para que Teresa logre el objetivo?",
+   "opts": [
+    "Simplificar el objetivo de la clase restringiendo el ámbito numérico.",
+    "Utilizar fichas para que la estudiante forme cantidades y las compare.",
+    "Brindar mayor tiempo para la ejecución de las actividades y establecer las relaciones.",
+    "Usar los signos matemáticos propios para establecer este tipo de relaciones con imágenes."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 33,
+   "q": "Lea la siguiente situación: El equipo de aula del 2 ° Básico de una escuela especial se propone trabajar en la asignatura de Ciencias Naturales el siguiente objetivo de la clase: “Explicar la función del corazón como parte fundamental del cuerpo”. En el curso, hay algunos estudiantes con discapacidad motora que requieren de apoyo en el ámbito de la expresión. ¿Cuál de las siguientes estrategias sería una adecuación que responde a la necesidad de ese grupo de estudiantes y que favorecería el logro del objetivo de la clase?",
+   "opts": [
+    "Presentar el contenido a través de material concreto.",
+    "Eliminar la acción de “explicar” del objetivo de la clase.",
+    "Otorgar mayor tiempo para el trabajo del objetivo de la clase.",
+    "Proporcionar variados Sistemas de Comunicación Aumentativos y Alternativos."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 34,
+   "q": "Lea la siguiente situación: La profesora diferencial de un 2 ° Básico de una escuela especial está preparando una actividad cuyo propósito es identificar los estados de la materia. En el curso hay estudiantes que presentan retos múltiples; cuatro de ellos se encuentran en un nivel de comunicación presimbólico y tres en nivel simbólico emergente. Considerando las características de los estudiantes del curso, ¿cuál de las siguientes actividades sería pertinente para trabajar el objetivo propuesto por la profesora?",
+   "opts": [
+    "Mostrar a los estudiantes un video del proceso de cambio de estado de la materia a través de una pantalla interactiva.",
+    "Solicitar a los estudiantes que armen un esquema sobre los cambios de la materia con pictogramas y etiquetas con los nombres de los estados.",
+    "Pedir a los estudiantes que peguen en la pizarra láminas con miniaturas de objetos como sopa, lápiz y globo, entre otros, para clasificar los cambios en los estados de la materia.",
+    "Mostrar a los estudiantes una botella con agua, un cubo de hielo y el vapor de un hielo seco, y pedirles que experimenten el material y consignen los conceptos a partir de dibujos lineales."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 36,
+   "q": "Lea la siguiente situación: En un 2 ° Básico de una escuela regular con PIE está José, un estudiante con visión tubular derivada de una baja visión e hipoacusia leve. El estudiante participa en las actividades escolares, utiliza ayudas técnicas (audífono y lentes) y su remanente visual le permite utilizar funcionalmente este sentido. En la clase de Historia, Geografía y Ciencias Sociales, los estudiantes del curso se encuentran trabajando el objetivo de clase “Conocer los aportes de los pueblos originarios a la sociedad actual”. Una primera actividad consiste en entregarles una lista de las costumbres de los pueblos mapuche y aimara, para que ellos subrayen aquellas que se conservan hasta hoy, con color rojo las del pueblo mapuche y con color azul, las del pueblo aimara. El equipo de aula decide realizar una adecuación de la actividad para José. ¿Cuál de las siguientes adecuaciones daría respuesta a las necesidades de apoyo de José y favorecería su participación en esta actividad?",
+   "opts": [
+    "La utilización de destacadores de punta gruesa.",
+    "La presentación de la lista de costumbres en macrotipo.",
+    "La incorporación de texturas en vez de destacadores al subrayar.",
+    "La incorporación de una lámpara de escritorio en su banco de trabajo."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 37,
+   "q": "Lea la siguiente situación: A un 2 ° Básico de una escuela con PIE asisten dos estudiantes que presentan discapacidad múltiple asociada a ceguera y paraparesia con un compromiso en las extremidades superiores y que se encuentran en etapas iniciales y presimbólicas de la comunicación. El equipo de aula se propone trabajar el siguiente objetivo de clase: “Interpretar planos simples de su entorno, utilizando puntos de referencia”. ¿Cuál de las siguientes estrategias sería adecuada para que los estudiantes con discapacidad múltiple accedan al objetivo de la clase, junto con sus compañeros?",
+   "opts": [
+    "Utilizar mapas termoformados, ubicando como punto de partida la señalética en Braille.",
+    "Implementar una cartografía táctil de sus comunas, ubicando sus hogares como punto de partida.",
+    "Realizar técnicas de orientación y movilidad, identificando puntos de referencia en mapas dibujados en la palma de la mano.",
+    "Realizar un recorrido vivencial con un acompañante, identificando el punto de partida, el objetivo en el espacio y cómo llegar a él."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 38,
+   "q": "Lea la siguiente situación: El profesor de un 1 ° Básico de una escuela especial está preparando una actividad para Historia, Geografía y Ciencias Sociales. El objetivo de la clase es secuenciar los meses del año. Un grupo de estudiantes presenta retos múltiples y se encuentran en un nivel de comunicación simbólico. De acuerdo con el enfoque ecológico funcional, ¿cuál de las siguientes actividades favorecería el logro de este aprendizaje por parte de todos los estudiantes?",
+   "opts": [
+    "Asociar los meses del año con los pictogramas correspondientes.",
+    "Describir oralmente imágenes representativas de los meses del año.",
+    "Ordenar las fotos de los integrantes del curso según los meses de sus cumpleaños.",
+    "Dibujar las efemérides conocidas por ellos en los meses que corresponden."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 39,
+   "q": "¿Cuál de las siguientes opciones sintetiza el concepto de aprendizaje planteado por Piaget?",
+   "opts": [
+    "Es un proceso de desarrollo de habilidades y competencias.",
+    "Es el resultado de la vinculación entre los conocimientos previos y los nuevos.",
+    "Es una adaptación e implica un cierto equilibrio entre asimilación y acomodación.",
+    "Es una acumulación de experiencias que permite que los conocimientos surjan de manera espontánea."
+   ],
+   "answer": "C",
+   "area": "Características y desarrollo"
+  },
+  {
+   "n": 42,
+   "q": "¿Cuál es el principal beneficio que tiene el cambio de paradigma impulsado por el modelo biopsicosocial para un estudiante con discapacidad?",
+   "opts": [
+    "Participar en propuestas educativas que respondan a las barreras de aprendizaje derivadas de la discapacidad.",
+    "Participar de un sistema educativo que focalice su atención en el funcionamiento de la persona con discapacidad.",
+    "Tener la posibilidad de desarrollar aprendizajes acordes con la edad mental, las habilidades sociales y el grado de discapacidad.",
+    "Tener la posibilidad de participar en contextos educativos facilitadores que promuevan su calidad de vida de acuerdo con su funcionamiento."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 43,
+   "q": "Lea la siguiente situación: En una escuela con PIE, el equipo interdisciplinario ha discutido sobre las características de un estudiante con discapacidad. El equipo consideró que este estudiante requiere de atención especializada debido a que su dificultad es una condición innata e irreversible. Estas afirmaciones, y las acciones pedagógicas que derivan de ellas, han impactado negativamente en la autopercepción del estudiante y en su motivación. En este contexto y desde un enfoque biopsicosocial, ¿qué acción sería prioritaria para responder a las necesidades del estudiante?",
+   "opts": [
+    "Identificar indicadores de la autoestima del estudiante mediante pruebas psicológicas.",
+    "Identificar la interacción dinámica entre la condición de salud y otros factores contextuales del estudiante.",
+    "Reformular una propuesta de actividades pedagógicas fuera del aula donde el estudiante tenga éxito.",
+    "Determinar las características físicas y funcionales del estudiante para una posible atención individual."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 44,
+   "q": "¿Cuál de las siguientes opciones corresponde a una característica de la Educación Inclusiva?",
+   "opts": [
+    "Se centra en igualar los desempeños de la diversidad de estudiantes.",
+    "Se preocupa por facilitar el acceso a la educación de los estudiantes con discapacidad.",
+    "Se preocupa por la participación de los estudiantes con mayores dificultades.",
+    "Se enfoca en la interacción entre los estudiantes y las características del contexto educativo."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 45,
+   "q": "Lea la siguiente situación: Marcela, profesora diferencial, impartió una clase de Matemática en un 4 ° Básico de una escuela con PIE. En el curso hay dos estudiantes con NEE. El objetivo de su clase fue “Resolver problemas matemáticos”. La clase se desarrolló de la siguiente manera: en el inicio, la profesora escribió el objetivo en la pizarra y lo leyó. Luego, preguntó si habían dudas respecto del objetivo y presentó un ejemplo incluyendo variadas maneras de exponer el contenido. En el desarrollo, solicitó a los estudiantes que realizaran una guía de trabajo con una serie de problemas y ejercicios con ámbitos numéricos diversos e incluyó recursos didácticos concretos. A ratos, la profesora fue preguntándoles si necesitaban apoyo. Finalmente, en el cierre de la clase, pidió la opinión a todos los estudiantes respecto de la actividad realizada, intencionando la participación de los que presentan NEE. ¿Cuál de las acciones realizadas por la profesora en la clase refleja una de las características esenciales de una práctica pedagógica inclusiva?",
+   "opts": [
+    "El uso de recursos didácticos concretos en el trabajo grupal.",
+    "La entrega de apoyo mientras los estudiantes desarrollan la guía.",
+    "El pedir a los estudiantes con NEE su opinión acerca de la actividad.",
+    "Las múltiples formas de presentación de la información que se realizan en el inicio de la clase."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 46,
+   "q": "Lea la siguiente situación: El equipo de aula de un 1 ° Básico ha decidido incorporar en todas las asignaturas el uso de distintas formas de comunicación, tales como gestos, utilización de objetos, señas, lenguaje oral, láminas con pictogramas, entre otros. El objetivo del equipo de aula es que las formas incorporadas sean comprensibles para todos los estudiantes, de modo que aumente la comunicación entre ellos. Considerando los lineamientos actuales de la educación especial, ¿qué concepto se ve reflejado en la decisión del equipo de aula?",
+   "opts": [
+    "Estrategia de diversificación.",
+    "Adecuación curricular de acceso.",
+    "Estrategia de adaptación significativa.",
+    "Adecuación curricular de Objetivos de Aprendizaje."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 47,
+   "q": "¿Cuál de los siguientes decretos de la política educacional chilena estableció los criterios específicos para asignar la subvención de educación especial vigente a estudiantes identificados con NEE?",
+   "opts": [
+    "Decreto Supremo N° 332/2011.",
+    "Decreto N° 01/1998.",
+    "Decreto Exento N° 83/2015.",
+    "Decreto Supremo N° 170/2009."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 48,
+   "q": "Lea la siguiente situación: Juan es un estudiante de ocho años que presenta una condición médico-funcional por la que recibe atención escolar en un aula hospitalaria. ¿Cuál de las siguientes normativas respalda el derecho de Juan a recibir educación más allá de las necesidades derivadas de su condición de salud?",
+   "opts": [
+    "Ley N° 20 845/2015.",
+    "Ley N° 20 422/2010.",
+    "Ley N° 20 370/2009.",
+    "Decreto Exento N° 83/2015."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 49,
+   "q": "¿Cuál de las siguientes normativas tiene como propósito promover un sistema escolar que respete los distintos proyectos educativos institucionales, las diferentes culturas y religiones de las familias?",
+   "opts": [
+    "Decreto Exento N° 83/2015.",
+    "Ley N° 20 370/2009.",
+    "Ley N° 20 845/2015.",
+    "Ley N° 20 422/2010."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 51,
+   "q": "Según el Decreto N° 170, ¿con cuál de los siguientes procedimientos se comienza el ingreso de un estudiante con NEE al PIE?",
+   "opts": [
+    "Firma de autorización.",
+    "Entrevista de anamnesis.",
+    "Evaluación diagnóstica.",
+    "Aplicación de pruebas estandarizadas."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 52,
+   "q": "¿Cuál es el aporte del Decreto N° 83 a la gestión curricular?",
+   "opts": [
+    "Propone criterios y orientaciones para la diversificación de la enseñanza.",
+    "Determina los procedimientos y requisitos para el desarrollo de Programas de Integración Escolar.",
+    "Establece normas y orientaciones para el diagnóstico de las diferentes necesidades educativas especiales.",
+    "Entrega normas técnico-pedagógicas para atender a estudiantes con NEE asociadas a discapacidad."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 54,
+   "q": "Según lo planteado en el Decreto N° 83, ¿en cuál de las siguientes situaciones se debiese aplicar una adecuación curricular de los Objetivos de Aprendizaje (OA)?",
+   "opts": [
+    "Cuando los estudiantes presenten alguna necesidad educativa de carácter permanente.",
+    "Cuando los estudiantes hayan obtenido resultados bajo lo esperado en los test estandarizados.",
+    "Cuando los estudiantes no logren progresar en el currículum pese a las estrategias diversificadas.",
+    "Cuando los estudiantes no obtengan los resultados necesarios para la promoción del nivel escolar."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 56,
+   "q": "Observe el siguiente fragmento de una planificación en la que se han realizado adecuaciones curriculares a un OA de la asignatura de Lenguaje y Comunicación: PLANIFICACIÓN DIVERSIFICADA CARACTERIZACIÓN DEL CURSO El curso 1 ° Básico cuenta con 25 estudiantes. Sus formas de comunicación van desde la comunicación verbal funcional hasta la comunicación de emociones y necesidades básicas por medio de gestos rudimentarios. Son niños muy curiosos, disfrutan de las actividades lúdicas, de los relatos y de trabajar con el computador. OA 14 LENGUAJE Y COMUNICACIÓN Escribir oraciones completas para transmitir mensajes. ADECUACIÓN CURRICULAR Transmitir mensajes gráficos empleando múltiples formas: dibujos, fotografías en teléfonos móviles, pictogramas, mensajes de WhatsApp con figuritas, tarjetas con texto de escritura libre o guiada. ¿Qué criterio de adecuación curricular de Objetivo de Aprendizaje se realizó en la planificación anterior?",
+   "opts": [
+    "Graduación del nivel de complejidad del contenido.",
+    "Priorización de objetivos de aprendizaje y contenidos.",
+    "Enriquecimiento en la incorporación de objetivos no previstos en las Bases Curriculares.",
+    "Eliminación de objetivos de aprendizaje del currículum."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 57,
+   "q": "Lea la siguiente situación: A un 1 ° Básico se incorpora Lucas, un estudiante que requiere apoyo para comunicarse oralmente. El equipo de aula, para abordar el eje de Comunicación oral, decide implementar una adecuación para Lucas, que consiste en el aprendizaje de un sistema alternativo de comunicación, con el fin de que alcance los aprendizajes propuestos para el nivel. ¿Cuál de los siguientes criterios se consideró para realizar la adecuación curricular descrita anteriormente?",
+   "opts": [
+    "Presentación de la información.",
+    "Enriquecimiento del currículum.",
+    "Graduación del nivel de complejidad.",
+    "Priorización de objetivos de aprendizaje y contenidos."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 58,
+   "q": "Según el Decreto N° 83, ¿cuál es el principal aporte de las Bases Curriculares para la elaboración de un PACI?",
+   "opts": [
+    "Establecer estrategias dirigidas a la atención a la diversidad de estudiantes en el aula.",
+    "Detallar los contenidos mínimos obligatorios que todo estudiante debe alcanzar.",
+    "Delimitar las orientaciones para la realización de adecuaciones curriculares para estudiantes con NEE.",
+    "Determinar los aprendizajes básicos imprescindibles que deben adquirir los estudiantes."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  }
+ ],
+ "compartidas": {
+  "3": "2017-5",
+  "8": "2017-9",
+  "10": "2017-14",
+  "16": "2017-17",
+  "17": "2017-19",
+  "29": "2017-31",
+  "32": "2017-33",
+  "31": "2017-35",
+  "35": "2017-37",
+  "40": "2017-42",
+  "50": "2017-48",
+  "53": "2017-51",
+  "55": "2017-55"
+ },
+ "pendientes": [
+  4,
+  15,
+  41
+ ]
+}

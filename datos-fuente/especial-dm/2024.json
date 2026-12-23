@@ -1,0 +1,719 @@
+{
+ "año": 2024,
+ "cuadernillo": "EE-DISMULT(24).pdf",
+ "total_cuadernillo": 60,
+ "clave_oficial": "1 B 2 B 3 A 4 D 5 D 6 D 7 B 8 A 9 D 10 C 11 C 12 B 13 A 14 C 15 B 16 C 17 B 18 B 19 D 20 B 21 D 22 D 23 D 24 D 25 A 26 A 27 C 28 A 29 D 30 A 31 C 32 C 33 D 34 D 35 A 36 D 37 A 38 A 39 C 40 B 41 A 42 B 43 C 44 A 45 C 46 A 47 B 48 B 49 C 50 B 51 B 52 C 53 A 54 B 55 B 56 C 57 A 58 C 59 C 60 B",
+ "preguntas": [
+  {
+   "n": 1,
+   "q": "El modelo biopsicosocial en la discapacidad considera ciertos aspectos relevantes en las diferentes dimensiones de la vida de las personas. ¿Cuáles son los aspectos relevantes de este modelo?",
+   "opts": [
+    "Las barreras de la enfermedad, además de los cuadros de ansiedad que constituyen alteraciones relevantes en los procesos de desarrollo de las personas con discapacidad.",
+    "La participación del ser humano en las esferas biológicas, emocionales y las interacciones con pares y participación en actividades culturales.",
+    "La determinación de las alteraciones psicológicas y la interacción en variados grupos que implican dimensiones que deben ser desarrolladas, considerando la integralidad de las personas con discapacidad.",
+    "La aparición de las enfermedades en la vida del ser humano que alteran su desarrollo y requieren prioridad."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 2,
+   "q": "Un docente de aula planifica una clase a partir de los principios del Diseño Universal de Aprendizaje. Sin embargo, al momento de implementarla, observa que las estrategias utilizadas no logran dar respuesta a una estudiante que presenta discapacidad múltiple. Por lo anterior, con apoyo del equipo interdisciplinario y en acuerdo con la familia, deciden incorporar adecuaciones curriculares de acceso y adecuaciones curriculares a los objetivos, de tal manera que le permitan a la estudiante acceder, permanecer y progresar en sus aprendizajes y asegurar su permanencia en el sistema escolar. De acuerdo con lo que plantea el Decreto N°83/2015, ¿qué principio orientó la decisión del equipo interdisciplinario?",
+   "opts": [
+    "Homogeneización de oportunidades de aprendizaje.",
+    "Flexibilidad en la respuesta educativa.",
+    "Normalización de la enseñanza.",
+    "Adaptación y asimilación del trabajo en el aula."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 3,
+   "q": "Un estudiante de una escuela regular presenta un diagnóstico de parálisis cerebral con impedimento visual cortical e hipoacusia bilateral leve. La educadora diferencial del Programa de Integración Escolar plantea la necesidad de realizar adecuaciones curriculares, considerando previamente algunos criterios según el Decreto N° 83/2015. Según este decreto, ¿qué criterio llevó a la profesora a determinar la necesidad de realizar adecuaciones curriculares en este estudiante?",
+   "opts": [
+    "La programación diversificada de aula no es suficiente.",
+    "La diversificación de la enseñanza en el aula siempre es necesaria.",
+    "La diversificación de la enseñanza es una medida de apoyo a todos y todas las estudiantes del aula.",
+    "La aceptación de una sugerencia de la familia de acuerdo con las necesidades de su hijo."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 4,
+   "q": "Un estudiante está siendo evaluado por su profesora, dado que presenta un trastorno motor tipo parálisis cerebral y baja visión. A partir de la evaluación, considerando sus habilidades y necesidades, la profesora ha decidido realizar adecuaciones curriculares en los Objetivos de Aprendizaje de acuerdo con lo estipulado en el Decreto N° 83/2015. Considerando lo anterior, ¿qué criterio fundamental debe considerar la profesora para realizar las adecuaciones para este estudiante?",
+   "opts": [
+    "Crear objetivos de aprendizaje que sean muy sencillos, para no provocar inseguridades emocionales en el estudiante.",
+    "Eliminar aquellos objetivos que sean inalcanzables para el estudiante, procurando no involucrar los contenidos mínimos del curso en que se encuentra.",
+    "Proponer objetivos que signi iquen resultados de aprendizaje basados en investigaciones y que sean factibles de ser abordados por el estudiante.",
+    "Plantear objetivos de aprendizaje que sean alcanzables y desa iantes al mismo tiempo, basados en el currículum nacional."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 5,
+   "q": "Una estudiante con necesidades educativas especiales múltiples asociadas a un diagnóstico de trastorno del espectro autista y discapacidad intelectual en grado no determinado, cursa séptimo básico en un establecimiento de educación regular con Programa de Integración Escolar. La estudiante requiere de apoyos en el área de comunicación, la lectura y la escritura, y en habilidades cognitivas relacionadas con su capacidad de atención, abstracción, planificación y memoria. El equipo de aula ha determinado que la estudiante requiere un plan de adecuación curricular individual (PACI). En la asignatura de Historia, Geografía y Ciencias Sociales, el docente está abordando el siguiente Objetivo de Aprendizaje: •OA6. Analizar las principales características de la democracia en Atenas, considerando el contraste con otras formas de gobierno del mundo antiguo, y su importancia para el desarrollo de la vida política actual y el reconocimiento de los derechos de los ciudadanos. Dada la situación anterior, ¿qué criterio de adecuación curricular para la estudiante debe aplicar el docente?",
+   "opts": [
+    "Temporalización del OA, para asegurar la participación y el aprendizaje de la estudiante.",
+    "Priorización del OA, dada la relevancia que presenta el OA frente a los otros objetivos del programa de estudio de la asignatura.",
+    "Eliminación del OA, dado que no se ajusta a las características y necesidades de la estudiante.",
+    "Graduación de la complejidad del OA, para asegurar la participación y el aprendizaje de la estudiante."
+   ],
+   "answer": "D",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 6,
+   "q": "En una tienda de ropa, se ha decidido contratar a una persona en situación de discapacidad motora para atender la caja. Al recibir los pagos, algunas personas tienden a molestarse porque deben esperar un poco más. En este contexto, un cliente formula un reclamo a la tienda, ya que considera un error que hayan contratado a este trabajador. La tienda responde al cliente señalando que se encuentra frente a un error y que su decisión de contratar al trabajador se encuentra avalada por la ley. En el contexto de la inclusión, ¿cómo debe ser considerada la respuesta entregada por la tienda?",
+   "opts": [
+    "Como una barrera, en tanto no reconoce el derecho de las personas con discapacidad a trabajar, en igualdad de condiciones con las demás, que se sustenta en la Ley N° 20.370/2009.",
+    "Como un avance, en tanto reconoce derecho a tener la oportunidad de ganarse la vida mediante un trabajo libremente elegido o aceptado en un mercado y un entorno laborales que sean abiertos, inclusivos y accesibles, que se sustenta en la Ley N° 20.845/2015.",
+    "Como una barrera, en tanto no reconoce derecho a tener la oportunidad de ganarse la vida mediante un trabajo libremente elegido o aceptado en un mercado y un entorno laborales que sean abiertos, inclusivos y accesibles, que se sustenta en la Ley N° 20.422/2010.",
+    "Como un avance, en tanto reconoce el derecho de las personas con discapacidad a trabajar, en igualdad de condiciones con las demás, que se sustenta en la Ley N° 21.015/2017."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 7,
+   "q": "¿Qué afirmación es correcta desde la mirada de un enfoque ecológico funcional?",
+   "opts": [
+    "Siempre que los y las estudiantes presentan limitaciones para aprender, es debido a su contexto familiar y situación actual de salud.",
+    "Todos y todas las estudiantes pueden aprender, independientemente de su grado de discapacidad.",
+    "Es importante reconocer la interacción que el o la estudiante tiene con los diferentes entornos.",
+    "Todas las decisiones sobre las estrategias a implementar respecto de un o una estudiante dependen del equipo interdisciplinario."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 8,
+   "q": "Una estudiante presenta un diagnóstico de parálisis cerebral tipo tetraparesia mixta, escoliosis moderada, discapacidad intelectual moderada y epilepsia. La estudiante se moviliza en silla de ruedas impulsada por un tercero, precisando apoyos físicos para el desarrollo de actividades uncionales de la vida diaria y tareas que impliquen habilidades motrices finas. A nivel comunicativo, la estudiante posee una comunicación pre simbólica (por medio de sonidos, señas propias, movimientos corporales y expresiones faciales) que le permiten realizar interacciones básicas como afirmar, solicitar, negar y protestar con interlocutores conocidos. En la evaluación realizada por la educadora diferencial, se observa la necesidad de incorporar apoyos que le permitan ampliar la interacción comunicativa con el entorno, así como aumentar su participación y comunicación en ambientes conocidos y no conocidos. De acuerdo con lo anterior, ¿qué recurso de apoyo se ajusta a las necesidades motoras de la estudiante, permitiéndole aumentar sus habilidades comunicativas?",
+   "opts": [
+    "Dispositivo Go Talk®.",
+    "Software Let Me Talk®.",
+    "Caja de conexiones.",
+    "Mouse adaptado con switch."
+   ],
+   "answer": "A",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 9,
+   "q": "Un estudiante que cursa sexto básico presenta necesidades educativas especiales múltiples asociadas a un trastorno del espectro autista y síndrome de Down. La docente observa barreras para el aprendizaje dentro de la asignatura de Matemática, particularmente en reconocer e identificar los datos esenciales de un problema matemático y aplicar diversas estrategias de resolución de problemas aprendidas en clase. Considerando los principios del Diseño Universal para el Aprendizaje (DUA), ¿qué estrategia es efectiva para apoyar a este estudiante?",
+   "opts": [
+    "Proporcionar representaciones visuales de los problemas matemáticos, como gráficos y diagramas.",
+    "Proporcionar ejemplos concretos que relacionen los problemas matemáticos con la vida real.",
+    "Emplear tecnología de asistencia, como calculadoras con voz o software de matemática.",
+    "Proporcionar información en diferentes formatos como texto, audio o video."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 10,
+   "q": "El docente de aula, dentro del proceso de evaluación de una estudiante de dos años que presenta un diagnóstico de trastorno del espectro autista y síndrome epiléptico, propone a la familia realizar un proceso centrado en la persona, llamado Proceso Oso. ¿Con qué objetivo el docente propone esta actividad en la evaluación de la estudiante?",
+   "opts": [
+    "Conocer al grupo familiar para evaluar las diferentes áreas del desarrollo.",
+    "Recopilar antecedentes médicos, educativos y de las diferentes áreas del desarrollo.",
+    "Favorecer la participación activa de la familia y el conocimiento en diferentes contextos.",
+    "Conocer el contexto educativo y recopilar antecedentes de carácter médico y familiar."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 11,
+   "q": "Una estudiante de once años presenta parálisis cerebral y discapacidad intelectual moderada. Se desplaza en silla de ruedas, presenta control de tronco y uso funcional de sus manos. Es una niña tímida y poco participativa en clases. Vive con su madre y su abuelo pensionado, y su contexto familiar se caracteriza por una baja sociabilidad. La docente de su nivel se plantea el objetivo de promover la participación de la estudiante en la comunidad y el uso de redes y servicios. Dada la situación planteada, ¿cuál de las siguientes estrategias es adecuada para fomentar la participación de la estudiante en su comunidad?",
+   "opts": [
+    "Solicitar al equipo psicosocial de la escuela una reunión con la familia de la estudiante para brindarles información sobre lugares comunitarios de interés y proporcionar actualizaciones regulares de cómo ha ido avanzando en el logro de algunos objetivos.",
+    "Coordinar con el equipo psicosocial de la escuela una reunión con la familia de la estudiante y, junto con la profesora, compartir un video sobre la importancia que tiene la integración comunitaria, además de sugerencias de cómo pueden apoyar su aprendizaje en casa.",
+    "Solicitar apoyo al trabajador social y a la psicóloga de la escuela para realizar una reunión con algunos vecinos cercanos a la familia para conocerlos y promover la integración comunitaria; además, orientar a la madre y abuelo en cómo apoyar a la estudiante en su proceso de aprendizaje.",
+    "Pedir apoyo al equipo psicosocial de la escuela para que entreviste a la familia de la estudiante y les proporcione información de actividades desarrolladas en la comunidad, además de entregar guías de trabajo para realizar en el hogar."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 12,
+   "q": "En un quinto básico, el equipo de aula ha implementado adecuaciones curriculares como única medida de respuesta a la diversidad. Sin embargo, estas no han ido precedidas por apoyos adecuados a los y las estudiantes para enriquecer sus experiencias de aprendizaje y responder a las diferencias individuales de todos y todas dentro del aula. Por esto, tampoco se han obtenido los resultados de aprendizaje esperados. Dada esta situación, ¿cuál es la principal barrera a nivel de aula que explica la falta de efectividad en la implementación de Adecuación Curricular Individual?",
+   "opts": [
+    "Que los y las profesionales se están enfocando en apoyar a los y las estudiantes que carecen de habilidades para prestar atención y que tienen mayores dificultades para acceder al currículum, dejando de lado a los estudiantes más avanzados.",
+    "Que, si la escuela no desarrolla condiciones para responder cotidianamente a las distintas necesidades de apoyo de todos y todas las estudiantes, necesariamente va a requerir ayudas extraordinarias para participar y avanzar en el currículum.",
+    "Que existen bajas expectativas a nivel del equipo de aula para aquellos estudiantes que presenten alguna necesidad educativa especial, por tanto, no se potencian las habilidades de este grupo de estudiantes, lo que limita la aplicación de una adecuación curricular.",
+    "Que a nivel de equipo de aula no existe la sensibilización apropiada sobre las necesidades educativas especiales, por lo que no se logran establecer adecuadamente los apoyos que requieren algunos y algunas estudiantes dentro de la sala de clases."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 13,
+   "q": "Una escuela especial que trabaja con estudiantes que presentan discapacidad múltiple se encuentra en proceso de actualización de su Plan de Mejoramiento Educativo. En Formación Ciudadana, el equipo del establecimiento decide incorporar el objetivo que corresponde a: “Promover el conocimiento, comprensión y análisis del Estado de Derecho y de la institucionalidad local, regional y nacional, y la formación de virtudes cívicas en los estudiantes”. ¿Qué acción permite el desarrollo del objetivo anterior, considerando la inclusión y la participación de estudiantes con discapacidad múltiple?",
+   "opts": [
+    "Encuentros semanales, planificados y guiados por los diversos cursos del establecimiento, en los cuales se aborden temáticas de connotación nacional y efemérides.",
+    "Implementación de clases activas, donde los y las estudiantes puedan opinar y participar libremente y de manera respetuosa.",
+    "Revisión de conceptos sobre derechos humanos y derechos de los niños a través de videos, una vez al mes, en clases de orientación.",
+    "Revisión anual y participativa de los reglamentos de evaluación, disciplina, convivencia y protocolos que norman la convivencia al interior de la comunidad educativa."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 14,
+   "q": "El trabajo dentro de una sala de clases con estudiantes que presentan necesidades educativas múltiples requiere de apoyo y monitoreo constante por parte del equipo de aula, así como también por parte de las familias, con el fin de que los y las estudiantes puedan realizar actividades en el hogar o participar en la escuela, cuando así se requiera. Dado lo anterior, ¿cuál de las siguientes situaciones es un ejemplo del trabajo colaborativo de la familia con la escuela con este propósito?",
+   "opts": [
+    "La docente comunica constantemente a través de la agenda escolar las actividades realizadas en la escuela y guía a las personas cuidadoras para que desarrollen actividades en casa, favoreciendo el trabajo en conjunto con la familia.",
+    "La docente invita a las familias para identificar aquellos temas que tienen más importancia para ellas y posteriormente planifica charlas educativas sobre temas relacionados con las necesidades educativas que presentan sus hijos o hijas.",
+    "La docente se reúne con las familias para establecer los objetivos a trabajar con sus hijas e hijos, realizan una planificación en la cual acuerdan ejecutar actividades sensoriales en conjunto, favoreciendo la participación y el aprendizaje tanto en la escuela como en el hogar.",
+    "La docente cita a las y los cuidadores a entrevista personal de forma semanal para conocer cómo progresan los o las estudiantes en las tareas escolares."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 15,
+   "q": "Una docente de educación diferencial debe determinar adecuaciones de acceso que le permitan a un estudiante de sexto básico que presenta discapacidad visual y un trastorno motor participar de las próximas elecciones del establecimiento. La actividad se enmarca en la asignatura de Historia, Geografía y Ciencias Sociales, en el eje de Formación Ciudadana, cuyo Objetivo de Aprendizaje es: “Participar en su comunidad, tomando parte en elecciones para una directiva de curso, evaluando las propuestas realizadas por los diferentes aspirantes y considerando la importancia de elegir personas responsables”. De acuerdo con el caso expuesto, ¿qué adecuaciones de acceso permitirían al estudiante informarse respecto de los candidatos y sus propuestas?",
+   "opts": [
+    "Magnificadores de pantalla.",
+    "Programas de voz.",
+    "Pantallas táctiles.",
+    "Material impreso en Braille."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 16,
+   "q": "Un docente de educación diferencial debe diseñar y seleccionar los apoyos para el Plan de Apoyo Individual (PAI) de una estudiante con necesidades educativas especiales múltiples (NEEM). Para ello, decide evaluar las áreas cognitiva y sensorial. Considerando los actuales enfoques de evaluación en NEEM, ¿qué alternativa orienta al docente respecto de su decisión?",
+   "opts": [
+    "Para diseñar y seleccionar adecuadamente los apoyos para esta estudiante es necesario priorizar las áreas de comunicación, sensorial y cognitiva.",
+    "La evaluación del área cognitiva es fundamental para diseñar y seleccionar los apoyos especializados que la estudiante pueda requerir para su proceso de aprendizaje.",
+    "Es necesario realizar una evaluación integral que incluya diferentes áreas de aprendizaje y funcionamiento, no solo la cognitiva y la sensorial.",
+    "Las áreas cognitiva y sensorial entregan la información necesaria para diseñar y seleccionar los apoyos especializados que la estudiante requiere para su proceso de aprendizaje."
+   ],
+   "answer": "C",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 17,
+   "q": "De acuerdo con la evolución de la Educación Especial, ¿en cuál de las siguientes situaciones educativas se refleja la aplicación del modelo de inclusión?",
+   "opts": [
+    "El educador diferencial retira a los y las estudiantes de la sala de clases en algunas asignaturas para entregarles apoyo especializado en el aula de recursos, según el diagnóstico que presenta cada uno.",
+    "El equipo de aula aplica diferentes estrategias diversificadas basadas en los principios del Diseño Universal de Aprendizaje para entregar los contenidos, según las necesidades de cada estudiante.",
+    "La educadora diferencial decide ubicar a las y los estudiantes con Necesidad Educativa Permanente en una misma fila y separadas de los y las estudiantes con Necesidad Educativa Transitoria, para facilitar su enseñanza.",
+    "El equipo de aula considera necesario separar a los y las estudiantes que tienen un rendimiento bajo, intermedio y avanzado, para poder crear estrategias diferenciadas para cada grupo."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 18,
+   "q": "En un curso de cuarto básico compuesto por veinte estudiantes, tres presentan necesidades educativas transitorias y otros tres, necesidades educativas permanentes. La profesora de Matemática ha decidido emplear diversos materiales concretos, visuales y auditivos para introducir texturas variadas, considerando objetos que están en el entorno cotidiano de los y las estudiantes. Considerando los fundamentos de la atención a la diversidad, ¿qué opción refleja el principio subyacente en la acción de la profesora?",
+   "opts": [
+    "Considerar los apoyos especialmente para los y las estudiantes que presentan una situación de discapacidad.",
+    "Maximizar las oportunidades de aprendizaje de todos los y las estudiantes, presentando la información de múltiples maneras.",
+    "Intervenir en su aula para destacar a los y las estudiantes con discapacidad y sus posibles respuestas.",
+    "Proporcionar un modelo de trabajo individualizado con los y las estudiantes que presentan discapacidad para nivelarlos en el proceso educativo."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 19,
+   "q": "En la asignatura de Lenguaje y Comunicación, la profesora de un primero básico de una escuela especial está planificando una actividad para desarrollar la comprensión lectora. Uno de sus estudiantes presenta parálisis cerebral de tipo tetraparesia espástica, baja visión y se encuentra en etapa inicial y pre-simbólica no convencional de la comunicación. De acuerdo con el contexto descrito, ¿qué recursos favorecen el desarrollo de la comunicación receptiva y la participación del estudiante en la actividad?",
+   "opts": [
+    "Dactilología en la mano y miniaturas de objeto.",
+    "Texto en Braille e imágenes en macrotipo.",
+    "Imágenes en macrotipo y texto en Braille.",
+    "Calendario de anticipación y señas en resonancia."
+   ],
+   "answer": "D",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 20,
+   "q": "Una niña de siete años que presenta discapacidad múltiple asiste por primera vez a una escuela especial debido al cambio de ciudad de su familia. El equipo que la recibe se plantea algunas opciones sobre el proceso de evaluación. Desde un enfoque centrado en la estudiante y su familia, ¿qué instrumento se debe utilizar para evaluar y comprender mejor las necesidades de apoyo de la estudiante?",
+   "opts": [
+    "Matriz de Comunicación, de Charity Rowland.",
+    "Proceso estrella, de María Bove.",
+    "Planificación Futura, de María Bove.",
+    "COACH (Choosin outcomes and accomodation for children), de Michael Giangreco."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 21,
+   "q": "Un estudiante de doce años que presenta diagnóstico de hemiparesia e hipoacusia bilateral, puede coordinar movimientos y se desplaza de forma autónoma. El estudiante se comunica de forma mixta, utilizando lengua de señas formales y la lectoescritura convencional, sin embargo, presenta algunas dificultades para comprender la organización de sus rutinas y anticipar actividades. Dadas sus características, la profesora ha estado evaluando la posibilidad de incorporar un sistema de comunicación que le permita trabajar y potenciar otras funciones comunicativas. Considerando lo descrito, ¿qué sistema de comunicación permite potenciar las funciones comunicativas del estudiante?",
+   "opts": [
+    "Uno con intercambio de fotografías reales, donde el estudiante pueda observarse a sí mismo realizando las actividades de rutinas diarias dentro de la escuela.",
+    "Uno basado en los calendarios de anticipación, donde se muestren al estudiante cajas de tiempo con objetos en miniatura para asociarlos con la actividad a realizar.",
+    "Uno de alta tecnología, donde pueda grabar su voz y seleccionar las palabras que necesita para comunicar y a la vez anticipar las actividades diarias.",
+    "Uno que considere pictogramas y la escritura de las actividades, donde pueda estructurar los tiempos y horarios dentro de la clase, asociando los pictogramas con la seña formal."
+   ],
+   "answer": "D",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 22,
+   "q": "Un docente recibe en su curso a una estudiante con características diagnósticas de discapacidad múltiple, por lo cual, con el equipo interdisciplinario, planifican el proceso de evaluación bajo el enfoque ecológico. Desde este enfoque, ¿cuáles son las principales características del proceso de evaluación?",
+   "opts": [
+    "Debe ser un proceso que se centre en la condición diagnóstica que presenta la estudiante y que considere instrumentos estandarizados de acuerdo con sus características.",
+    "Debe ser un proceso integral que considere la aplicación de instrumentos formales de acuerdo con la edad intelectual de la estudiante y sus necesidades en el contexto escolar.",
+    "Debe ser un proceso que considere instrumentos de evaluación estandarizados acordes a su edad intelectual, su contexto educativo y familiar.",
+    "Debe ser un proceso dinámico, flexible, funcional que considere a la familia, al equipo multiprofesional, al estudiante y que permita identificar intereses, destrezas y necesidades."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 23,
+   "q": "Un estudiante de quinto básico presenta un diagnóstico médico de coloboma palpebral bilateral y síndrome de Moebius y no tiene escolaridad anterior debido a la sobreprotección de sus padres por ser sordociego. Reconoce conceptos espaciales, sigue órdenes simples e identifica los pasos de su rutina diaria. Sin embargo, presenta dificultades en atención y concentración, no reconoce acciones, objetos ni personas en pictogramas. Puede identificar materiales tales como lápiz, pegamento o tijera y puede mantenerse en su puesto cuando realiza una tarea de interés. Considerando el caso anterior, ¿qué acción docente es la más adecuada para favorecer la participación, permanencia y aprendizaje del estudiante?",
+   "opts": [
+    "Incorporar adecuaciones curriculares y de acceso a los objetivos, según el Decreto N°83/2015.",
+    "Incorporar al diseño de aula estrategias diversificadas, según el Diseño Universal de Aprendizaje.",
+    "Aplicar un calendario de anticipación con objetos referentes, según el enfoque ecológico funcional.",
+    "Aplicar una evaluación funcional integral, según las directrices del Decreto 170/90."
+   ],
+   "answer": "D",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 24,
+   "q": "Un docente inicia un proceso de evaluación diagnóstica integral de una estudiante con discapacidad múltiple, derivada por el equipo psicosocial de un hogar protegido para niños y niñas, con el propósito de determinar los recursos y apoyos que la estudiante requiere para alcanzar su máximo desarrollo y aprendizaje. Desde el enfoque ecológico funcional, ¿qué criterios debe considerar el docente en el proceso de evaluación?",
+   "opts": [
+    "Considerar un proceso evaluativo que se desarrolle a través de instrumentos que permitan obtener información del desempeño y necesidades de la estudiante.",
+    "Considerar la participación de los profesionales de la escuela en los procesos de evaluación, mediante la utilización de instrumentos formales y estandarizados.",
+    "Considerar en el proceso evaluativo la aplicación de instrumentos funcionales y técnicas específicas que permitan obtener información del desempeño de la estudiante en el aula.",
+    "Considerar un proceso evaluativo que se desarrolle en ambientes naturales, basado en determinar las fortalezas en todas las áreas y mediante instrumentos formales e informales."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 25,
+   "q": "“La adecuación curricular es una herramienta pedagógica que permite equiparar condiciones para que estudiantes con Necesidades Educativas Especiales puedan acceder, participar y progresar en su proceso de enseñanza aprendizaje”. ¿A qué principio del decreto N°83/2015 hace referencia la afirmación anterior?",
+   "opts": [
+    "Igualdad de oportunidades.",
+    "Valoración de la inclusión.",
+    "Flexibilidad en la respuesta educativa.",
+    "Calidad educativa con equidad."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 26,
+   "q": "En una escuela se están preparando para recibir a tres estudiantes con sordera y con trastorno motor leve. Apelando al Principio de Accesibilidad Universal, ¿qué acciones debería implementar la escuela a modo de preparación para recibir a estos estudiantes?",
+   "opts": [
+    "Capacitarse en relación con las Necesidades Educativas Especiales Múltiples, especialmente en el área de Comunicación.",
+    "Solicitar la colaboración de una persona intérprete de señas para realizar un acompañamiento inicial.",
+    "Preparar una evaluación diagnóstica para determinar las necesidades de los estudiantes y los apoyos educativos con que están familiarizados.",
+    "Esperar a que lleguen para poder evaluarlos y posteriormente definir posibles apoyos."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 27,
+   "q": "En un segundo básico se encuentra matriculada una estudiante que presenta baja visión y un trastorno motor leve que afecta sus extremidades inferiores. La docente de educación diferencial, junto al docente, planifica una actividad con una diversidad de materiales que permiten a todos los y las estudiantes participar de la clase. Entre los materiales que se utilizan hay: elementos gráficos, elementos concretos con diversidad de texturas, tamaños y con contrastes. De acuerdo con la descripción anterior, ¿qué principio de accesibilidad universal han aplicado los docentes?",
+   "opts": [
+    "Principio de presentación.",
+    "Principio de representación.",
+    "Principio de flexibilidad.",
+    "Principio de diversidad."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 28,
+   "q": "¿Cuál es el propósito de la Evaluación Diagnóstica Integral?",
+   "opts": [
+    "Identificar las necesidades y posibles apoyos que requieren las y los estudiantes en el contexto escolar y familiar.",
+    "Identificar el tipo de discapacidad y derivación a contexto educativo pertinente, ya sea en programa de integración o escuela especial.",
+    "Identificar la presencia del déficit y condición de salud que presentan los y las estudiantes en el contexto educativo.",
+    "Identificar habilidades intelectuales, conceptuales, prácticas y sociales que presentan las y los estudiantes en los diferentes contextos."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 29,
+   "q": "Un estudiante con discapacidad múltiple, junto a su círculo de soporte, ha participado en un proceso de planificación futura con el objetivo de determinar sus apoyos y requerimientos educativos. En conjunto, decidieron considerar prioritario aumentar su participación tanto en su entorno barrial como escolar. Según lo anterior, ¿qué acciones pedagógicas es pertinente implementar en el plan de transición individual del estudiante?",
+   "opts": [
+    "Plan de uso de dispositivos y equipos en el hogar.",
+    "Plan de orientación vocacional, laboral y profesional.",
+    "Plan de salud integral, sexual y reproductiva.",
+    "Plan de orientación y movilidad en contextos socio-comunitarios."
+   ],
+   "answer": "D",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 30,
+   "q": "Una estudiante de ocho años presenta un desempeño que manifiesta un retraso global en todas las áreas del desarrollo, dado un diagnóstico de encefalocele occipital, síndrome hipotónico, microcefalia, genopatía, epilepsia y retraso en su desarrollo psicomotor. La estudiante reconoce algunos objetos de su vida cotidiana, sin lograr nominarlos, reacciona a sonidos y voces familiares y asocia algunos objetos a actividades de su vida diaria. Su profesora requiere trabajar el siguiente Objetivo de Aprendizaje adaptado para el curso: “Identificar y describir la ubicación y la función de los sentidos”. Dado el contexto anterior, ¿qué adecuación curricular permitirá a la estudiante aprender la ubicación y función de los sentidos?",
+   "opts": [
+    "Emplear un sistema de calendarios de anticipación, donde ella pueda explorar un objeto y asociarlo al sentido correcto, dándole la posibilidad de realizar elecciones según sus intereses para degustar, tocar, oler, sentir y oír.",
+    "Utilizar un libro o carpeta de comunicación que incluya la rutina de la actividad considerando la ubicación y función de los sentidos, manipulando objetos en miniatura y algunos pictogramas para ser relacionados por la estudiante.",
+    "Armar un cuaderno de experiencias donde la estudiante incorpore algunos objetos o partes de ellos que hayan llamado su atención o que más haya disfrutado a través de algún sentido, para luego recordarlas con ayuda de su profesora o familia.",
+    "Incorporar el uso de tecnologías asistidas para que la estudiante pueda utilizar pulsadores o comunicadores como Go Talk®, trabajando vocabulario relacionado a los sentidos, la ubicación y sus funciones."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 31,
+   "q": "De acuerdo con lo establecido por el Decreto N°83/2015, ¿en cuál de los siguientes casos se debe considerar la aplicación de adecuaciones curriculares de acceso?",
+   "opts": [
+    "Cuando la evaluación psicoeducativa determina que un estudiante requiere apoyos significativos para participar en el currículo.",
+    "Cuando tras el análisis de los resultados de la evaluación inicial de aula se determina que los apoyos entregados anteriormente a un estudiante no fueron efectivos.",
+    "Cuando la programación diversificada de aula no es efectiva para asegurar la participación y aprendizaje de un estudiante que experimenta mayores barreras en su aprendizaje.",
+    "Cuando ciertos estudiantes muestren Necesidades Educativas Especiales de carácter transitorio, pese a las estrategias y apoyos de que dispone el docente."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 32,
+   "q": "Un estudiante de nueve años que cursa tercero básico en una escuela especial, presenta diagnóstico de síndrome de Down y miopía. El estudiante reconoce su nombre escrito y el de algunos compañeros, identifica los sonidos iniciales de las palabras, busca palabras que riman y presenta un lenguaje oral inteligible. Considerando lo anterior, ¿qué método de lectoescritura es adecuado para el estudiante?",
+   "opts": [
+    "Método fonético-fonológico.",
+    "Método silábico.",
+    "Método global.",
+    "Método mixto."
+   ],
+   "answer": "C",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 33,
+   "q": "Una estudiante de tercero básico de una escuela especial presenta compromiso motor, específicamente en sus extremidades superiores, por lo que el equipo interdisciplinario de la escuela se encuentra ideando una propuesta para favorecer el uso funcional de sus manos en las diversas asignaturas. Desde un enfoque de trabajo colaborativo, ¿cuál de las siguientes acciones es adecuada para favorecer el desarrollo de esta habilidad en la estudiante?",
+   "opts": [
+    "Establecer una reunión con la familia para entregar indicaciones sobre cómo favorecer el desarrollo de esta habilidad.",
+    "Dictar un taller liderado por el kinesiólogo y el terapeuta ocupacional para orientar el uso funcional de las manos.",
+    "Organizar sesiones de terapia con el kinesiólogo y el terapeuta ocupacional para el trabajo de esta habilidad.",
+    "Planificar en equipo los momentos en que se puede intencionar el uso funcional de sus manos en las diversas clases."
+   ],
+   "answer": "D",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 34,
+   "q": "¿Qué estrategia utilizaría para incluir a la familia en el proceso de evaluación psicopedagógica?",
+   "opts": [
+    "Matrícula.",
+    "Reunión de apoderados.",
+    "Cuestionario.",
+    "Anamnesis."
+   ],
+   "answer": "D",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 35,
+   "q": "Un estudiante de doce años presenta un diagnóstico de mielomeningocele operada, epilepsia y escoliosis. A nivel motor, posee control de tronco y extremidades superiores que le permiten mover su silla de ruedas en trayectos cortos hacia adelante preferentemente, sin embargo, logra con dificultad realizar cambios de posición y virajes. A nivel familiar, es hijo único y actualmente sus redes de participación son el hogar y la escuela, con escasos vínculos sociales. A nivel comunicativo, utiliza un sistema de comunicación aumentativo y alternativo de alta tecnología de manera funcional, manifestando sus necesidades y sentimientos a través del recurso comunicativo. Considerando la situación planteada, ¿qué beneficios tendría para este estudiante participar en un equipo de básquetbol de silla de ruedas?",
+   "opts": [
+    "Sociales, psicológicos y físicos.",
+    "Curriculares, comunitarios y de interacción.",
+    "Pedagógicos, sensoriales y motores.",
+    "Culturales, psicológicos y motores."
+   ],
+   "answer": "A",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 36,
+   "q": "Una herramienta fundamental para el despliegue de la Educación Inclusiva, desde la perspectiva del resguardo del derecho a la educación, son las “5 Dimensiones del Derecho a Educación en contextos de emergencia”. Una de las 5 dimensiones define que “los estados deben garantizar la existencia de instituciones, recursos físicos, personal y programas educativos en cantidad suficiente para atender a la diversidad”. Renna, H. y Rossi, V. (2022). Marco de acción para garantizar el derecho a la educación: herramientas para la inclusión educativa de personas en contexto de movilidad; reconstruir sin ladrillos. UNESCO. Según la definición anterior, ¿a qué dimensión del derecho a educación se refiere?",
+   "opts": [
+    "Adaptabilidad.",
+    "Aceptabilidad.",
+    "Accesibilidad.",
+    "Disponibilidad."
+   ],
+   "answer": "D",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 37,
+   "q": "El instituto de rehabilitación Teletón, luego de la evaluación de los profesionales de la salud, se recomienda a la familia de una niña de cuatro años incorporarse a una escuela especial debido a las necesidades de apoyo que requiere en todas las áreas. Frente a esta solicitud, la familia se dirige a una escuela especial en su comuna para realizar el proceso de matrícula. De acuerdo con el enunciado, ¿qué documento debe solicitar la escuela para concretar la matrícula de la estudiante?",
+   "opts": [
+    "Informe de evaluación diagnóstica de un profesional idóneo.",
+    "Certificado del Registro Nacional de Discapacidad.",
+    "Informe de evaluación pedagógica de un profesional idóneo.",
+    "Certificado de interconsulta o derivación a un profesional idóneo."
+   ],
+   "answer": "A",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 38,
+   "q": "Un docente va a trabajar el siguiente Objetivo de Aprendizaje para segundo básico en la asignatura de Historia, Geografía y Ciencias Sociales: Secuenciar acontecimientos y actividades de la vida cotidiana, personal y familiar, utilizando categorías relativas de ubicación temporal, como antes, después; ayer, hoy, mañana; día, noche; este año, el año pasado, el año próximo. En el curso hay un estudiante que presenta baja visión y discapacidad intelectual moderada, a quien el docente debe integrar. Considerando la situación anterior, ¿cuál de las siguientes acciones del docente corresponde a una adaptación de acceso al currículum para el estudiante?",
+   "opts": [
+    "Propiciar el uso de imágenes táctiles y material concreto para representar los conceptos de tiempo y secuencia.",
+    "Propiciar que coloree unas figuras que ilustran los conceptos de tiempo y secuencia.",
+    "Propiciar que construya un mapa conceptual de los contenidos vistos sobre tiempo y secuencia.",
+    "Propiciar que conteste un cuestionario que evalúa la comprensión de los conceptos de tiempo y secuencia."
+   ],
+   "answer": "A",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 39,
+   "q": "Un estudiante que presenta un diagnóstico parálisis cerebral, se comunica en base a sonidos con intención, presenta comprensión de órdenes simples, que manifiesta con movimientos oculares cuando se le habla, movimiento corporal y se mantiene atento a la instrucción. Se observan habilidades visuales y cognitivas que le permiten un buen desempeño en el aula. La educadora diferencial, junto con el profesor de Historia, integra a su Plan de Adecuación Curricular, el siguiente Objetivo de Aprendizaje: Aplicar conceptos relacionados con el tiempo (días, semanas, meses, años, antes, después). Considerando las características del estudiante, ¿cuál de las siguientes adecuaciones curriculares de acceso debe utilizar el docente para atender a sus necesidades educativas?",
+   "opts": [
+    "Presentar la información a través de material audiovisual.",
+    "Presentar la información a través de diversidad de guías de aprendizaje.",
+    "Presentar la información a través de un calendario de anticipación diario y semanal.",
+    "Representar la información a través de elementos concretos referentes."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 40,
+   "q": "El educador diferencial decide visitar el barrio donde vive una estudiante, quien tiene diagnóstico de parálisis cerebral leve, que le provoca un cuadro de epilepsia. La finalidad de la visita es identificar las posibilidades de integración que ofrece el entorno de la estudiante, consultar a la familia por la frecuencia de los episodios de epilepsia y observar el comportamiento con sus pares en el barrio y con su familia. ¿Cuáles son las dimensiones de la evaluación psicopedagógica que orienta la visita que realiza este educador?",
+   "opts": [
+    "Conducta adaptativa, habilidades intelectuales, prácticas y conceptuales.",
+    "Contexto, salud, participación, interacción y roles sociales.",
+    "Conducta adaptativa y habilidades intelectuales.",
+    "Entorno, capacidades intelectuales, habilidades sociales y prácticas."
+   ],
+   "answer": "B",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 41,
+   "q": "Un estudiante de siete años, que actualmente cursa segundo básico, presenta un trastorno del espectro autista, muestra una conducta exploratoria activa en el aula, con una baja organización y funcionalidad, y también ha demostrado desarrollo de habilidades motoras como correr a distintas velocidades y subir escaleras; sin embargo, el área se ve interferida por necesidades a nivel sensorial. El equipo interdisciplinario, liderado por el docente, propone incorporarlo a un programa de estimulación sensorial que incluya materiales que le entreguen información táctil, vestibular y propioceptiva. ¿Qué beneficios tendrá para el estudiante la incorporación a este programa de estimulación sensorial?",
+   "opts": [
+    "Favorecer la exploración de su entorno de forma organizada y alcanzar aprendizajes significativos.",
+    "Favorecer su participación en actividades académicas desde su propio puesto de trabajo.",
+    "Desarrollar habilidades motoras de desplazamiento y coordinación óculo manual.",
+    "Desarrollar habilidades de interacción socioemocionales adecuadas en el entorno escolar."
+   ],
+   "answer": "A",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 42,
+   "q": "¿Cuáles son los principios de una educación inclusiva sobre los que se deben construir comunidades educativas inclusivas?",
+   "opts": [
+    "Diversidad, compromiso de cambio, enfoques metodológicos inclusivos y participación de la comunidad.",
+    "Dignidad del ser humano, interés superior del niño, autonomía progresiva y derecho a participar.",
+    "Educación flexible, interculturalidad, atención a la diversidad, derechos humanos y contexto inclusivo.",
+    "Accesibilidad, diseño universal, equidad de género, participación e intersectorialidad."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 43,
+   "q": "Un estudiante de doce años con necesidades educativas especiales múltiples asociadas a un diagnóstico de trastorno del espectro autista utiliza una carpeta de intercambio de imágenes (PECS) como sistema de comunicación aumentativo y alternativo de comunicación (SAAC). El estudiante ha comenzado a mostrar intención por comunicarse con otros jóvenes de su edad, específicamente en clases de deporte a las que asiste semanalmente. Sin embargo, su familia no siempre recuerda llevar su SAAC a estos contextos fuera de la escuela. De acuerdo con lo anterior, ¿qué estrategia pedagógica puede utilizar la docente de educación diferencial para asegurar la participación y socialización del estudiante?",
+   "opts": [
+    "Implementar un SAAC diferente para cada contexto y para cada una de las personas con las que interactúa.",
+    "Implementar un SAAC solo en el contexto escolar con la finalidad de asegurar su uso correcto.",
+    "Implementar y generalizar el uso del mismo SAAC en todos los contextos y personas con las que interactúa.",
+    "Implementar su SAAC solo en el contexto familiar, ya que son quienes lo acompañan a sus clases de deporte."
+   ],
+   "answer": "C",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 44,
+   "q": "De acuerdo con lo establecido por el Decreto N°170/2009 la evaluación integral de las y los estudiantes con discapacidades múltiples es un proceso dinámico y flexible que debe basarse en un enfoque multidisciplinario y global. Los resultados de la evaluación deben señalar, además, los apoyos y recursos que la persona requiere para alcanzar su máximo desarrollo y aprendizaje. De acuerdo con lo descrito, ¿qué tipo de evaluación debe implementar el profesional de educación especial?",
+   "opts": [
+    "Una evaluación de carácter funcional.",
+    "Una evaluación de carácter formal.",
+    "Una evaluación de carácter formativo.",
+    "Una evaluación de carácter familiar."
+   ],
+   "answer": "A",
+   "area": "Evaluación y diagnóstico"
+  },
+  {
+   "n": 46,
+   "q": "En una escuela especial, el kinesiólogo del equipo interdisciplinario sugiere a la familia de una estudiante de cinco años que asiste a kínder, incorporar el movimiento de rotación de la muñeca dentro de la rutina diaria. ¿Cómo se relaciona la sugerencia del kinesiólogo con el enfoque ecológico funcional?",
+   "opts": [
+    "Orienta que la estimulación del movimiento sea en contextos reales y con sentido para la estudiante.",
+    "Estimula el movimiento de forma sistemática y prolongada para una mejor rehabilitación de la estudiante.",
+    "Releva la importancia de las actividades de rehabilitación que la estudiante realiza dentro del aula.",
+    "Permite a la estudiante estimular todas las áreas de su desarrollo a través de estrategias específicas."
+   ],
+   "answer": "A",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 47,
+   "q": "La familia de un estudiante de trece años, quien se encuentra próximo a egresar del nivel de Enseñanza Básica de una escuela especial, se encuentra temerosa sobre el futuro de su hijo; por este motivo, el equipo ha decidido informar a la familia sobre las diferentes opciones vocacionales para el estudiante, como estrategia para evitar la posible deserción. Dado el contexto anterior, ¿qué estrategia puede sugerir el equipo para favorecer las expectativas de la familia en la definición de los objetivos vocacionales del estudiante?",
+   "opts": [
+    "Evaluación vocacional del estudiante a través de instrumentos formales y exploración de centros de formación laboral.",
+    "Planificación futura, la que permite establecer prioridades y un marco desde el cual situar las posibilidades de participación de la familia en el Plan de Apoyo Individual.",
+    "Anamnesis, porque permite comprender la historia del estudiante en diversos ámbitos y, de acuerdo con eso, visualizar las posibilidades de participación de la familia en el Plan de Apoyo Individual.",
+    "Observación del estudiante en el aula, porque permite desarrollar habilidades en la familia y, de esta forma, favorecer la participación de ella en el Plan de Apoyo Individual."
+   ],
+   "answer": "B",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 48,
+   "q": "Una profesora trabaja la percepción auditiva, táctil y visual con un estudiante de nueve años con parálisis cerebral leve, en el marco del siguiente Objetivo de Aprendizaje de Ciencias Naturales: Reconocer y comparar diversas plantas y animales de nuestro país, considerando las características observables, y proponiendo medidas para su cuidado. Considerando la situación anterior, ¿cuál de las siguientes actividades favorece el logro de este objetivo?",
+   "opts": [
+    "Escuchar una fábula para luego identificar las especies animales y vegetales en conjunto con la docente quien, de ser necesario, dramatiza algunos personajes.",
+    "Presentar distintas especies de plantas medicinales locales con distintos aromas para ser nombradas, manipuladas y trasplantadas en el huerto comunitario.",
+    "Reproducir un video animado sobre las características de la flora y fauna autóctona de nuestro país para luego contestar verbalmente una serie de preguntas, con apoyo permanente de la docente.",
+    "Salir a terreno para reconocer las diferentes especies vegetales presentes en los alrededores de las dependencias, identificándolas por su nombre y dando alguna característica."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 49,
+   "q": "Un estudiante de segundo básico presenta necesidades educativas especiales múltiples asociadas a un diagnóstico de trastorno del espectro autista y discapacidad visual (ceguera total). Luego de la evaluación diagnóstica integral, se han determinado algunos criterios de adecuación curricular para facilitar su participación y aprendizaje. La docente de educación diferencial le ha solicitado al profesor de asignatura de Matemática realizar la siguiente modificación: • OA original: Identificar las unidades y decenas en números de 0 a 100, representando las cantidades de acuerdo con su valor posicional, con material concreto pictórico y simbólico. • Objetivo adecuado: Identificar unidades y decenas en números de 0 a 50, representando la cantidad con material concreto. Según la situación planteada, ¿qué criterio de adecuación curricular fue utilizado para el caso del estudiante?",
+   "opts": [
+    "Priorización de los objetivos y de los contenidos.",
+    "Eliminación de aprendizajes.",
+    "Graduación de los niveles de complejidad.",
+    "Enriquecimiento del currículum."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 50,
+   "q": "En un segundo nivel de transición de una escuela especial se trabaja la Unidad La Navidad. El objetivo de la primera sesión es identificar los símbolos que representan la Navidad en los diversos contextos en los cuales viven los y las estudiantes. Dentro del grupo se encuentra un estudiante de cinco años, con dificultades significativas para focalizar su atención y participar de las actividades, ya que es sordo profundo en el oído izquierdo y tiene hipoacusia moderada en el oído derecho. Tiene resto visual que no es funcional y se moviliza en silla de ruedas propulsada por un tercero. La educadora trabaja en el diseño de una actividad que considere estrategias de apoyo al estudiante que le ayuden a focalizar su atención y, por lo tanto, su participación en clases. A partir de las características y necesidades del estudiante, ¿qué actividad puede favorecer su atención y participación en clase?",
+   "opts": [
+    "Cuenta cuentos que incorpore estrategias de aprendizaje táctil de tipo: atención táctil mutua y claves toque.",
+    "Cuenta cuentos que incorpore estrategias de aprendizaje táctil de tipo: claves de objeto, señas coactivas y modelaje táctil mano bajo mano.",
+    "Canciones infantiles que incluyan claves de objeto, modelaje táctil mano sobre mano y claves toque.",
+    "Canciones infantiles que incluyan atención táctil mutua, señas coactivas y modelaje táctil mano sobre mano."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 51,
+   "q": "Una estudiante de segundo básico de una escuela especial presenta necesidades educativas especiales múltiples asociadas a un diagnóstico de parálisis cerebral espástica de tipo diplejía y de discapacidad intelectual. El principal reto que presentan los profesionales es asegurar las condiciones de accesibilidad para su participación en el aula, dado que la estudiante no logra recepcionar adecuadamente la información entregada por su profesor y comunicar sus inquietudes, ideas o necesidades. De acuerdo con la situación anterior, ¿qué apoyos especializados se deben priorizar en un Plan de Apoyo Individual para la estudiante?",
+   "opts": [
+    "Mobiliario adaptado.",
+    "Sistema alternativo y aumentativo de comunicación.",
+    "Apoyo de técnicas para el posicionamiento y la movilización.",
+    "Adaptación de utensilios y herramientas de trabajo."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 52,
+   "q": "En el proceso de evaluación diagnóstica integral, el equipo interdisciplinario realiza una serie de procesos evaluativos, entre los cuales se destaca la planificación centrada en la persona. Para esto, el equipo interdisciplinario se dirige al hogar del estudiante con el fin de recabar información sobre la familia y su entorno cercano. Desde el enfoque multidimensional, ¿a qué dimensión responde la actividad realizada por el equipo interdisciplinario?",
+   "opts": [
+    "Participación.",
+    "Conducta adaptativa.",
+    "Contexto.",
+    "Habilidades intelectuales."
+   ],
+   "answer": "C",
+   "area": "Familia, comunidad y trabajo colaborativo"
+  },
+  {
+   "n": 53,
+   "q": "Un estudiante presenta un diagnóstico médico de tetraparesia espástica, secuela de traumatismo encéfalo craneano, discapacidad intelectual moderada y déficit visual leve. A partir de la evaluación diagnóstica integral realizada en la escuela para la determinación de apoyos, se observa que el estudiante a nivel comunicativo manifiesta conducta comunicativa emergente, es decir, posee conciencia de causa-efecto, mantiene la atención durante una actividad corta y es capaz de hacer elecciones entre dos opciones concretas. A nivel motor, se observan dificultades de movimiento en sus cuatro extremidades, sin embargo, se ha observado control motor voluntario en una de sus manos. El estudiante se muestra atento a las actividades del entorno, sin embargo, presenta una baja motivación, por lo que su participación en clases se caracteriza por ser pasiva. Es por esto que el docente a cargo del curso ha implementado un comunicador tipo pulsador con salida de voz como estrategia para favorecer su participación en el aula. Dada la situación anterior, ¿qué características del estudiante determinan la implementación de este recurso de aprendizaje?",
+   "opts": [
+    "Conducta comunicativa emergente y conciencia causa-efecto.",
+    "Control voluntario en una de sus manos y realización de elecciones entre dos opciones concretas.",
+    "Atención en una actividad corta y conciencia causa-efecto.",
+    "Presta atención en actividades del entorno y control voluntario en una de sus manos."
+   ],
+   "answer": "A",
+   "area": "Comunicación y lenguaje"
+  },
+  {
+   "n": 54,
+   "q": "Una estudiante que presenta necesidades educativas múltiples derivadas de parálisis cerebral y sordoceguera logra reconocer y anticipar los lugares y actividades principalmente por sus habilidades sensoriales, específicamente por el olfato. De acuerdo con la descripción del caso, ¿qué estrategia utilizaría para favorecer la participación y aprendizaje de la estudiante?",
+   "opts": [
+    "Incorporar estrategias de estimulación a nivel sensorial.",
+    "Incorporar difusores con aromas significativos en las salas de clases.",
+    "Incorporar difusores de aromaterapia en las salas de clases.",
+    "Incorporar programa de integración a nivel sensorial."
+   ],
+   "answer": "B",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 55,
+   "q": "En una escuela especial, una estudiante de siete años presenta necesidades educativas especiales múltiples, derivadas de parálisis cerebral de tipo espástica. Tiene un reflejo tónico laberíntico hacia el lado derecho, visión periférica funcional en el ojo izquierdo, mientras que en el ojo derecho es completamente ciega. Su reflejo motor la mantiene con la cabeza inclinada hacia arriba y a la derecha de forma constante, lo que dificulta su atención en las actividades. Para atender a esta necesidad, el equipo interdisciplinario de la escuela ha pensado incluir en el Plan de Apoyo Individual de la estudiante algunas adecuaciones curriculares de acceso. Considerando este contexto, ¿bajo qué criterio de adecuación curricular de acceso se debe apoyar a la estudiante según sus características y necesidades?",
+   "opts": [
+    "Bajo el criterio de presentación de la información, dado que se debiera considerar presentar la información por el lado derecho.",
+    "Bajo el criterio de entorno, dado que se debiera ubicar a la estudiante cerca de una ventana, para que la luz ingrese por el lado izquierdo, así tenderá a inhibir el reflejo tónico y disponer su atención para las actividades.",
+    "Bajo el criterio de formas de respuesta y en adecuación curricular de sentido, se le debiera permitir responder desde la posición que mantiene durante la clase.",
+    "Bajo el criterio de organización del tiempo y el horario, para lo que se debiera reducir el tiempo de la clase para que la estudiante pueda tener pausas entre actividades o mayor tiempo para desarrollarlas."
+   ],
+   "answer": "B",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 56,
+   "q": "Una estudiante con Necesidades Educativas Especiales Múltiples (NEEM) asociadas a un diagnóstico de síndrome de Down, cursa un tercero básico en un establecimiento con Programa de Integración Escolar. De acuerdo con los resultados de la evaluación diagnóstica integral, la estudiante muestra un ritmo de aprendizaje más lento que el promedio de su clase, y la necesidad de apoyos para la resolución de problemas y la comunicación expresiva. De acuerdo con los antecedentes, ¿por qué es necesario incluir la temporalización dentro de los criterios de adecuación curricular para la estudiante?",
+   "opts": [
+    "Porque se requieren modificaciones en el acceso a la información.",
+    "Porque se requiere jerarquizar los objetivos de aprendizaje por prioridad.",
+    "Porque se requiere de una graduación distinta para conseguir los objetivos de la clase.",
+    "Porque se requiere que los objetivos estén por sobre las capacidades demostradas por la estudiante."
+   ],
+   "answer": "C",
+   "area": "Planificación y adecuaciones curriculares"
+  },
+  {
+   "n": 57,
+   "q": "En un primero básico con ocho estudiantes con discapacidad múltiple en un establecimiento de Educación Especial, el docente de Historia, Geografía y Ciencias Sociales plantea el siguiente Objetivo de Aprendizaje: Nombrar y secuenciar días de la semana y meses del año, utilizando calendarios, e identificar el año en curso. Las habilidades de los y las estudiantes fluctúan entre diferentes funcionalidades, que van desde conductas con baja intención comunicativa hasta estudiantes en transición de comunicación intencional convencional a símbolos concretos. Y, por otro lado, en el ámbito motor, estudiantes que, en general, presentan baja funcionalidad de sus extremidades, motivo por el cual el equipo educativo ha determinado incorporar el desarrollo motor de manera transversal en las diferentes asignaturas. De acuerdo con la situación descrita, ¿qué experiencias de aprendizaje debe incorporar el docente para lograr el propósito del equipo educativo en su asignatura?",
+   "opts": [
+    "Organización diaria de un calendario de anticipación compuesto por pictogramas, palabras u objetos concretos con el objetivo de secuenciar la fecha, considerando día, mes y año.",
+    "Incorporación de sistemas de comunicación para todos y todas las estudiantes para que verbalicen la fecha en que se encuentran.",
+    "Confección de un calendario personalizado tipo foto-cartel para ser usado de manera diaria por cada estudiante.",
+    "Incorporación de una agenda diaria en la que cada estudiante al iniciar su jornada escribe o marca el día, mes y año."
+   ],
+   "answer": "A",
+   "area": "Estrategias didácticas y recursos"
+  },
+  {
+   "n": 58,
+   "q": "Un estudiante de cuarto básico tiene necesidades educativas especiales múltiples asociadas a una discapacidad motora. Una de las recomendaciones entregadas por la kinesióloga en su Plan de Apoyo Individual es que el estudiante se mantenga en posición “de pie” en diferentes momentos de la rutina escolar. De acuerdo con esta situación, ¿cuál de las siguientes ayudas técnicas podría facilitar la participación del estudiante en esta posición?",
+   "opts": [
+    "Tabla de transferencia.",
+    "Asiento de posicionamiento.",
+    "Un dispositivo bipedestador.",
+    "Andador de cuatro ruedas con apoyo."
+   ],
+   "answer": "C",
+   "area": "Desarrollo motor y autonomía"
+  },
+  {
+   "n": 59,
+   "q": "Al pensar en una educación inclusiva se piensa al mismo tiempo en un enfoque de derechos. ¿Qué alternativa refleja esta idea?",
+   "opts": [
+    "Educación inclusiva desde un enfoque de derechos implica considerar que todos aprenden de la misma manera y por ello tienen los mismos derechos que deben ser atendidos por el personal de las escuelas.",
+    "Educación inclusiva desde un enfoque de derechos implica aceptar y preocuparse de la educación de ese estudiante que presenta discapacidad.",
+    "Educación inclusiva desde un enfoque de derechos implica un proceso dinámico en el cual se reconoce, valora y responde, de manera pertinente, a la diversidad de características, intereses, posibilidades y expectativas de las niñas y los niños.",
+    "Educación inclusiva desde un enfoque de derechos implica aceptar a los estudiantes que presenten necesidades educativas transitorias en un rango leve con la finalidad de obtener logros significativos a corto plazo."
+   ],
+   "answer": "C",
+   "area": "Marco normativo y enfoque inclusivo"
+  },
+  {
+   "n": 60,
+   "q": "En la educación de los y las estudiantes que presentan discapacidad múltiple se considera relevante incorporar el enfoque biopsicosocial, dado el énfasis en una mirada integral de la persona durante todo el proceso educativo. ¿Qué opción considera todos los factores que incorpora el enfoque biopsicosocial?",
+   "opts": [
+    "Factores que incluyen las emociones, la salud mental y las amistades.",
+    "Factores vinculados a la salud, las relaciones interpersonales y los distintos contextos del estudiante.",
+    "Factores vinculados a las relaciones sociales, a la amistad y a las actividades físicas necesarias para el trabajo.",
+    "Factores físicos y sociales que enriquecen la vida de los estudiantes."
+   ],
+   "answer": "B",
+   "area": "Marco normativo y enfoque inclusivo"
+  }
+ ],
+ "pendientes": [
+  45
+ ]
+}

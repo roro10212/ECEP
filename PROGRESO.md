@@ -16,7 +16,7 @@ Estados: `pendiente` · `en curso` · `listo` · `falta descargar` · `parcial` 
 | Trastorno del Espectro Autista | especial-tea | parcial | 2017–2019, 2022, 2024 | 223 | 3 pendientes con figura: 2017 #28, 2018 #41, 2019 #4. 2020, 2021 y 2023 idénticos a 2022 (misma prueba y claves): se usó solo 2022. |
 | Discapacidad Auditiva | especial-da | parcial | 2017–2019, 2022, 2024 | 206 | 20 pendientes con figura/imagen: 2017 #1, #9, #10; 2018 #2, #10, #14, #32, #36, #41; 2019 #6, #10, #17, #27, #34, #44; 2024 #17, #30, #33, #50, #60. 2020, 2021 y 2023 idénticos a 2022 (misma prueba y claves): se usó solo 2022 (texto limpio de la edición 2020). 2019 #56 se transcribe tal cual (enunciado y alternativas no calzan en el cuadernillo) con clave oficial D. |
 | Discapacidad Visual | especial-dv | parcial | 2017–2019, 2022, 2024 | 212 | 7 pendientes con figura/imagen: 2018 #41, 2019 #25, 2022 #39, #43, #49, #56, 2024 #54. 2020, 2021 y 2023 idénticos a 2022 (misma prueba y claves): se usó solo 2022 (texto limpio de la edición 2020). |
-| Discapacidad Múltiple / Motora | especial-dm | pendiente | | | Revisar si Motora es carpeta aparte |
+| Discapacidad Múltiple / Motora | especial-dm | parcial | 2017–2020, 2024 | 218 | 8 pendientes con figura/imagen: 2017 #3; 2018 #4, #15, #41; 2019 #4, #18, #49; 2024 #45. 2021–2023 idénticos a 2020 (misma prueba y claves; la planilla 2021 usa el código ED-DISMULT(20)): se usó solo 2020. Incluye las carpetas Discapacidad Motora (2017–2019) y Discapacidad Múltiple (2020–2024): 2018 reordena preguntas de 2017 y 2019 reordena las 58 de 2018. |
 
 ## Educación Básica
 
