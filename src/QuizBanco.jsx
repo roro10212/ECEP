@@ -118,10 +118,15 @@ export default function QuizBanco({ banco, onSalir }) {
     });
   };
 
-  const terminar = (resp = respuestas) => {
+  const terminar = (resp = respuestas, { porTiempo = false } = {}) => {
     clearInterval(reloj.current);
+    if (porTiempo) {
+      // Tiempo agotado: las no respondidas cuentan como omitidas sobre el total de la sesión.
+      resp = sesion.preguntas.map((p, i) => resp[i] || { id: p.id, elegida: null, correcta: false, omitida: true });
+      setRespuestas(resp);
+    }
     const contestadas = resp.filter(Boolean);
-    const malas = contestadas.filter((r) => !r.correcta).map((r) => r.id);
+    const malas = contestadas.filter((r) => !r.correcta && !r.omitida).map((r) => r.id);
     const buenas = contestadas.filter((r) => r.correcta).map((r) => r.id);
     const nuevosErrores = [...new Set([...errores.filter((id) => !buenas.includes(id)), ...malas])];
     setErrores(nuevosErrores);
@@ -147,7 +152,7 @@ export default function QuizBanco({ banco, onSalir }) {
   };
 
   useEffect(() => {
-    if (modo === "examen" && limite && tiempo >= limite && pantalla === "quiz") terminar();
+    if (modo === "examen" && limite && tiempo >= limite && pantalla === "quiz") terminar(respuestas, { porTiempo: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tiempo]);
 
@@ -347,6 +352,7 @@ export default function QuizBanco({ banco, onSalir }) {
   // Resultados
   const resp = respuestas.map((r, i) => r && { ...r, q: sesion.preguntas[i] }).filter(Boolean);
   const buenas = resp.filter((r) => r.correcta).length;
+  const omitidas = resp.filter((r) => r.omitida).length;
   const p = pct(buenas, resp.length);
   const porArea = {};
   resp.forEach((r) => {
@@ -362,6 +368,7 @@ export default function QuizBanco({ banco, onSalir }) {
           <h2 style={{ color: "white", fontSize: 20, margin: "4px 0" }}>Resultados — {sesion.titulo}</h2>
           <div style={{ fontSize: 44, fontWeight: 900, color: color(p) }}>{p}%</div>
           <p style={{ color: "#94a3b8", fontSize: 13, margin: 0 }}>{buenas} de {resp.length} correctas{modo === "examen" ? ` • Tiempo: ${fmt(tiempo)}` : ""}</p>
+          {omitidas > 0 && <p style={{ color: "#f59e0b", fontSize: 12, margin: "4px 0 0" }}>⏱️ Se agotó el tiempo: {omitidas} sin responder (cuentan como omitidas)</p>}
         </div>
         <div style={caja}>
           <p style={{ color: "white", fontSize: 13, fontWeight: 700, margin: "0 0 10px" }}>📊 Rendimiento por eje</p>
@@ -379,11 +386,11 @@ export default function QuizBanco({ banco, onSalir }) {
               </div>
             ))}
         </div>
-        {resp.some((r) => !r.correcta) && (
+        {resp.some((r) => !r.correcta && !r.omitida) && (
           <div style={caja}>
             <p style={{ color: "white", fontSize: 13, fontWeight: 700, margin: "0 0 10px" }}>📝 Para reforzar</p>
             {resp
-              .filter((r) => !r.correcta)
+              .filter((r) => !r.correcta && !r.omitida)
               .map((r) => (
                 <div key={r.id} style={{ background: "rgba(248,113,113,0.08)", border: "1px solid rgba(248,113,113,0.2)", borderRadius: 10, padding: 12, marginBottom: 10 }}>
                   <p style={{ color: "#e2e8f0", fontSize: 13, margin: "0 0 6px", lineHeight: 1.5 }}>{r.q.q}</p>

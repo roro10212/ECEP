@@ -732,19 +732,16 @@ export default function QuizDEA({ onSalir }) {
 
   useEffect(() => {
     if (screen === "quiz" && mode === "exam") {
-      timerRef.current = setInterval(() => {
-        setExamTime((t) => {
-          const next = t + 1;
-          if (examTimeLimit && next >= examTimeLimit) {
-            clearInterval(timerRef.current);
-            setTimeout(() => autoFinishExam(), 0);
-          }
-          return next;
-        });
-      }, 1000);
+      timerRef.current = setInterval(() => setExamTime((t) => t + 1), 1000);
     }
     return () => clearInterval(timerRef.current);
-  }, [screen, mode, examTimeLimit]);
+  }, [screen, mode]);
+
+  // Se agota el tiempo: se revisa en cada segundo con el estado vigente (examTime, answers, questions).
+  useEffect(() => {
+    if (screen === "quiz" && mode === "exam" && examTimeLimit && examTime >= examTimeLimit) autoFinishExam();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [examTime]);
 
   const buildQuestions = (year, eje, nivel, shuf, unseenOnly, limit) => {
     let qs;
@@ -853,8 +850,8 @@ export default function QuizDEA({ onSalir }) {
       niveles: nivelStats,
       caseType: caseTypeStats,
     };
-    const newHistory = [result, ...history].slice(0, 50);
-    saveHistory(newHistory);
+    // El modo Estudio muestra la respuesta antes de contestar: no alimenta el historial ni "tu punto débil".
+    if (mode !== "study") saveHistory([result, ...history].slice(0, 50));
     setScreen("results");
   };
 
@@ -871,7 +868,7 @@ export default function QuizDEA({ onSalir }) {
     });
     if (!reviewMode && q.qid) markSeen([q.qid]);
     setConfirmed(true);
-    if (!correct) {
+    if (!correct && mode !== "study") {
       setWrongQuestions((prev) => {
         if (!prev.find((wq) => wq.q === questions[current].q)) {
           return [...prev, questions[current]];
@@ -897,17 +894,14 @@ export default function QuizDEA({ onSalir }) {
 
   const autoFinishExam = () => {
     // Se agota el tiempo simulado de la ECEP: las preguntas no respondidas cuentan como incorrectas/omitidas.
-    setAnswers((prevAnswers) => {
-      const padded = [...prevAnswers];
-      for (let i = 0; i < questions.length; i++) {
-        if (!padded[i]) padded[i] = { question: i, selected: null, correct: false, answer: questions[i]?.answer };
-      }
-      setScore((s) => {
-        finishQuiz(padded, s, true);
-        return s;
-      });
-      return padded;
-    });
+    const padded = [...answers];
+    for (let i = 0; i < questions.length; i++) {
+      if (!padded[i]) padded[i] = { question: i, selected: null, correct: false, answer: questions[i]?.answer, omitted: true };
+    }
+    const finalScore = padded.filter((a) => a.correct).length;
+    setAnswers(padded);
+    setScore(finalScore);
+    finishQuiz(padded, finalScore, true);
   };
 
   const exitQuiz = () => {
@@ -1498,7 +1492,7 @@ export default function QuizDEA({ onSalir }) {
                   }}
                 >
                   <span style={{ minWidth: 24, height: 24, borderRadius: 6, background: "rgba(255,255,255,0.08)", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: 12 }}>
-                    {confirmed && isCorrect ? "✓" : confirmed && isSelected && !isCorrect ? "✗" : letter}
+                    {confirmed && mode !== "exam" && isCorrect ? "✓" : confirmed && mode !== "exam" && isSelected && !isCorrect ? "✗" : letter}
                   </span>
                   {opt}
                 </button>
