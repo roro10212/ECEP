@@ -1,4 +1,8 @@
 import { useState, useEffect, useMemo, useRef } from "react";
+import { indexar, canonico } from "./lib/repaso.js";
+import { leerListaAntigua } from "./lib/repasoStorage.js";
+import { useRepaso } from "./lib/useRepaso.js";
+import { BloqueRepaso, BotonesCausa } from "./components/RepasoUI.jsx";
 
 // Quiz genérico para cualquier banco de preguntas en src/data/bancos/<id>.json
 // Formato del banco: { id, nivel, nombre, fuente, años: { "2024": { preguntas: [{ n, q, opts[4], answer, area, exp?, origen }] , pendientes_por_imagen: [] } } }
@@ -61,6 +65,12 @@ export default function QuizBanco({ banco, onSalir }) {
     return out;
   }, [banco, años]);
   const areas = useMemo(() => [...new Set(todas.map((q) => q.area))], [todas]);
+  // Repaso espaciado: índice con todas las preguntas, de la más antigua a la más nueva, para que un año
+  // agregado después no cambie el id canónico de las preguntas que ya estaban.
+  const indice = useMemo(
+    () => indexar([...años].reverse().flatMap((a) => banco.años[a].preguntas.map((q) => ({ ...q, id: q.origen || `${a}-${q.n}`, año: Number(a) }))), (q) => q.id),
+    [banco, años]
+  );
   const pendientes = años.reduce((s, a) => s + (banco.años[a].pendientes_por_imagen || []).length, 0);
 
   const [pantalla, setPantalla] = useState("inicio");
@@ -71,17 +81,16 @@ export default function QuizBanco({ banco, onSalir }) {
   const [actual, setActual] = useState(0);
   const [elegida, setElegida] = useState(null);
   const [respuestas, setRespuestas] = useState([]);
-  const [errores, setErrores] = useState(() => leer(K("errores"), []));
+  // La clave antigua banco:<id>:errores se conserva; solo se lee una vez para migrarla al repaso.
+  const repaso = useRepaso(banco.id, indice, () => leerListaAntigua(K("errores")).map((id) => canonico(indice, id)));
   const [historial, setHistorial] = useState(() => leer(K("historial"), []));
   const [tiempo, setTiempo] = useState(0);
   const reloj = useRef(null);
 
-  const preguntasPorId = useMemo(() => Object.fromEntries(todas.map((q) => [q.id, q])), [todas]);
-
   const iniciar = (titulo, lista, { sinFiltro = false } = {}) => {
     let qs = sinFiltro || area === "Todas" ? lista : lista.filter((q) => q.area === area);
     qs = barajar(qs);
-    if (cantidad !== "Todas") qs = qs.slice(0, Number(cantidad));
+    if (!sinFiltro && cantidad !== "Todas") qs = qs.slice(0, Number(cantidad));
     if (!qs.length) {
       alert("No hay preguntas con esos filtros.");
       return;
@@ -92,6 +101,12 @@ export default function QuizBanco({ banco, onSalir }) {
     setRespuestas([]);
     setTiempo(0);
     setPantalla("quiz");
+  };
+
+  // Repaso espaciado: sin filtros de eje ni cantidad, siempre en modo Práctica.
+  const iniciarRepaso = (titulo, ids) => {
+    setModo("practica");
+    iniciar(titulo, repaso.preguntas(ids), { sinFiltro: true });
   };
 
   const delAño = (a) =>
@@ -111,6 +126,7 @@ export default function QuizBanco({ banco, onSalir }) {
   const confirmar = () => {
     if (!elegida || confirmada) return;
     const r = { id: q.id, elegida, correcta: elegida === q.answer };
+    repaso.responder(q.id, r.correcta ? "acierto" : "fallo");
     setRespuestas((prev) => {
       const n = [...prev];
       n[actual] = r;
@@ -118,14 +134,16 @@ export default function QuizBanco({ banco, onSalir }) {
     });
   };
 
-  const terminar = (resp = respuestas) => {
+  const terminar = (resp = respuestas, { porTiempo = false } = {}) => {
     clearInterval(reloj.current);
+    if (porTiempo) {
+      // Tiempo agotado: las no respondidas cuentan como omitidas sobre el total de la sesión.
+      resp = sesion.preguntas.map((p, i) => resp[i] || { id: p.id, elegida: null, correcta: false, omitida: true });
+      setRespuestas(resp);
+    }
+    // Cada respuesta ya quedó registrada en el repaso al confirmarla; las omitidas no lo cambian.
     const contestadas = resp.filter(Boolean);
-    const malas = contestadas.filter((r) => !r.correcta).map((r) => r.id);
-    const buenas = contestadas.filter((r) => r.correcta).map((r) => r.id);
-    const nuevosErrores = [...new Set([...errores.filter((id) => !buenas.includes(id)), ...malas])];
-    setErrores(nuevosErrores);
-    guardar(K("errores"), nuevosErrores);
+    const buenas = contestadas.filter((r) => r.correcta);
     if (contestadas.length) {
       const h = [{ fecha: new Date().toLocaleDateString("es-CL"), titulo: sesion.titulo, buenas: buenas.length, total: contestadas.length }, ...historial].slice(0, 30);
       setHistorial(h);
@@ -147,7 +165,7 @@ export default function QuizBanco({ banco, onSalir }) {
   };
 
   useEffect(() => {
-    if (modo === "examen" && limite && tiempo >= limite && pantalla === "quiz") terminar();
+    if (modo === "examen" && limite && tiempo >= limite && pantalla === "quiz") terminar(respuestas, { porTiempo: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tiempo]);
 
@@ -236,14 +254,7 @@ export default function QuizBanco({ banco, onSalir }) {
             ))}
           </div>
 
-          {errores.length > 0 && (
-            <button
-              onClick={() => iniciar("Repaso de errores", errores.map((id) => preguntasPorId[id]).filter(Boolean), { sinFiltro: true })}
-              style={{ width: "100%", padding: 14, borderRadius: 12, background: "rgba(245,158,11,0.15)", border: "1px solid rgba(245,158,11,0.4)", color: "#fbbf24", fontWeight: 700, cursor: "pointer", marginBottom: 14 }}
-            >
-              🔁 Repasar mis errores ({errores.length})
-            </button>
-          )}
+          <BloqueRepaso repaso={repaso} onRepasoHoy={() => iniciarRepaso("Repaso de hoy", repaso.idsHoy)} onRepasarTodos={() => iniciarRepaso("Repaso de todos mis errores", repaso.idsTodos)} />
 
           {pendientes > 0 && (
             <p style={{ color: "#475569", fontSize: 11, textAlign: "center", lineHeight: 1.5 }}>
@@ -326,6 +337,7 @@ export default function QuizBanco({ banco, onSalir }) {
                 {r.correcta ? "✓ Correcto" : `✗ Incorrecto — clave oficial: ${q.answer}`}
               </p>
               <p style={{ color: "#cbd5e1", fontSize: 13, margin: 0, lineHeight: 1.5 }}>{q.exp || "Respuesta según la clave oficial del CPEIP."}</p>
+              {!r.correcta && <BotonesCausa actual={repaso.causa(q.id)} onElegir={(c) => repaso.anotar(q.id, c)} />}
             </div>
           )}
           <div style={{ display: "flex", gap: 10, marginTop: 8 }}>
@@ -347,6 +359,7 @@ export default function QuizBanco({ banco, onSalir }) {
   // Resultados
   const resp = respuestas.map((r, i) => r && { ...r, q: sesion.preguntas[i] }).filter(Boolean);
   const buenas = resp.filter((r) => r.correcta).length;
+  const omitidas = resp.filter((r) => r.omitida).length;
   const p = pct(buenas, resp.length);
   const porArea = {};
   resp.forEach((r) => {
@@ -362,6 +375,7 @@ export default function QuizBanco({ banco, onSalir }) {
           <h2 style={{ color: "white", fontSize: 20, margin: "4px 0" }}>Resultados — {sesion.titulo}</h2>
           <div style={{ fontSize: 44, fontWeight: 900, color: color(p) }}>{p}%</div>
           <p style={{ color: "#94a3b8", fontSize: 13, margin: 0 }}>{buenas} de {resp.length} correctas{modo === "examen" ? ` • Tiempo: ${fmt(tiempo)}` : ""}</p>
+          {omitidas > 0 && <p style={{ color: "#f59e0b", fontSize: 12, margin: "4px 0 0" }}>⏱️ Se agotó el tiempo: {omitidas} sin responder (cuentan como omitidas)</p>}
         </div>
         <div style={caja}>
           <p style={{ color: "white", fontSize: 13, fontWeight: 700, margin: "0 0 10px" }}>📊 Rendimiento por eje</p>
@@ -379,11 +393,11 @@ export default function QuizBanco({ banco, onSalir }) {
               </div>
             ))}
         </div>
-        {resp.some((r) => !r.correcta) && (
+        {resp.some((r) => !r.correcta && !r.omitida) && (
           <div style={caja}>
             <p style={{ color: "white", fontSize: 13, fontWeight: 700, margin: "0 0 10px" }}>📝 Para reforzar</p>
             {resp
-              .filter((r) => !r.correcta)
+              .filter((r) => !r.correcta && !r.omitida)
               .map((r) => (
                 <div key={r.id} style={{ background: "rgba(248,113,113,0.08)", border: "1px solid rgba(248,113,113,0.2)", borderRadius: 10, padding: 12, marginBottom: 10 }}>
                   <p style={{ color: "#e2e8f0", fontSize: 13, margin: "0 0 6px", lineHeight: 1.5 }}>{r.q.q}</p>
