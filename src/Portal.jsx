@@ -5,6 +5,8 @@ const QuizBanco = lazy(() => import("./QuizBanco.jsx"));
 
 // Bancos generados por herramientas/construir_banco.py. Cada uno se descarga solo al abrirlo.
 import indiceBancos from "./data/bancos/indice.json";
+import { fechaLocal, paraHoy } from "./lib/repaso.js";
+import { leerRepaso } from "./lib/repasoStorage.js";
 const archivosBanco = import.meta.glob(["./data/bancos/*.json", "!./data/bancos/indice.json"]);
 
 // Áreas por nivel. Las que ya tienen banco en indice.json aparecen como tarjeta
@@ -125,6 +127,9 @@ export default function Portal() {
     );
 
   const nDisponibles = todasLasAreas.filter(disponible).length;
+  // Preguntas del repaso espaciado que tocan hoy en cada área (se lee cada vez que se vuelve a la portada).
+  const repaso = leerRepaso();
+  const hoy = fechaLocal();
   return (
     <div style={{ minHeight: "100vh", background: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)", padding: "32px 16px", fontFamily: "system-ui, sans-serif" }}>
       <div style={{ maxWidth: 760, margin: "0 auto" }}>
@@ -149,6 +154,11 @@ export default function Portal() {
                 >
                   <div style={{ color: "white", fontSize: 14, fontWeight: 700 }}>{a.nombre}</div>
                   <div style={{ color: "#a5b4fc", fontSize: 11, marginTop: 4 }}>{a.detalle}</div>
+                  {paraHoy(repaso, a.id, hoy).length > 0 && (
+                    <div style={{ display: "inline-block", marginTop: 6, color: "#fbbf24", background: "rgba(245,158,11,0.15)", borderRadius: 99, padding: "2px 8px", fontSize: 11, fontWeight: 700 }}>
+                      🔁 {paraHoy(repaso, a.id, hoy).length} para repasar hoy
+                    </div>
+                  )}
                 </button>
               ))}
             </div>

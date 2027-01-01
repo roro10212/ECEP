@@ -1,7 +1,11 @@
 import TEMARIOS from './data/temarios2026.json';
 import { useState, useEffect, useRef } from "react";
-import { ChevronLeft, ChevronRight, RotateCcw, Home, Shuffle, Flag, Star, Download, RefreshCw } from "lucide-react";
+import { ChevronLeft, ChevronRight, RotateCcw, Home, Shuffle, Flag, Star, Download } from "lucide-react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
+import { indexar, canonico, normalizar } from "./lib/repaso.js";
+import { leerListaAntigua } from "./lib/repasoStorage.js";
+import { useRepaso } from "./lib/useRepaso.js";
+import { BloqueRepaso, BotonesCausa } from "./components/RepasoUI.jsx";
 
 // Reemplazo local de window.storage (solo existe en el entorno de artifacts de Claude).
 // Usa localStorage del navegador, con la misma forma de API (get/set/delete devuelven Promises).
@@ -519,6 +523,22 @@ const ALL_UNIQUE = (() => {
   return out;
 })();
 
+// Repaso espaciado: índice con todas las preguntas DEA (años y refuerzo TEA), de la más antigua a la más nueva.
+// Las preguntas iguales en años distintos comparten un mismo id canónico.
+const DEA_INDICE = indexar(
+  Object.entries(allData).flatMap(([y, data]) => data.questions.map((q, i) => ({ ...q, originalIndex: i, year: /^\d+$/.test(y) ? parseInt(y) : y, qid: `${y}-${i}` }))),
+  (q) => q.qid
+);
+// Errores guardados con el sistema anterior ("wrongQuestions", preguntas completas).
+// Se busca por qid comprobando que el enunciado coincida (DEA 2021 cambió de preguntas); si no, por el texto.
+const erroresAntiguosDEA = () =>
+  leerListaAntigua("wrongQuestions").map((w) => {
+    if (!w || typeof w !== "object") return null;
+    const porQid = w.qid ? canonico(DEA_INDICE, w.qid) : null;
+    if (porQid && normalizar(DEA_INDICE.porId.get(porQid)?.q) === normalizar(w.q)) return porQid;
+    return DEA_INDICE.porTexto.get(normalizar(w.q)) ?? null;
+  });
+
 // Umbrales oficiales del Sistema de Reconocimiento (Docente Más / CPEIP)
 const CAT_COLOR = { A: "#4ade80", B: "#60a5fa", C: "#f59e0b", D: "#f87171", E: "#f87171" };
 const TRAMO_COLOR = { "Experto II": "#4ade80", "Experto I": "#22d3ee", Avanzado: "#60a5fa", Temprano: "#f59e0b", Inicial: "#f87171" };
@@ -579,7 +599,7 @@ const NIVELES = {
 // Es una estimación propia: el CPEIP no publica la distribución real de preguntas.
 const ESPECIALIDAD = "DEA";
 const ENSAYO_CUOTAS = TEMARIOS[ESPECIALIDAD].cuotasEnsayo;
-const etiquetaSesion = (y) => (y === "ALL" ? "Todos los años" : y === "TEA" ? "Ley TEA en aula regular" : y === "ENSAYO" ? "Ensayo tipo ECEP" : `Año ${y}`);
+const etiquetaSesion = (y) => (y === "ALL" ? "Todos los años" : y === "TEA" ? "Ley TEA en aula regular" : y === "ENSAYO" ? "Ensayo tipo ECEP" : y === "REPASO" ? "Repaso" : `Año ${y}`);
 
 const barajar = (arr) => {
   const a = [...arr];
@@ -639,15 +659,8 @@ export default function QuizDEA({ onSalir }) {
   const [flagged, setFlagged] = useState([]);
   const [examTime, setExamTime] = useState(0);
   const [examTimeLimit, setExamTimeLimit] = useState(null);
-  const [wrongQuestions, setWrongQuestionsState] = useState([]);
   const [previousBest, setPreviousBest] = useState(null);
-  const setWrongQuestions = (updater) => {
-    setWrongQuestionsState((prev) => {
-      const next = typeof updater === "function" ? updater(prev) : updater;
-      storage.set("wrongQuestions", JSON.stringify(next)).catch(() => {});
-      return next;
-    });
-  };
+  const repaso = useRepaso("dea", DEA_INDICE, erroresAntiguosDEA);
   const [reviewMode, setReviewMode] = useState(false);
   const timerRef = useRef(null);
 
@@ -664,14 +677,6 @@ export default function QuizDEA({ onSalir }) {
         if (result && result.value) setOfficialResults(JSON.parse(result.value));
       } catch (e) {
         // sin registros previos
-      }
-    })();
-    (async () => {
-      try {
-        const result = await storage.get("wrongQuestions");
-        if (result && result.value) setWrongQuestionsState(JSON.parse(result.value));
-      } catch (e) {
-        // sin preguntas guardadas
       }
     })();
     (async () => {
@@ -777,12 +782,20 @@ export default function QuizDEA({ onSalir }) {
       setFilterNivel("Todos");
     }
     const limit = quizLength === "Todas" ? null : parseInt(quizLength);
-    const qs = review ? wrongQuestions : buildQuestions(year, ejeToUse, nivelToUse, shuffle, onlyUnseen, limit);
+    const qs = buildQuestions(year, ejeToUse, nivelToUse, shuffle, onlyUnseen, limit);
     if (qs.length === 0) {
       alert(review ? "No tienes preguntas para repasar. ¡Bien hecho!" : onlyUnseen ? "Ya viste todas las preguntas con estos filtros. Desactiva 'solo nuevas' para repasar." : "No hay preguntas con los filtros seleccionados.");
       return;
     }
     launchQuiz(qs, year, review, mode);
+  };
+
+  // Repaso espaciado: sin filtros de eje ni cantidad, siempre en modo Práctica.
+  const startRepaso = (ids) => {
+    const qs = repaso.preguntas(ids);
+    if (qs.length === 0) return;
+    setMode("practice");
+    launchQuiz(barajar(qs), "REPASO", true, "practice");
   };
 
   // Ensayo tipo ECEP: 60 preguntas balanceadas por eje y nivel, siempre en modo Examen.
@@ -868,14 +881,8 @@ export default function QuizDEA({ onSalir }) {
     });
     if (!reviewMode && q.qid) markSeen([q.qid]);
     setConfirmed(true);
-    if (!correct && mode !== "study") {
-      setWrongQuestions((prev) => {
-        if (!prev.find((wq) => wq.q === questions[current].q)) {
-          return [...prev, questions[current]];
-        }
-        return prev;
-      });
-    }
+    // El modo Estudio muestra la respuesta antes: no cuenta para el repaso.
+    if (mode !== "study" && q.qid) repaso.responder(q.qid, correct ? "acierto" : "fallo");
   };
 
   const goTo = (idx) => {
@@ -1289,29 +1296,7 @@ export default function QuizDEA({ onSalir }) {
             })}
           </div>
 
-          {wrongQuestions.length > 0 && (
-            <button
-              onClick={() => startQuiz(selectedYear || Object.keys(quizData)[0], true)}
-              style={{
-                width: "100%",
-                padding: "14px",
-                borderRadius: 12,
-                background: "rgba(245,158,11,0.15)",
-                border: "1px solid rgba(245,158,11,0.3)",
-                color: "#f59e0b",
-                cursor: "pointer",
-                fontWeight: 700,
-                fontSize: 14,
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: 8,
-                marginBottom: 16,
-              }}
-            >
-              <RefreshCw size={16} /> Repasar errores ({wrongQuestions.length} preguntas)
-            </button>
-          )}
+          <BloqueRepaso repaso={repaso} onRepasoHoy={() => startRepaso(repaso.idsHoy)} onRepasarTodos={() => startRepaso(repaso.idsTodos)} />
 
           {weakestArea && (
             <button
@@ -1514,6 +1499,7 @@ export default function QuizDEA({ onSalir }) {
                 {answers[current]?.correct ? "✅ Correcto" : `❌ Incorrecto — Respuesta: ${q.answer}`}
               </p>
               <p style={{ color: "#cbd5e1", fontSize: 12, margin: 0, lineHeight: 1.5 }}>{q.exp}</p>
+              {mode === "practice" && !answers[current]?.correct && q.qid && <BotonesCausa actual={repaso.causa(q.qid)} onElegir={(c) => repaso.anotar(q.qid, c)} />}
             </div>
           )}
 
@@ -1729,9 +1715,9 @@ export default function QuizDEA({ onSalir }) {
           )}
 
           <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-            <button onClick={() => (selectedYear === "ENSAYO" ? startEnsayo() : startQuiz(selectedYear))} style={{ padding: "14px", borderRadius: 12, background: yearColor, border: "none", color: "white", cursor: "pointer", fontWeight: 700, fontSize: 14, display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}>
+            {selectedYear !== "REPASO" && <button onClick={() => (selectedYear === "ENSAYO" ? startEnsayo() : startQuiz(selectedYear))} style={{ padding: "14px", borderRadius: 12, background: yearColor, border: "none", color: "white", cursor: "pointer", fontWeight: 700, fontSize: 14, display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}>
               <RotateCcw size={16} /> Repetir {selectedYear === "ALL" ? "todos los años" : selectedYear === "TEA" ? "este repaso" : selectedYear === "ENSAYO" ? "con un ensayo nuevo" : `año ${selectedYear}`}
-            </button>
+            </button>}
             <button onClick={exportResults} style={{ padding: "12px", borderRadius: 12, background: "rgba(255,255,255,0.08)", border: "none", color: "#e2e8f0", cursor: "pointer", fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}>
               <Download size={16} /> Exportar resultados
             </button>
